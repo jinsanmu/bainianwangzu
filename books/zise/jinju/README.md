@@ -8,8 +8,8 @@
 
 - `index.html` 网页本身，打开就能看、能按类筛、能搜、能复制
 - `data.json` 全部条目的数据，改素材先改这里
-- `素材库.md` 文字版，给其他智能体接着干活看
-- `build.py` 本地构建脚本，在 Muse 云电脑 `workspace/zise/jinju-site/` 里，改完 data.json 跑一遍重新生成 index.html 和素材库.md，再提交仓库
+- `sucai.md` 文字版，给其他智能体接着干活看
+- `build.py` 本地构建脚本，在 Muse 云电脑 `workspace/zise/jinju-site/` 里，改完 data.json 跑一遍重新生成 index.html 和sucai.md，再提交仓库
 
 ## 收录规矩
 
