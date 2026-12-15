@@ -7,6 +7,7 @@
 | 精神脱贫 | tuopin/ | 电子书与素材已上线 |
 | 心想事成 | books/xinxiangshicheng/ | 待归档 |
 | 姿色 | books/zise/ | 待归档 |
+| 女性金句素材库 | books/zise/jinju/ | 网页已上线，53条（2026-12-15） |
 | 中华法书通论 | books/zhonghua-fashu-tonglun/ | 待归档 |
 | 百年望族工程 | books/bainian-wangzu/ | 待归档 |
 
