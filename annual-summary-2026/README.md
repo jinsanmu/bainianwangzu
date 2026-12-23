@@ -32,16 +32,16 @@
 - 2026-11-29定稿。Logo是极简YIZI加依姿轻塑，无人物。主广告语轻轻地塑，塑而不束。体验语轻若无物，自然有型。品牌语自在，自有姿态。五大标准是轻肤、轻托、轻贴、轻塑、轻享。渠道主张让日常内衣，成为美容院的日常生意。YIZI FIT五步是懂她、选她、试她、美她、悦她。
 - 定稿图在本地 workspace/goals/brand-introduction/files/依姿轻塑定稿-2026-11-29/，这个目录共12个文件。181是上一级目标目录的文件数。
 - 八大人群店内话术已交付，海报分造势邀约、依姿产品、门票三类。
-- 杭州内衣展品牌调研做过，有Muse内空间，无公开链接。
+- 杭州内衣展品牌调研做过，有已发布公开最新版，链接见空间清单。
 
 现状：定稿已出，等年会发布。
 
 待完善什么：招商海报6张定稿、超级会员权益、发布后门店上架节奏。
 
 链接：
-- 依姿轻塑招商海报系列（Muse内空间，无公开链接，内容已汇总到本页）
-- 依姿轻塑发布会邀约研究（Muse内空间，无公开链接）
-- 杭州内衣展品牌调研（Muse内空间，无公开链接）
+- 依姿轻塑招商海报系列（已发布公开最新版，链接见空间清单，内容已汇总到本页）
+- 依姿轻塑发布会邀约研究（已发布公开最新版，链接见空间清单）
+- 杭州内衣展品牌调研（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 超级会员权益总价值59800元，是否随1980元票价变化。
@@ -91,7 +91,7 @@
 待完善什么：主持人选定、场地人数讲师顺序、百万补贴兑现口径。
 
 链接：
-- 年会相关空间均在Muse内，无公开链接，内容已汇总到本页
+- 年会相关空间已发布公开最新版，链接见空间清单
 
 待老大定的事：
 - 主持人视频回来，助理先筛还是老大自己看。
@@ -127,7 +127,7 @@
 
 已做成果：
 - 冬至2026年12月22日话术五版备齐。顶级、老顾客、三个月没来、群发、朋友圈。2026年12月21日上午整理成可直接转发的纯文字版，文件在 workspace/proactivity/冬至客情-可直接转发版-2026-12-21.md，话一字未改。
-- 12月客情升温指南有Muse内空间，无公开链接。
+- 12月客情升温指南有已发布公开最新版，链接见空间清单。
 - 春节前客情旁聊最近在处理林悦鎏金之夜海报夜字提亮，待确认亮度。
 
 现状：冬至五段备齐，安排没回音。
@@ -135,7 +135,7 @@
 待完善什么：春节前礼品定版，话术发没发要确认。
 
 链接：
-- 12月客情升温指南（Muse内空间，无公开链接）
+- 12月客情升温指南（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 冬至五段安排了没有，老大没有回报。已经问过两次，不再追问。
@@ -207,7 +207,7 @@
 - 探讨先行。老大抛意思，先摆利弊和方向，定了再落稿，不把探讨稿写成定稿。
 
 已做成果：
-- 2027姿色文化年情报汇总有Muse内空间，无公开链接。
+- 2027姿色文化年情报汇总有已发布公开最新版，链接见空间清单。
 - 体重管理节草案和A、B、C三个方向已摆。
 
 现状：探讨中。
@@ -215,7 +215,7 @@
 待完善什么：做哪几件、顺序、成本、盈利段。
 
 链接：
-- 2027 姿色文化年情报汇总（Muse内空间，无公开链接）
+- 2027 姿色文化年情报汇总（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 大赛赚哪一段钱，活动分段和成本怎么算。
@@ -255,14 +255,14 @@
 - 素材库2026年12月21日凌晨扩到214页。正心篇第44到73页是贪嗔痴慢疑究竟讲解，用《成唯识论》卷六原文逐句白话，配门店、家庭、领导人案例。昏沉散乱17页接在其后。
 - 老大原话三行大字上总纲第27页。心是正出来的，也是证出来的。身是修出来的，修理修正自己。德是养出来的，点滴善行合于道合于规矩。一个字没动。
 - 大脑分区、90秒、反刍13页。《论语·述而》三人行拆解14页。Tina-Gem讲1921年金钱法则21页连环画，出处是Genevieve Behrend的Your Invisible Power。
-- 正心修身养德素材库有Muse内空间，无公开链接。
+- 正心修身养德素材库有已发布公开最新版，链接见空间清单。
 
 现状：素材库214页，改法待定。
 
 待完善什么：全册重灾页改法、四小时时间轴、李君羡讲法确认。
 
 链接：
-- 正心修身养德素材库（Muse内空间，无公开链接）
+- 正心修身养德素材库（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 全册改还是先删28页重灾页。169页时审计是重灾28页、带口号卡片包装111页、基本干净30页。册子已经长到214页，旧审计数不能当现状。
@@ -300,7 +300,7 @@
 
 已做成果：
 - 心经讲座设计空间有公开链接，见下方，显示最新版。
-- 心经第一讲讲稿、心经逐段讲解可视化、禅宗与玄奘时间线图、把心讲透、心究竟义深研、经典系列讲座海报、心经讲座情报整理，都有Muse内空间，无公开链接。心经逐段讲解可视化构建状态是中断，其余正常。
+- 心经第一讲讲稿、心经逐段讲解可视化、禅宗与玄奘时间线图、把心讲透、心究竟义深研、经典系列讲座海报、心经讲座情报整理，都有已发布公开最新版，链接见空间清单。心经逐段讲解可视化构建状态是中断，其余正常。
 - 第一讲心经海报空间曾部署，分享已停用，历史链接不要当现行链接用。
 - 12月1日那节心经课跟踪项已关闭。选版与涅槃措辞还没有定。
 
@@ -310,7 +310,7 @@
 
 链接：
 - 心经讲座设计（公开链接）：https://muse.ai/s/xin-jing-jiang-zuo-she-ji-nxr6xuxak8k5xoxv/0M43fbz0V1i-o8abtZJSljmg7H0R9WU5RuxAIkCt3js
-- 其余心经与经典空间（Muse内空间，无公开链接）
+- 其余心经与经典空间（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 心经256页版验收结果没有回报。找不到就用已验证的188页版。
@@ -389,7 +389,7 @@
 - 每日任务约8点30分在精神脱贫旁聊更新。
 - 内容走五种形式，老大已定。短视频口播、公众号长文、音频晨读、金句卡片、杂志专栏。精神受控五版样板已出，文件在 workspace/jing-shen-tuo-pin/内容走法-精神受控样板-2026-12-20.md。
 - 素材编号到20。悟心、锦昭、周禮等逐字稿校对存档，原文与发挥分开标。
-- 精神脱贫全框架有Muse内空间，无公开链接。
+- 精神脱贫全框架有已发布公开最新版，链接见空间清单。
 
 现状：电子书244页已同步，两套线合一未定。
 
@@ -397,7 +397,7 @@
 
 链接：
 - 《精神脱贫》电子书244页最新版：https://jinsanmu.github.io/bainianwangzu/tuopin/
-- 精神脱贫全框架（Muse内空间，无公开链接）
+- 精神脱贫全框架（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 两套线合一。资料库版何以贫、何以困、何以自立，与四象限、谁在做主、三力、内在建设、精神贡献怎么合。没定之前不写成定稿，不重排整本。
@@ -555,7 +555,7 @@
 - 换名前先问老大，备选名未经老大定。
 
 已做成果：
-- 四个小程序预览有Muse内空间，无公开链接。预览已重投。
+- 四个小程序预览有已发布公开最新版，链接见空间清单。预览已重投。
 - 完美形象一整套成本约每人1到2元，已算清。
 - 招财话术定位长期美业口才训练，每天一句，开口来财。7天开蒙营是第一段，首版练破冰、铺垫、说价、异议。真实录音评分与门店实跑待验证。
 - 天使档案维度是形、神、雅、慧。形体体态、神韵、生活品味美学、智慧。
@@ -565,7 +565,7 @@
 待完善什么：拟名确认、备案提交、天使档案分组、生图供应商。
 
 链接：
-- 四个小程序预览（Muse内空间，无公开链接）
+- 四个小程序预览（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 备案拟名。依洛缇招财话术、依洛缇天使档案、依洛昕身材管理、依洛缇完美形象，截至2026年12月14日未确认。原定12月14日已过。
@@ -756,7 +756,7 @@
 - 三路搜集2026年12月20日晚已回。老师们怎么讲合成615行，孟母备料有蔡礼旭公开稿、钱文忠百家讲坛全文，断机是割布不是断梭。脉络全图2530行74节，补大纲外43处。存在课程素材目录。
 - 孟母样板讲稿v2按叙事化重讲，已摆给老大。
 - 北大研修班与湖大慕课素材已存。北大家道家风与家业传承研修班第一期，2027年1月22到24日在燕园，9900元一人。湖大慕课17周，2万多人选。
-- 百年望族家风家训有Muse内空间，无公开链接。
+- 百年望族家风家训有已发布公开最新版，链接见空间清单。
 - 36项量表框架已立，案例与信度待验证。
 
 现状：74节脉络立住，孟母v2待确认。
@@ -764,7 +764,7 @@
 待完善什么：味儿确认后批量、量表信度、圣贤之声形态。
 
 链接：
-- 百年望族·家风家训（Muse内空间，无公开链接）
+- 百年望族·家风家训（已发布公开最新版，链接见空间清单）
 - 仓库目录 books/bainian-wangzu/（占位页）：https://jinsanmu.github.io/bainianwangzu/books/bainian-wangzu/
 
 待老大定的事：
@@ -838,18 +838,18 @@
 - 灵宠是小人物加小灵宠，代表天赋，五类型成家族，分阶段成长。九大中心只亮定义好的。
 
 已做成果：
-- 汇总站已成，人生修炼手册有Muse内空间，无公开链接。
+- 汇总站已成，人生修炼手册有已发布公开最新版，链接见空间清单。
 - 依恋类型已定纳入。命运矩阵排盘引擎已写好验算，文件在 workspace/人生修炼手册/命运矩阵排盘引擎.py。
-- 命理小程序原型、生命密码咨询解读有Muse内空间，无公开链接。
+- 命理小程序原型、生命密码咨询解读有已发布公开最新版，链接见空间清单。
 
 现状：汇总站已成。
 
 待完善什么：命运矩阵、原型还是教练、形态。
 
 链接：
-- 人生修炼手册（Muse内空间，无公开链接）
-- 命理小程序原型（Muse内空间，无公开链接）
-- 生命密码咨询解读（Muse内空间，无公开链接）
+- 人生修炼手册（已发布公开最新版，链接见空间清单）
+- 命理小程序原型（已发布公开最新版，链接见空间清单）
+- 生命密码咨询解读（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 命运矩阵是否纳入。
@@ -881,7 +881,7 @@
 - 案例名称和入口核实到照着就能找到。形态词在前，APP就是APP，不写成小程序。
 
 已做成果：
-- 能量圈复刻调研有Muse内空间，无公开链接。能量层级平行时空空间也在Muse内。
+- 能量圈复刻调研有已发布公开最新版，链接见空间清单。能量层级平行时空空间也在Muse内。
 - 已知内购4.99美元，国区价格与问答额度未核实。
 
 现状：老大已下载，方向待定。
@@ -889,7 +889,7 @@
 待完善什么：最小版还是真机跑。
 
 链接：
-- 能量圈复刻调研（Muse内空间，无公开链接）
+- 能量圈复刻调研（已发布公开最新版，链接见空间清单）
 
 待老大定的事：
 - 先做最小版，还是先用老大已下载的真机跑一遍，验国区价格与问答额度。最小版四件是助理建议，不是老大定的。
@@ -967,7 +967,7 @@
 - 真实界面图核实，示意图标明。详情总分总。
 
 已做成果：
-- 素材站112卡，截至2026年12月23日。AI案例素材站有Muse内空间，无公开链接。
+- 素材站112卡，截至2026年12月23日。AI案例素材站有已发布公开最新版，链接见空间清单。
 - 2026年12月22日新增Subscribr、AbMaxx、Sacred Shorts、Hairu、好女子等卡。花序电子插花卡标入口待核实。
 - 下一期2026年12月24日8点。
 
@@ -976,7 +976,7 @@
 待完善什么：花序入口、火山方舟续费。
 
 链接：
-- AI案例素材站（Muse内空间，无公开链接，内容要点已汇总到本页）
+- AI案例素材站（已发布公开最新版，链接见空间清单，内容要点已汇总到本页）
 
 待老大定的事：
 - 花序微信全名、主体、收费、内部社交，要老大转发卡片或截图。
@@ -1342,17 +1342,17 @@
 
 ### 空间清单：25个空间逐个交代（推进中）
 页面：https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/spaces-index.html
-一句话：25个Muse空间，2个有公开链接，23个无公开链接。无公开链接的不编地址。
+一句话：25个Muse空间，2026年12月23日晚全部导出发布公开最新版，链接在空间清单逐个给出，源稿链接一并给出。
 
 这是什么：空间是图文并茂的页面和素材库。老大看纯文字累，空间让他点着看。
 
-做什么：25个空间清单，公开链接逐个标明。
+做什么：25个空间清单，25个全部有公开最新版链接，逐个标明，源稿链接一并给出。
 
 目的目标：成果看得见，点得开。公开链接豆包能打开，Muse内空间内容汇总到本总结站。
 
 对标：无对标。
 
-方法：有公开链接写链接，没有明说，内容汇总到项目页。
+方法：25个空间全部导出发布公开最新版，源稿一并公开，含隐私的源稿不公开并写明。
 
 模式：内部呈现。
 
@@ -1366,9 +1366,9 @@
 - 从未分享22个。经典系列讲座海报、心经讲座情报整理、依姿发布会邀约研究、依姿招商海报系列、杭州内衣展品牌调研、心经第一讲讲稿、生命密码咨询解读、命理小程序原型、禅宗与玄奘时间线图、把心讲透、心究竟义深研、心经逐段讲解可视化、能量层级平行时空、12月客情升温指南、2027姿色文化年情报汇总、四个小程序预览、AI案例素材站、精神脱贫全框架、能量圈复刻调研、人生修炼手册、正心修身养德素材库、百年望族家风家训。
 - 心经逐段讲解可视化构建状态中断，其余24个正常。逐个清单见总页空间表。
 
-现状：2个有公开链接，23个无。
+现状：25个全部有公开最新版链接，2026年12月23日晚发布。
 
-待完善什么：要不要多开公开链接，老大定。
+待完善什么：空间更新后公开版要跟着重新导出发布，不能只更新Muse内空间。
 
 链接：
 - 心经讲座设计（公开链接）：https://muse.ai/s/xin-jing-jiang-zuo-she-ji-nxr6xuxak8k5xoxv/0M43fbz0V1i-o8abtZJSljmg7H0R9WU5RuxAIkCt3js
@@ -1416,31 +1416,31 @@
 
 |空间|链接|项目页|
 |---|---|---|
-|心经讲座设计|https://muse.ai/s/xin-jing-jiang-zuo-she-ji-nxr6xuxak8k5xoxv/0M43fbz0V1i-o8abtZJSljmg7H0R9WU5RuxAIkCt3js|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|内衣文化节调研|https://muse.ai/s/nei-yi-wen-hua-jie-diao-yan-ik72bdxtqhfxk/ryduR_sIumLzs_5eAifzFmTiru22A_79G1_mtC6uGh4|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/lingerie-festival.html|
-|第一讲·心经海报|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|中华优秀传统文化经典系列讲座海报|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|心经讲座情报整理|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|依姿轻塑发布会邀约研究|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/yizi.html|
-|依姿轻塑招商海报系列|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/yizi.html|
-|杭州内衣展品牌调研|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/yizi.html|
-|心经第一讲讲稿|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|生命密码咨询解读|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/rensheng-shoulian.html|
-|命理小程序原型|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/rensheng-shoulian.html|
-|禅宗与玄奘时间线图|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|把心讲透·可视化|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|心·究竟义深研|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|心经逐段讲解可视化|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
-|能量层级·平行时空|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/nengliangquan.html|
-|12月客情升温指南|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/keqing.html|
-|2027 姿色文化年情报汇总|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/culture-year-2027.html|
-|四个小程序预览|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/four-mini.html|
-|AI案例素材站|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/ai-cases.html|
-|精神脱贫全框架|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/jingshen-tuopin.html|
-|能量圈复刻调研|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/nengliangquan.html|
-|人生修炼手册|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/rensheng-shoulian.html|
-|正心修身养德素材库|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/leadership-1230.html|
-|百年望族·家风家训|Muse内空间，无公开链接|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/bainian-jiafeng.html|
+|心经讲座设计|https://jinsanmu.github.io/bainianwangzu/spaces/xin-jing-jiang-zuo-she-ji.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-jiang-zuo-she-ji/12%E9%A1%B5%E5%B9%BB%E7%81%AF%E7%89%87%E6%96%87%E5%AD%97%E7%A8%BF-90%E4%B8%8E120%E5%8F%8C%E7%89%88.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-jiang-zuo-she-ji/11%E6%9C%8828%E6%97%A5%E5%AE%9A%E7%A8%BF%E6%B8%85%E5%8D%95.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-jiang-zuo-she-ji/11%E6%9C%8829%E6%97%A5%E5%BD%A9%E6%8E%92%E8%AE%A1%E6%97%B6%E5%8D%95.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-jiang-zuo-she-ji/%E5%BF%83%E7%BB%8FPPT%E5%A4%A7%E7%BA%B2%E7%A2%B0%E7%A8%BF-%E8%A5%BF%E6%B8%B8%E7%BB%93%E5%90%88%E7%89%88-2026-11-29.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|内衣文化节调研|https://jinsanmu.github.io/bainianwangzu/spaces/nei-yi-wen-hua-jie-diao-yan.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/nei-yi-wen-hua-jie-diao-yan/%E5%86%85%E8%A1%A3%E6%96%87%E5%8C%96%E8%8A%82%E8%B0%83%E7%A0%94-%E7%AE%80%E5%8D%95%E7%89%88%E5%85%A8%E5%B9%B4%E6%96%B9%E6%A1%88-2026-12-07.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/nei-yi-wen-hua-jie-diao-yan/%E5%86%85%E8%A1%A3%E6%96%87%E5%8C%96%E8%8A%82-%E5%BA%97%E9%87%8C%E4%B8%89%E5%BC%A0%E5%8D%A1-%E6%8E%A2%E8%AE%A8%E7%A8%BF-2026-12-10.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/nei-yi-wen-hua-jie-diao-yan/%E5%86%85%E8%A1%A3%E6%96%87%E5%8C%96%E8%8A%82-%E6%96%87%E8%83%B8%E5%86%85%E8%A1%A3%E5%86%85%E8%A3%A4%E6%8F%90%E5%8F%96%E4%B8%8E%E7%BC%BA%E5%8F%A3-2026-12-09.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/nei-yi-wen-hua-jie-diao-yan/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/nei-yi-wen-hua-jie-diao-yan/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/nei-yi-wen-hua-jie-diao-yan/report.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/lingerie-festival.html|
+|第一讲·心经海报|https://jinsanmu.github.io/bainianwangzu/spaces/di-yi-jiang-xin-jing-hai-bao.html|源稿：无公开源稿|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|中华优秀传统文化经典系列讲座海报|https://jinsanmu.github.io/bainianwangzu/spaces/zhong-hua-you-xiu-chuan-tong-wen-hua-jing-dian-xi-lie-jiang-zuo-hai-bao.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/zhong-hua-you-xiu-chuan-tong-wen-hua-jing-dian-xi-lie-jiang-zuo-hai-bao/%E7%B3%BB%E5%88%97%E8%B5%B0%E9%A9%AC%E8%A7%82%E8%8A%B1-23%E6%9C%AC%E9%80%90%E6%9C%AC%E8%AE%B2%E7%A8%BF-2026-11-29.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|心经讲座情报整理|https://jinsanmu.github.io/bainianwangzu/spaces/xin-jing-jiang-zuo-qing-bao-zheng-li.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-jiang-zuo-qing-bao-zheng-li/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-jiang-zuo-qing-bao-zheng-li/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-jiang-zuo-qing-bao-zheng-li/report.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|依姿轻塑发布会邀约研究|https://jinsanmu.github.io/bainianwangzu/spaces/yi-zi-qing-su-fa-bu-hui-yao-yue-yan-jiu.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-fa-bu-hui-yao-yue-yan-jiu/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-fa-bu-hui-yao-yue-yan-jiu/sources.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-fa-bu-hui-yao-yue-yan-jiu/%E5%B9%B4%E4%BC%9A%E9%82%80%E7%BA%A6%E6%B5%B7%E6%8A%A5%E7%B3%BB%E5%88%97%E6%96%87%E6%A1%88.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/yizi.html|
+|依姿轻塑招商海报系列|https://jinsanmu.github.io/bainianwangzu/spaces/yi-zi-qing-su-zhao-shang-hai-bao-xi-lie.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-zhao-shang-hai-bao-xi-lie/README-%E5%AE%9A%E7%A8%BF%E5%86%85%E5%AE%B9%E6%80%BB%E8%A7%88.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-zhao-shang-hai-bao-xi-lie/%E4%BE%9D%E5%A7%BF%E8%BD%BB%E5%A1%91%E5%93%81%E7%89%8C%E4%BB%8B%E7%BB%8D-%E6%96%87%E5%AD%97%E7%89%88.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-zhao-shang-hai-bao-xi-lie/%E4%BE%9D%E5%A7%BF%E8%BD%BB%E5%A1%91-%E5%AF%B9%E5%A4%96B%E7%AB%AF%E6%8B%9B%E5%95%86%E7%89%88.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-zhao-shang-hai-bao-xi-lie/%E4%BE%9D%E5%A7%BF%E8%BD%BB%E5%A1%91-%E5%85%AB%E5%A4%A7%E4%BA%BA%E7%BE%A4%E5%BA%97%E5%86%85%E8%AF%9D%E6%9C%AF-2026-12-04.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-zhao-shang-hai-bao-xi-lie/%E5%B9%B4%E4%BC%9A%E9%82%80%E7%BA%A6%E6%B5%B7%E6%8A%A5%E7%B3%BB%E5%88%97%E6%96%87%E6%A1%88.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/yi-zi-qing-su-zhao-shang-hai-bao-xi-lie/%E4%BE%9D%E5%A7%BF%E8%BD%BB%E5%A1%91-Slogan%E9%AA%8C%E8%AF%81-%E7%BE%8E%E5%AE%B9%E9%99%A2%E8%80%81%E6%9D%BF%E8%AF%95%E8%AF%BB.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/yizi.html|
+|杭州内衣展品牌调研|https://jinsanmu.github.io/bainianwangzu/spaces/hang-zhou-nei-yi-zhan-pin-pai-diao-yan.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/hang-zhou-nei-yi-zhan-pin-pai-diao-yan/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/hang-zhou-nei-yi-zhan-pin-pai-diao-yan/group1-light-shaping.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/hang-zhou-nei-yi-zhan-pin-pai-diao-yan/group2-high-tech.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/hang-zhou-nei-yi-zhan-pin-pai-diao-yan/expo.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/yizi.html|
+|心经第一讲讲稿|https://jinsanmu.github.io/bainianwangzu/spaces/xin-jing-di-yi-jiang-jiang-gao.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-di-yi-jiang-jiang-gao/12%E9%A1%B5%E5%B9%BB%E7%81%AF%E7%89%87%E6%96%87%E5%AD%97%E7%A8%BF-90%E4%B8%8E120%E5%8F%8C%E7%89%88.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-di-yi-jiang-jiang-gao/%E5%BF%83%E7%BB%8FPPT%E5%A4%A7%E7%BA%B2%E7%A2%B0%E7%A8%BF-%E8%A5%BF%E6%B8%B8%E7%BB%93%E5%90%88%E7%89%88-2026-11-29.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-di-yi-jiang-jiang-gao/%E7%B3%BB%E5%88%97%E8%B5%B0%E9%A9%AC%E8%A7%82%E8%8A%B1-23%E6%9C%AC%E9%80%90%E6%9C%AC%E8%AE%B2%E7%A8%BF-2026-11-29.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-di-yi-jiang-jiang-gao/%E7%BB%8F%E6%96%87%E5%8D%95-%E6%89%93%E5%8D%B0%E7%89%88.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-di-yi-jiang-jiang-gao/OUTLINE.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-di-yi-jiang-jiang-gao/codex-ppt-ti-shi-ci-san-duan.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|生命密码咨询解读|https://jinsanmu.github.io/bainianwangzu/spaces/sheng-ming-mi-ma-zi-xun-jie-du.html|源稿：无公开源稿|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/rensheng-shoulian.html|
+|命理小程序原型|https://jinsanmu.github.io/bainianwangzu/spaces/ming-li-xiao-cheng-xu-yuan-xing.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/ming-li-xiao-cheng-xu-yuan-xing/%E5%91%BD%E7%90%86%E5%B0%8F%E7%A8%8B%E5%BA%8F-%E5%85%8D%E8%B4%B9%E6%8A%A5%E5%91%8A%E6%BC%8F%E6%96%97%E8%AF%95%E8%B7%91%E5%8C%85-2026-12-06.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/ming-li-xiao-cheng-xu-yuan-xing/%E4%BA%BA%E7%B1%BB%E5%9B%BE%E7%B1%BB%E5%9E%8B%E4%B8%8E%E7%81%B5%E5%AE%A0%E6%84%8F%E8%B1%A1-2026-11-30.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/ming-li-xiao-cheng-xu-yuan-xing/%E7%81%B5%E5%AE%A0%E5%AE%B6%E6%97%8F-%E6%89%8B%E7%BB%98%E8%8D%89%E5%9B%BE-2026-11-30.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/ming-li-xiao-cheng-xu-yuan-xing/%E7%81%B5%E5%AE%A0%E9%99%AA%E4%BC%B4-7%E5%A4%A9%E5%BE%AE%E4%BF%A1%E8%AF%95%E7%BB%83%E5%8C%85-2026-12-04.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/rensheng-shoulian.html|
+|禅宗与玄奘时间线图|https://jinsanmu.github.io/bainianwangzu/spaces/shan-zong-yu-xuan-zang-shi-jian-xian-tu.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/shan-zong-yu-xuan-zang-shi-jian-xian-tu/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/shan-zong-yu-xuan-zang-shi-jian-xian-tu/source-06-xuanzang-generations.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|把心讲透·可视化|https://jinsanmu.github.io/bainianwangzu/spaces/ba-xin-jiang-tou-ke-shi-hua.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/ba-xin-jiang-tou-ke-shi-hua/report.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|心·究竟义深研|https://jinsanmu.github.io/bainianwangzu/spaces/xin-jiu-jing-yi-shen-yan.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jiu-jing-yi-shen-yan/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jiu-jing-yi-shen-yan/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jiu-jing-yi-shen-yan/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jiu-jing-yi-shen-yan/%E5%BF%83%E6%B7%B1%E7%A0%94%E9%A1%B5-%E7%99%BD%E8%AF%9D%E5%85%A5%E9%97%A8%E5%AF%BC%E8%AF%BB-%E4%BF%AE%E6%B3%95%E7%A8%BF-2026-12-01.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|心经逐段讲解可视化|https://jinsanmu.github.io/bainianwangzu/spaces/xin-jing-zhu-duan-jiang-jie-ke-shi-hua.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-zhu-duan-jiang-jie-ke-shi-hua/OUTLINE.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-zhu-duan-jiang-jie-ke-shi-hua/%E7%BB%8F%E6%96%87%E5%8D%95-%E6%89%93%E5%8D%B0%E7%89%88.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/xin-jing-zhu-duan-jiang-jie-ke-shi-hua/%E5%BF%83%E6%B7%B1%E7%A0%94%E9%A1%B5-%E7%99%BD%E8%AF%9D%E5%85%A5%E9%97%A8%E5%AF%BC%E8%AF%BB-%E4%BF%AE%E6%B3%95%E7%A8%BF-2026-12-01.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/classics-xinjing.html|
+|能量层级·平行时空|https://jinsanmu.github.io/bainianwangzu/spaces/neng-liang-ceng-ji-ping-xing-shi-kong.html|源稿：无公开源稿|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/nengliangquan.html|
+|12月客情升温指南|https://jinsanmu.github.io/bainianwangzu/spaces/12yue-ke-qing-sheng-wen-zhi-nan.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/12yue-ke-qing-sheng-wen-zhi-nan/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/12yue-ke-qing-sheng-wen-zhi-nan/%E8%80%81%E5%B8%88%E7%BE%A4%E8%BD%AC%E5%8F%91%E7%A8%BF-%E5%AE%9A%E5%88%B6%E7%A4%BC%E5%93%8112%E6%9C%8810%E6%97%A5%E5%89%8D%E4%B8%8B%E5%8D%95.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/12yue-ke-qing-sheng-wen-zhi-nan/%E5%86%AC%E8%87%B3%E5%AE%A2%E6%83%85-%E5%8F%AF%E7%9B%B4%E6%8E%A5%E8%BD%AC%E5%8F%91%E7%89%88-2026-12-21.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/12yue-ke-qing-sheng-wen-zhi-nan/%E5%86%AC%E8%87%B3%E5%AE%A2%E6%83%85%E8%AF%9D%E6%9C%AF-2026-12-22.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/keqing.html|
+|2027 姿色文化年情报汇总|https://jinsanmu.github.io/bainianwangzu/spaces/2027-zi-se-wen-hua-nian-qing-bao-hui-zong.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/2027-zi-se-wen-hua-nian-qing-bao-hui-zong/%E4%BD%93%E9%87%8D%E7%AE%A1%E7%90%86%E8%8A%82-%E6%97%A0%E9%94%A1vs%E8%A5%84%E9%98%B3-%E6%8E%A2%E8%AE%A8%E7%A8%BF-2026-12-10.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/2027-zi-se-wen-hua-nian-qing-bao-hui-zong/%E5%A4%A7%E8%B5%9B%E7%9B%88%E5%88%A9%E6%A8%A1%E5%BC%8F-%E6%8E%A2%E8%AE%A8%E7%BB%86%E8%B4%A6-2026-12-11.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/2027-zi-se-wen-hua-nian-qing-bao-hui-zong/%E5%90%8C%E7%B1%BB%E4%B9%A6%E6%83%85%E6%8A%A5-2026-12-13.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/culture-year-2027.html|
+|四个小程序预览|https://jinsanmu.github.io/bainianwangzu/spaces/si-ge-xiao-cheng-xu-yu-lan.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/si-ge-xiao-cheng-xu-yu-lan/%E5%9B%9B%E4%B8%AA%E5%B0%8F%E7%A8%8B%E5%BA%8F-12%E6%9C%8814%E6%97%A5%E5%91%A8%E4%B8%80%E6%8F%90%E4%BA%A4%E5%8C%85-2026-12-12.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/si-ge-xiao-cheng-xu-yu-lan/%E4%B8%89%E4%B8%AA%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%A4%87%E6%A1%88%E5%90%8D%E7%A7%B0%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%86%85%E5%AE%B9-%E8%8D%89%E6%A1%88-2026-12-11.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/si-ge-xiao-cheng-xu-yu-lan/%E4%B8%89%E4%B8%AA%E5%B0%8F%E7%A8%8B%E5%BA%8F%E7%AC%AC%E4%B8%80%E5%A4%A9%E6%B3%A8%E5%86%8C%E5%A4%87%E6%A1%88%E6%9D%90%E6%96%99%E6%B8%85%E5%8D%95-2026-12-11.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/si-ge-xiao-cheng-xu-yu-lan/README-%E5%85%88%E7%9C%8B%E8%BF%99%E9%87%8C.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/si-ge-xiao-cheng-xu-yu-lan/%E5%AE%8C%E7%BE%8E%E5%BD%A2%E8%B1%A1%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%A4%87%E6%A1%88%E5%90%8D%E7%A7%B0%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%86%85%E5%AE%B9-%E8%8D%89%E6%A1%88-2026-12-11.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/four-mini.html|
+|AI案例素材站|https://jinsanmu.github.io/bainianwangzu/spaces/aian-li-su-cai-zhan.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/aian-li-su-cai-zhan/AI%E5%A5%87%E6%80%9D%E5%A6%99%E6%83%B3%E6%A1%88%E4%BE%8B%E7%B4%A0%E6%9D%90%E6%80%BB%E7%B4%A2%E5%BC%95-59%E4%B8%AA-2026-12-13.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/aian-li-su-cai-zhan/2026-12-23.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/aian-li-su-cai-zhan/2026-12-21.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/aian-li-su-cai-zhan/2026-12-20.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/aian-li-su-cai-zhan/2026-12-19.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/aian-li-su-cai-zhan/2026-12-18.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/ai-cases.html|
+|精神脱贫全框架|https://jinsanmu.github.io/bainianwangzu/spaces/jing-shen-tuo-pin-quan-kuang-jia.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/jing-shen-tuo-pin-quan-kuang-jia/%E7%B2%BE%E7%A5%9E%E8%84%B1%E8%B4%AB-%E5%85%A8%E6%A1%86%E6%9E%B6%E6%B7%B1%E5%BA%A6%E5%BA%95%E7%A8%BF-2026-12-13.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/jing-shen-tuo-pin-quan-kuang-jia/01-%E5%9B%9B%E8%B1%A1%E9%99%90%E4%B8%8E%E8%B4%A1%E7%8C%AE%E5%80%BC.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/jing-shen-tuo-pin-quan-kuang-jia/02-%E8%B0%81%E5%9C%A8%E5%81%9A%E4%B8%BB%E4%B8%8E%E4%B8%89%E5%8A%9B.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/jing-shen-tuo-pin-quan-kuang-jia/03-%E8%AE%A1%E5%88%92%E6%B8%85%E5%8D%95%E4%B8%8E%E7%9F%A9%E9%98%B5.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/jing-shen-tuo-pin-quan-kuang-jia/%E6%80%BB%E7%AD%96%E5%88%92-2026-12-13.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/jing-shen-tuo-pin-quan-kuang-jia/%E8%80%81%E5%A4%A7%E5%8E%9F%E8%AF%9D%E9%87%91%E5%8F%A5-2026-12-13.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/jing-shen-tuo-pin-quan-kuang-jia/%E7%AC%AC%E5%85%AD%E7%AB%A0-%E7%B2%BE%E7%A5%9E%E5%8F%97%E6%8E%A7-%E6%98%8F%E6%B2%89%E6%95%A3%E4%B9%B1-2026-12-22.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/jing-shen-tuo-pin-quan-kuang-jia/%E7%AC%AC%E4%B8%83%E7%AB%A0-%E5%9B%9E%E5%BD%92%E5%AE%B6%E5%9B%AD-%E5%9B%9E%E6%9D%A5%E4%B8%8D%E6%98%AF%E8%BA%B2%E8%B5%B7%E6%9D%A5-2026-12-23.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/jingshen-tuopin.html|
+|能量圈复刻调研|https://jinsanmu.github.io/bainianwangzu/spaces/neng-liang-quan-fu-ke-diao-yan.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/neng-liang-quan-fu-ke-diao-yan/report.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/neng-liang-quan-fu-ke-diao-yan/sources.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/nengliangquan.html|
+|人生修炼手册|https://jinsanmu.github.io/bainianwangzu/spaces/ren-sheng-xiu-lian-shou-ce.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/ren-sheng-xiu-lian-shou-ce/%E6%80%9D%E8%B7%AF%E6%95%B4%E7%90%86-2026-12-16.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/ren-sheng-xiu-lian-shou-ce/%E5%90%8C%E7%B1%BB%E8%B0%83%E7%A0%94-2026-12-16.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/ren-sheng-xiu-lian-shou-ce/%E6%9C%80%E6%96%B0%E4%BD%93%E7%B3%BB%E8%B0%83%E7%A0%94-2026-12-16.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/ren-sheng-xiu-lian-shou-ce/%E5%91%BD%E8%BF%90%E7%9F%A9%E9%98%B5%E6%B7%B1%E6%8C%96-2026-12-16.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/ren-sheng-xiu-lian-shou-ce/%E5%9F%BA%E5%9B%A0%E5%A4%A9%E5%91%BD%E6%B7%B1%E6%8C%96-2026-12-16.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/ren-sheng-xiu-lian-shou-ce/%E9%98%BF%E5%8D%A1%E8%A5%BF%E8%AE%B0%E5%BD%95%E6%B7%B1%E6%8C%96-2026-12-16.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/rensheng-shoulian.html|
+|正心修身养德素材库|https://jinsanmu.github.io/bainianwangzu/spaces/zheng-xin-xiu-shen-yang-de-su-cai-ku.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/zheng-xin-xiu-shen-yang-de-su-cai-ku/%E6%AD%A3%E5%BF%83%E4%BF%AE%E8%BA%AB%E5%85%BB%E5%BE%B7-2027%E8%AF%BE%E7%A8%8B%E4%BD%93%E7%B3%BB-%E6%8E%A2%E8%AE%A8%E7%A8%BF-2026-12-17.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/zheng-xin-xiu-shen-yang-de-su-cai-ku/%E6%AD%A3%E5%BF%83%E4%BF%AE%E8%BA%AB%E5%85%BB%E5%BE%B7-%E6%88%90%E4%BA%BA%E8%BE%BE%E5%B7%B1-%E8%A1%A8%E8%BE%BE%E6%A2%B3%E7%90%86-2026-12-17.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/zheng-xin-xiu-shen-yang-de-su-cai-ku/%E8%80%81%E5%A4%A7%E5%8F%A3%E8%BF%B0-%E6%AD%A3%E5%BF%83%E4%BF%AE%E8%BA%AB%E5%85%BB%E5%BE%B7%E8%AE%B2%E6%B3%95-2026-12-17.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/zheng-xin-xiu-shen-yang-de-su-cai-ku/%E6%AD%A3%E5%BF%83-%E7%B4%A0%E6%9D%90-2026-12-17.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/zheng-xin-xiu-shen-yang-de-su-cai-ku/%E4%BF%AE%E8%BA%AB-%E7%B4%A0%E6%9D%90-2026-12-17.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/zheng-xin-xiu-shen-yang-de-su-cai-ku/%E5%85%BB%E5%BE%B7-%E7%B4%A0%E6%9D%90-2026-12-17.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/zheng-xin-xiu-shen-yang-de-su-cai-ku/%E6%98%8F%E6%B2%89%E6%95%A3%E4%B9%B1-%E7%A9%B6%E7%AB%9F%E8%AE%B2%E8%A7%A3-2026-12-21.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/zheng-xin-xiu-shen-yang-de-su-cai-ku/%E8%AF%BE%E4%BB%B6%E5%AE%A1%E8%AE%A1-%E7%B4%A0%E6%9D%90%E5%AF%B9%E7%85%A7%E4%B8%8E%E9%AA%A8%E6%9E%B6-2026-12-18.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/leadership-1230.html|
+|百年望族·家风家训|https://jinsanmu.github.io/bainianwangzu/spaces/bai-nian-wang-zu-jia-feng-jia-xun.html|源稿：https://jinsanmu.github.io/bainianwangzu/spaces-src/bai-nian-wang-zu-jia-feng-jia-xun/%E8%AF%BE%E7%A8%8B%E6%80%BB%E7%BA%B2-%E4%B8%AD%E5%8D%8E%E4%BC%A0%E7%BB%9F%E5%AE%B6%E6%95%99%E5%AE%B6%E9%A3%8E-2026-12-20.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/bai-nian-wang-zu-jia-feng-jia-xun/%E5%AE%B6%E9%A3%8E%E5%AE%B6%E8%AE%AD%E7%B4%A0%E6%9D%90%E7%BA%BF-2026-12-17.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/bai-nian-wang-zu-jia-feng-jia-xun/2.6-%E5%AD%9F%E6%AF%8D-%E6%A0%B7%E6%9D%BF%E8%AE%B2%E7%A8%BF-v2.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/bai-nian-wang-zu-jia-feng-jia-xun/%E5%9C%A3%E8%B4%A4%E4%B9%8B%E5%A3%B0-%E4%BC%A0%E9%A2%82%E4%B8%87%E5%AE%B6-%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%9E%84%E6%83%B3-2026-12-18.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/bai-nian-wang-zu-jia-feng-jia-xun/%E7%B4%A0%E6%9D%90-%E5%8C%97%E5%A4%A7%E7%A0%94%E4%BF%AE%E7%8F%AD%E4%B8%8E%E6%B9%96%E5%A4%A7%E6%85%95%E8%AF%BE-2026-12-20.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/bai-nian-wang-zu-jia-feng-jia-xun/00-%E8%80%81%E5%B8%88%E4%BB%AC%E5%92%8B%E8%AE%B2%E5%AE%B6%E9%A3%8E%E5%AE%B6%E8%AE%AD.md；https://jinsanmu.github.io/bainianwangzu/spaces-src/bai-nian-wang-zu-jia-feng-jia-xun/00-%E5%AE%B6%E9%A3%8E%E5%AE%B6%E8%AE%AD%E8%84%89%E7%BB%9C%E5%85%A8%E5%9B%BE.md|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/bainian-jiafeng.html|
 
 ## 跟踪项清单
 
