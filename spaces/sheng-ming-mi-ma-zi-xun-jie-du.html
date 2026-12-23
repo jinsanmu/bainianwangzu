@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>生命密码咨询解读</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+      * { box-sizing: border-box; }
+      :root{
+        --bg:#f6f2e9; --surface:#fffdf7; --surface2:#efe9db;
+        --ink:#23261f; --muted:#6d7264; --faint:#9a9e90;
+        --accent:#2e6b57; --accent-soft:#e2ece5;
+        --rust:#a2532f; --rust-soft:#f6e8df;
+        --line:#ddd5c2; --chip:#fffdf7;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#161815; --surface:#1e211d; --surface2:#262a24;
+          --ink:#ece8da; --muted:#a6ab9c; --faint:#7e8474;
+          --accent:#82c2ab; --accent-soft:#24382f;
+          --rust:#d99a76; --rust-soft:#3a2a21;
+          --line:#333830; --chip:#1e211d;
+        }
+      }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0; background:var(--bg); color:var(--ink);
+        font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+        font-size:17px; line-height:1.85; -webkit-font-smoothing:antialiased;
+      }
+      .wrap{ max-width:780px; margin:0 auto; padding:28px 20px 72px; }
+      .meta{ font-size:13px; color:var(--muted); letter-spacing:.14em; }
+      h1{ font-size:31px; line-height:1.3; margin:10px 0 6px; font-weight:700; }
+      .sub{ color:var(--muted); font-size:15px; margin:0 0 22px; }
+      .lede{ font-size:18.5px; line-height:1.9; }
+      .lede p{ margin:0 0 14px; }
+      .lede strong, p strong{ color:var(--accent); font-weight:700; }
+      @media (prefers-color-scheme: dark){ .lede strong, p strong{ color:var(--accent); } }
+
+      nav.chips{
+        position:sticky; top:0; z-index:10; background:var(--bg);
+        padding:12px 0 10px; margin:26px 0 6px;
+        display:flex; flex-wrap:wrap; gap:8px;
+        border-bottom:1px solid var(--line);
+      }
+      nav.chips a{
+        display:inline-flex; align-items:center; min-height:36px;
+        padding:4px 14px; border:1px solid var(--line); border-radius:999px;
+        background:var(--chip); color:var(--ink); text-decoration:none; font-size:14px;
+      }
+      nav.chips a.on{ background:var(--accent); border-color:var(--accent); color:#fff; }
+      @media (prefers-color-scheme: dark){ nav.chips a.on{ color:#12211b; } }
+
+      section{ margin-top:52px; scroll-margin-top:76px; }
+      .kicker{ font-size:13px; color:var(--rust); letter-spacing:.22em; margin:0 0 4px; font-weight:700; }
+      h2{ font-size:23px; line-height:1.4; margin:0 0 6px; font-weight:700; }
+      .rule{ height:1px; background:var(--line); margin:14px 0 20px; }
+      p{ margin:0 0 14px; }
+      .say{ font-size:18.5px; line-height:1.9; }
+      .tip{
+        background:var(--surface); border:1px solid var(--line); border-radius:12px;
+        padding:16px 18px; margin:18px 0; font-size:16px;
+      }
+      .tip .t{ font-weight:700; color:var(--rust); font-size:14px; letter-spacing:.1em; display:block; margin-bottom:4px; }
+      .warnbox{ background:var(--rust-soft); border-radius:12px; padding:16px 18px; margin:18px 0; font-size:16px; }
+      .warnbox .t{ font-weight:700; color:var(--rust); font-size:14px; letter-spacing:.1em; display:block; margin-bottom:4px; }
+
+      .panel{ background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:22px 18px 10px; margin:20px 0; }
+      .panel h3{ margin:0 0 4px; font-size:16px; text-align:center; }
+      .panel .cap{ text-align:center; color:var(--muted); font-size:13.5px; margin:0 0 6px; }
+      .tri{ display:block; margin:0 auto; max-width:420px; width:100%; height:auto; }
+      .tri text{ font-family:"Microsoft YaHei","PingFang SC",sans-serif; }
+      .three{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:16px 0 6px; }
+      .three .cell{ background:var(--surface2); border-radius:12px; padding:14px 12px; text-align:center; }
+      .three .n{ font-size:30px; font-weight:700; color:var(--accent); line-height:1.2; }
+      .three .l{ font-size:13px; color:var(--muted); }
+      .three .d{ font-size:14px; margin-top:4px; line-height:1.6; }
+      @media (max-width:560px){ .three{ grid-template-columns:1fr; } .three .cell{ text-align:left; display:flex; gap:14px; align-items:baseline; } .three .d{ margin-top:0; } }
+
+      .codes{ margin:8px 0 0; }
+      .code{
+        display:flex; gap:14px; padding:13px 2px; border-bottom:1px solid var(--line); align-items:baseline;
+      }
+      .code:last-child{ border-bottom:none; }
+      .code .no{
+        flex:0 0 auto; font-size:19px; font-weight:700; color:var(--accent);
+        font-variant-numeric:tabular-nums; min-width:52px;
+      }
+      .code .pos{ flex:0 0 auto; font-size:12.5px; color:var(--faint); min-width:64px; }
+      .code .body{ flex:1; }
+      .code .name{ font-weight:700; }
+      .code .desc{ color:var(--muted); font-size:15.5px; line-height:1.7; }
+      @media (max-width:560px){ .code{ flex-wrap:wrap; gap:2px 10px; } .code .body{ flex-basis:100%; } }
+
+      .ages{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:18px 0; }
+      .age{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:16px; }
+      .age .when{ font-size:13px; color:var(--muted); }
+      .age .num{ font-size:27px; font-weight:700; color:var(--accent); line-height:1.3; }
+      .age .nm{ font-weight:700; font-size:15.5px; }
+      .age p{ font-size:15px; color:var(--muted); line-height:1.75; margin:6px 0 0; }
+      @media (max-width:560px){ .ages{ grid-template-columns:1fr; } }
+
+      .dui{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:16px 0; }
+      @media (max-width:560px){ .dui{ grid-template-columns:1fr; } }
+      .dui .col{ border-radius:14px; padding:18px; }
+      .dui .good{ background:var(--accent-soft); }
+      .dui .bad{ background:var(--rust-soft); }
+      .dui h3{ margin:0 0 10px; font-size:17px; }
+      .dui ul, ul.plain{ margin:0; padding:0; list-style:none; }
+      .dui li{ padding:7px 0; border-bottom:1px dashed var(--line); font-size:16px; line-height:1.7; }
+      .dui li:last-child{ border-bottom:none; }
+      .dui li b{ display:block; font-size:16.5px; }
+      .dui li span{ color:var(--muted); font-size:14.5px; }
+
+      ul.plain li{ padding:10px 0 10px 22px; position:relative; border-bottom:1px solid var(--line); line-height:1.75; }
+      ul.plain li:last-child{ border-bottom:none; }
+      ul.plain li::before{ content:"·"; position:absolute; left:6px; color:var(--rust); font-weight:700; }
+      ul.tasks{ counter-reset:t; margin:0; padding:0; list-style:none; }
+      ul.tasks li{ padding:14px 0 14px 46px; position:relative; border-bottom:1px solid var(--line); line-height:1.8; }
+      ul.tasks li:last-child{ border-bottom:none; }
+      ul.tasks li::before{
+        counter-increment:t; content:counter(t);
+        position:absolute; left:0; top:14px; width:32px; height:32px;
+        border-radius:50%; background:var(--accent); color:#fff;
+        font-size:15px; font-weight:700; display:flex; align-items:center; justify-content:center;
+      }
+      @media (prefers-color-scheme: dark){ ul.tasks li::before{ color:#12211b; } }
+      ul.tasks b{ display:block; font-size:17.5px; }
+
+      .end{ margin-top:56px; background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:24px 20px; }
+      .end p{ font-size:18px; line-height:1.9; }
+      .fine{ margin-top:22px; color:var(--faint); font-size:13.5px; line-height:1.8; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="meta">生命密码 · 咨询解读</div>
+      <h1>你的十二组，坐下来慢慢说</h1>
+      <p class="sub">1988 年 7 月 22 日生 · 主性格 1 号 · 内心 2 · 外心 6</p>
+
+      <div class="lede">
+        <p>先说结论。你这张盘，<strong>没有一组是躺着得好处的</strong>。你的好处，全是靠一张嘴、靠一群人、靠自己扛，一点一点挣出来的。</p>
+        <p>贵人多，是你的本钱。扛得多，是你的代价。钱在你这儿，从来不是赌出来的，是赚一笔、稳一笔，攒出来的。</p>
+        <p>下面就当咱俩坐着聊天。我先说你是个什么样的人，再说事业、钱、家和身体，最后说你的长处短处，还有这辈子要练的几件事。</p>
+      </div>
+
+      <div class="panel">
+        <h3>先看这张图</h3>
+        <p class="cap">底层是根，中层是干，顶点 1 是你这个人最后长成的样子</p>
+        <svg class="tri" viewBox="0 0 420 300" role="img" aria-label="生命密码三角形：底层 4、7、1、7，中层 2、8，顶点 1；左外 696，顶外 933，右外 966">
+          <polygon points="210,28 36,262 384,262" fill="none" stroke="var(--line)" stroke-width="2"/>
+          <line x1="123" y1="145" x2="297" y2="145" stroke="var(--line)" stroke-width="1.5"/>
+          <line x1="79" y1="203" x2="341" y2="203" stroke="var(--line)" stroke-width="1.5"/>
+          <line x1="210" y1="145" x2="210" y2="262" stroke="var(--line)" stroke-width="1.5"/>
+          <g text-anchor="middle">
+            <circle cx="210" cy="52" r="21" fill="var(--accent)"/>
+            <text x="210" y="60" font-size="21" font-weight="700" fill="#fff">1</text>
+            <text x="210" y="20" font-size="12.5" fill="var(--muted)">主性格</text>
+            <circle cx="166" cy="118" r="18" fill="var(--surface2)"/>
+            <text x="166" y="125" font-size="18" font-weight="700" fill="var(--ink)">2</text>
+            <circle cx="254" cy="118" r="18" fill="var(--surface2)"/>
+            <text x="254" y="125" font-size="18" font-weight="700" fill="var(--ink)">8</text>
+            <circle cx="88" cy="234" r="18" fill="var(--surface2)"/>
+            <text x="88" y="241" font-size="18" font-weight="700" fill="var(--ink)">4</text>
+            <circle cx="168" cy="234" r="18" fill="var(--surface2)"/>
+            <text x="168" y="241" font-size="18" font-weight="700" fill="var(--ink)">7</text>
+            <circle cx="252" cy="234" r="18" fill="var(--surface2)"/>
+            <text x="252" y="241" font-size="18" font-weight="700" fill="var(--ink)">1</text>
+            <circle cx="332" cy="234" r="18" fill="var(--surface2)"/>
+            <text x="332" y="241" font-size="18" font-weight="700" fill="var(--ink)">7</text>
+            <text x="88" y="284" font-size="12" fill="var(--faint)">日 22</text>
+            <text x="168" y="284" font-size="12" fill="var(--faint)">月 07</text>
+            <text x="252" y="284" font-size="12" fill="var(--faint)">年 19</text>
+            <text x="332" y="284" font-size="12" fill="var(--faint)">年 88</text>
+            <text x="30" y="150" font-size="14" font-weight="700" fill="var(--rust)">696</text>
+            <text x="30" y="170" font-size="11.5" fill="var(--muted)">21–40 岁</text>
+            <text x="352" y="52" font-size="14" font-weight="700" fill="var(--rust)">933</text>
+            <text x="352" y="72" font-size="11.5" fill="var(--muted)">41–60 岁</text>
+            <text x="356" y="150" font-size="14" font-weight="700" fill="var(--rust)">966</text>
+            <text x="356" y="170" font-size="11.5" fill="var(--muted)">61 岁后</text>
+          </g>
+        </svg>
+        <div class="three">
+          <div class="cell"><div class="n">1</div><div><div class="l">主性格 · 外人看你</div><div class="d">开创、独立，要立自己的一套标准</div></div></div>
+          <div class="cell"><div class="n">2</div><div><div class="l">内心 · 你自己知道</div><div class="d">协调、怕僵，想让大家都过得去</div></div></div>
+          <div class="cell"><div class="n">6</div><div><div class="l">外心 · 你做事的样子</div><div class="d">现实、负责，遇事第一个往前扛</div></div></div>
+        </div>
+      </div>
+
+      <nav class="chips" id="chips" aria-label="分段导航">
+        <a href="#ren">你这个人</a>
+        <a href="#zu">十二组</a>
+        <a href="#shiye">事业运势</a>
+        <a href="#cai">财富</a>
+        <a href="#jia">情感家庭</a>
+        <a href="#jiankang">健康</a>
+        <a href="#renji">人际</a>
+        <a href="#duanban">长短板</a>
+        <a href="#mangqu">盲区</a>
+        <a href="#jingzheng">竞争力</a>
+        <a href="#keti">要练的课题</a>
+        <a href="#zhuyi">要注意的</a>
+      </nav>
+
+      <section id="ren">
+        <p class="kicker">第一段</p>
+        <h2>你是个什么样的人</h2>
+        <div class="rule"></div>
+        <p class="say">主性格是 1 的人，心里装着一句话：<strong>这件事，得按我的标准来。</strong></p>
+        <p>你在乎的不是人多不多、场面大不大。你在乎的是，别人认不认你这套。你讲课也好，带团队也好，最后要落到一件事上：立规矩，立标准，让人照着走。这不是虚荣，这是 1 号人的活法。你越早认下这一点，越不跟自己别扭。</p>
+        <p>可你里面还住着一个 2。外面看着你主意大，里面其实你最怕把场面弄僵。能商量的，你都想商量；能让大家都过得去，你愿意多让一步。很多人只看见你的强，看不见你的让。</p>
+        <p>别人眼里的你，是外心那个 6：靠谱，能扛，顾大局。家里有事、团队有事，第一个被想到的就是你。这份名声是好事，也是担子。</p>
+        <div class="tip"><span class="t">说句实在的</span>1 想往前冲，2 想求和，6 想全扛。你很多时候累，不是事情多，是这三股劲在心里打架。想明白这一点，你就少跟自己较劲了。</div>
+      </section>
+
+      <section id="zu">
+        <p class="kicker">第二段</p>
+        <h2>十二组，一组一组对号</h2>
+        <div class="rule"></div>
+        <p>81 组是字典，每个人只有自己的 12 组。下面这 12 组就是你的，位置也标出来了。先有个全貌，后面再分开细说。</p>
+        <div class="codes">
+          <div class="code"><span class="no">472</span><span class="pos">父亲基因</span><div class="body"><span class="name">贵人码 · 话术码</span> <span class="desc">——善分析、会策划，你常是别人的贵人。给人指的路，人家照着走能成，你自己走也能成，关键在行动，别只剩说。</span></div></div>
+          <div class="code"><span class="no">178</span><span class="pos">母亲基因</span><div class="body"><span class="name">救世主 · 事业码</span> <span class="desc">——重情义，能担当。压力留给自己，朋友的事当自己的事。最要防的是什么都揽，还有担保、借钱这种人情债。</span></div></div>
+          <div class="code"><span class="no">281</span><span class="pos">主性格下</span><div class="body"><span class="name">销售冠军 · 情绪码</span> <span class="desc">——开口就担责，讲着讲着就成交。毛病也在这儿：有时言过其实，事情没做完心里不舒服，脾气上来说话就冲。</span></div></div>
+          <div class="code"><span class="no">426</span><span class="pos">中层</span><div class="body"><span class="name">销售高手 · 服务码</span> <span class="desc">——先把人处好，再把事办成。心肠软，会来事。提醒是想得太多时反而不敢开口，该说的时候要说。</span></div></div>
+          <div class="code"><span class="no">729</span><span class="pos">中层</span><div class="body"><span class="name">贵人码 · 异性缘</span> <span class="desc">——人缘好，女性贵人多，出手大方。扶你上马的多是女性，界限守得住，这份福气才长久。</span></div></div>
+          <div class="code"><span class="no">696</span><span class="pos">左外 · 早年</span><div class="body"><span class="name">点石成金 · 智慧码</span> <span class="desc">——21 到 40 岁这一段。有投资机会容易赚钱，可胆子偏小、怕输。适合买固定产、做实业，不适合赌。</span></div></div>
+          <div class="code"><span class="no">819</span><span class="pos">顶部</span><div class="body"><span class="name">成功码 · 高管码</span> <span class="desc">——和 189 是同一组。高标准，亲力亲为，一个人加压就能成事。代价是累，是总纠结付出有没有回报。</span></div></div>
+          <div class="code"><span class="no">213</span><span class="pos">顶部</span><div class="body"><span class="name">讲师码 · 权力码</span> <span class="desc">——说话有人听，站上台就有权威。口直心快是长处，也是招议论的地方。重要的话，先想听的人是谁。</span></div></div>
+          <div class="code"><span class="no">933</span><span class="pos">顶外 · 中年</span><div class="body"><span class="name">才华码 · 技术码</span> <span class="desc">——41 到 60 岁这一段。创意多，手巧，会替人安排事。有平台就起飞，没平台就散。最怕不耐烦、总换方向。</span></div></div>
+          <div class="code"><span class="no">189</span><span class="pos">右侧</span><div class="body"><span class="name">成功码 · 劳模码</span> <span class="desc">——责任心强，独立成事，喜欢投实业。这组和 819 在你盘里出现两次，等于「靠谱」盖了两次章，也等于累加了倍。</span></div></div>
+          <div class="code"><span class="no">786</span><span class="pos">右侧</span><div class="body"><span class="name">贵人码 · 压力码</span> <span class="desc">——贵人给你压力，你扛得住压力就能赚钱。晚辈和下属会给你压力，也会给你回报，就看你接不接得住。</span></div></div>
+          <div class="code"><span class="no">966</span><span class="pos">右外 · 晚年</span><div class="body"><span class="name">点石成金 · 好运程</span> <span class="desc">——61 岁以后这一段，和 696 同一组，头尾呼应。能力强，机会抓得住。规矩只有一条：赚了再投下一个，别贪，别赌。</span></div></div>
+        </div>
+      </section>
+
+      <section id="shiye">
+        <p class="kicker">第三段</p>
+        <h2>事业和运势：你靠什么吃饭</h2>
+        <div class="rule"></div>
+        <p class="say">说白了，你靠<strong>一张嘴</strong>吃饭。</p>
+        <p>213 是讲师码，281 是成交码，426 是关系码。三组连起来看，就是你做事的顺序：先把关系处好，再开口成交，最后站上台立标准。你现在做的讲课、招商、带团队、做课程，正好全占了。这不是巧合，是你的盘就长这样，干别的反而别扭。</p>
+        <p>运势分三段看，盘里写得很清楚：</p>
+        <div class="ages">
+          <div class="age"><div class="when">21–40 岁 · 正在收尾</div><div class="num">696</div><div class="nm">学下手</div><p>有机会，胆子小。这段你练的是眼光：敢投，但不赌；买实产，做实业。你 38 岁，这一段的功课基本做完了。</p></div>
+          <div class="age"><div class="when">41–60 岁 · 马上要进</div><div class="num">933</div><div class="nm">靠平台</div><p>创意多，会安排，靠脑子不靠体力。这段成败就看一件事：有没有一个结实的平台。生意总换、耐心不足，是这段最大的漏。</p></div>
+          <div class="age"><div class="when">61 岁以后</div><div class="num">966</div><div class="nm">守成果</div><p>点石成金还在，但打法变了。不是再去拼，是抓稳一个再抓下一个，赚了再投下一个。这段拼的是稳，不是快。</p></div>
+        </div>
+        <p>事业上还有一句要紧的话。189 和 819 在你盘里出现两次，讲的是同一件事：<strong>一个人加压，你就能成事。</strong>前半程靠这个，你没错。后半程再往上走，靠的就不是你更能扛了。</p>
+        <div class="tip"><span class="t">事业上的一句提醒</span>786 说得明白：下面的人给你压力，也给你钱。你下一步的本事，是把能扛事的人带出来。你带出多少人，你的盘子就有多大。</div>
+      </section>
+
+      <section id="cai">
+        <p class="kicker">第四段</p>
+        <h2>财富：你的钱是怎么来的</h2>
+        <div class="rule"></div>
+        <p class="say">你的财是<strong>人财</strong>和<strong>稳财</strong>，不是快财。</p>
+        <p>696 和 966 是同一组，一头一尾都在你盘里。这组讲投资，话说得很直：能投，不能赌。机会来了你看得准，这是你的眼光；可你天生怕输，年轻时常常看着机会不敢下手。到了晚年那段，规矩变成另一句：赚了钱，再投下一个，一个一个来，剩得下。</p>
+        <p>你的钱还有一半是人带出来的。729 是大方数，你对人舍得花钱，朋友、伙伴、客户都记你的好，人就聚过来了，钱跟着人来。这是你的路子，别学那种一毛不拔的算法，那不合你的盘。</p>
+        <div class="warnbox"><span class="t">钱上有三条线，越过就伤身</span>一是不担保，178 最容易栽在这上头，朋友的事当自己的事，最后债落到你头上。二是不借大钱，人情和钱搅在一起，两样都保不住。三是不碰赌性大的事，盘里两组点石成金都写了同一句话：千万不能赌。</div>
+        <p>还有一句放在心里：大方要有账。帮人之前，先想清楚帮到哪一步、钱出多少。话说在前面，情分反而长久。</p>
+      </section>
+
+      <section id="jia">
+        <p class="kicker">第五段</p>
+        <h2>情感、婚姻和家庭</h2>
+        <div class="rule"></div>
+        <p class="say">你这辈子的贵人，多半是<strong>女性</strong>。这句话，盘里写了不止一遍。</p>
+        <p>729 那组讲得最透：比你年长的女性会关照你，扶你上马的是女士。你做的又是女性生意，客户、店家、老师，多是女性。盘和事对上了，这是福气。福气要守得住，就一条：界限清楚。桃花多，不能朵朵摘，这话不好听，但是实话。界限在，贵人才能跟你走得长。</p>
+        <p>说到家里。472 在父亲基因的位置，178 在母亲基因的位置。你从父亲那儿得的是策划和话术，从母亲那儿得的是担当和重情。你在家里、在团队里，天然就是那个当爹又当妈的角色：事你安排，难你来扛，别人靠你，你也习惯了被靠。</p>
+        <p>婚姻里最容易出的问题，不在感情，在说话。你主意大，话又直，281 的脾气一上来，话就先出去了。里面那个 2 又想让对方满意，于是常常是嘴上让了、心里没让，攒着。攒久了，一件小事就能点着。</p>
+        <div class="tip"><span class="t">家里的一句提醒</span>在外面，直话是本事。在家里，直话慢半拍再说。你要的从来不是赢一场争论，是这个家安安稳稳往前走。</div>
+        <h2 style="font-size:20px; margin-top:34px;">子女和晚辈</h2>
+        <p>933 在顶外那个位置，管的正是下属、儿女这一段，也就是你 41 到 60 岁要面对的主题。你对晚辈是安排型的：想法多，愿意替他们铺路，恨不得把坑都先替他们填了。</p>
+        <p>这份心没错，但有个分寸：你给方向，他们走路。你替他们走完，他们永远学不会，你也永远放不下。786 也说了，孩子和员工会给你压力。换个角度想，他们给你压力，说明你在他们心里有分量。压力接得住，是传承；接不住，就成了互相指责。</p>
+      </section>
+
+      <section id="jiankang">
+        <p class="kicker">第六段</p>
+        <h2>健康：你的毛病不在弱，在累</h2>
+        <div class="rule"></div>
+        <p class="say">你这个人，是<strong>把压力存进身体里</strong>的那种人。</p>
+        <p>189、819 是事事操心，786 是压力大，281 是情绪来得快。三组加在一起，身体最先受不了的不是哪一个零件，是长期的紧绷：觉睡不沉，心放不下，事没完人先累了。</p>
+        <p>给你三句实在的。一是脾气急的时候，先停再说，气伤身，也伤人。二是你靠嘴吃饭，嗓子和心力都是本钱，话的量要省着用，觉要睡够。三是定期去查一查，别等身体替你喊停。</p>
+        <p style="color:var(--muted); font-size:15px;">这一段是按盘说的提醒，不是看病。身体真有不舒服，去医院，听医生的。</p>
+      </section>
+
+      <section id="renji">
+        <p class="kicker">第七段</p>
+        <h2>人际关系：人是怎么聚到你身边的</h2>
+        <div class="rule"></div>
+        <p class="say">你的贵人不是一个两个，是<strong>一组一组来的</strong>。</p>
+        <p>472、729、786，三组都是贵人码，在一张盘里很少见。你的路子是这样的：426 先把人处舒服，472 再给人出主意、出方向，人家照着做成了事，就认你这个人。时间一长，你就成了很多人心里的那个「有事找他准没错」。</p>
+        <p>这里面有一类人要格外敬重：年长的女性。729 写得明明白白，她们关照你、提携你。对她们，多敬重，少计较，这是你盘里明着写出来的福气，别不当回事。</p>
+        <div class="warnbox"><span class="t">人际上要防的</span>一是 213 的口直心快，容易在背后招议论。不是不让你说真话，是重要场合先想清楚，听这话的人是谁。二是 472 那句提醒：说得好，不一定做得到。你给别人指的路，自己也要走。不然时间长了，人家会觉得你只剩一张嘴。</div>
+      </section>
+
+      <section id="duanban">
+        <p class="kicker">第八段</p>
+        <h2>长板和短板，摊开说</h2>
+        <div class="rule"></div>
+        <div class="dui">
+          <div class="col good">
+            <h3>长板 · 你吃饭的本事</h3>
+            <ul>
+              <li><b>立标准</b><span>主性格 1，能把一件事做成一套规矩，让人照着走。</span></li>
+              <li><b>开口成事</b><span>213 加 281，能讲，还能成交。讲台和谈判桌，你都不怵。</span></li>
+              <li><b>聚贵人</b><span>三组贵人码，人缘是攒出来的资产，尤其得女性贵人相助。</span></li>
+              <li><b>扛得住</b><span>压力越大越能成事，难事交到你手里，基本有着落。</span></li>
+              <li><b>创意多</b><span>933 的脑子快，办法多，替别人安排事情是你的拿手活。</span></li>
+            </ul>
+          </div>
+          <div class="col bad">
+            <h3>短板 · 总在同一个地方绊</h3>
+            <ul>
+              <li><b>不耐烦</b><span>933 的老毛病，事没做透就想换下一个，中年最容易漏在这儿。</span></li>
+              <li><b>话容易说满</b><span>281 言过其实，话说出去了，后面要用十倍力气去圆。</span></li>
+              <li><b>放不下手</b><span>亲力亲为，事事过问。团队长不大，你自己也下不来。</span></li>
+              <li><b>脾气和自尊一起上来</b><span>事情没做完就心里不舒服，一句话不对就点着，事后又后悔。</span></li>
+              <li><b>大方没界限</b><span>对人太舍得，担保、借钱、人情债，都是从这儿破的口。</span></li>
+            </ul>
+          </div>
+        </div>
+        <p>长板和短板其实是一回事的两面。能扛，翻过来就是放不下；口才好，翻过来就是话说满。你不用改性格，你要学的是在翻面之前，先停一下。</p>
+      </section>
+
+      <section id="mangqu">
+        <p class="kicker">第九段</p>
+        <h2>盲区：盘里没有的三个数</h2>
+        <div class="rule"></div>
+        <p class="say">看一张盘，不光看有什么，还要看<strong>没有什么</strong>。你的三角形里，没有 3，没有 5，没有 9。</p>
+        <p><strong>没有 3，是松弛要练。</strong>3 是玩心，是表达里那点轻松。你讲课不缺内容，缺的是松。太正、太满，听的人累，你自己也累。偶尔把场子放软一点，效果反而好。</p>
+        <p><strong>没有 5，是变动让你不安。</strong>5 是自由，是说变就变。你骨子里求稳，可中年那组 933 偏偏总想换新花样。两个劲一碰，就是一边想换、一边不敢换，全耗在心里了。想换的时候，先小步试，别在脑子里打一整场仗。</p>
+        <p><strong>没有 9，是收尾和放下要练。</strong>事做成了，不等于心放下了。你很多累，不是事没做完，是事完了，心还挂着。挂着旧事的人，走新路也沉。</p>
+        <div class="tip"><span class="t">还有一个盲区，不在数字里</span>你太习惯当那个「没问题」的人。有难处不说，别人就真以为你没事。偶尔让身边的人知道你也累，不是示弱，是给别人一个靠近你的机会。</div>
+      </section>
+
+      <section id="jingzheng">
+        <p class="kicker">第十段</p>
+        <h2>你独一份的竞争力</h2>
+        <div class="rule"></div>
+        <p>这一段说你的核心竞争力。不是泛泛的好，是别人学不走的四样东西。</p>
+        <ul class="plain">
+          <li><b>一张嘴能立标准。</b>别人卖产品，你卖的是一套说法、一套活法。213 讲得清，281 成交得了。能把道理讲到人心坎里、还能落成生意的人，不多。</li>
+          <li><b>天生合女性这门生意。</b>729 的女性贵人，加上你做的正是女性的生意，盘和事严丝合缝。客户信你，伙伴靠你，这份合拍是装不出来的。</li>
+          <li><b>「靠谱」盖了两次章。</b>189 和 819 是同一组，在你盘里出现两次。生意做到最后，拼的不是谁聪明，是谁靠谱。你的名声，就是你的招牌。</li>
+          <li><b>看机会的眼光。</b>696 在早年，966 在晚年，点石成金头尾呼应。早年练眼光，中年练平台，晚年守成果，你这一条线是通的，越往后越值钱。</li>
+        </ul>
+      </section>
+
+      <section id="keti">
+        <p class="kicker">第十一段</p>
+        <h2>这一生要练的五件功课</h2>
+        <div class="rule"></div>
+        <p>盘是先天的，功课是后天的。下面五件，都是从你的短板和盲区里挑出来的，件件能落地。</p>
+        <ul class="tasks">
+          <li><b>学会不扛</b>一件事先问一句：这事非我不可吗？不是的，交出去。交出去之后，忍住不盯着、不插手。盯着，就等于没交。</li>
+          <li><b>学会慢半拍</b>情绪上来的时候，话晚说十分钟，消息晚回一条。281 的脾气，管住一次，就少一次事后收拾。</li>
+          <li><b>学会收尾</b>做完一件大事，给自己一个了结的动作：写下来、说出来，或者干脆歇一天。心放下了，人才能轻装上路。</li>
+          <li><b>给大方立个账</b>帮人之前先定界限：帮到哪一步，钱出多少，话说在前头。不担保，不作保，这一条没有例外。</li>
+          <li><b>把平台当正事</b>41 到 60 岁这段，933 说得很明白：有平台，才起飞。别总惦记新机会，先把手里的台子搭结实，搭到离了你也能转。</li>
+        </ul>
+      </section>
+
+      <section id="zhuyi">
+        <p class="kicker">第十二段</p>
+        <h2>要注意的地方，钉在墙上</h2>
+        <div class="rule"></div>
+        <ul class="plain">
+          <li>不担保，不给人作保，人情再大也不行。</li>
+          <li>不赌，不碰赌性大的投资。赚了再投下一个，抓稳一个再抓下一个。</li>
+          <li>桃花有界限。对女性贵人多敬重，界限守住，福气才长久。</li>
+          <li>话别说满。281 的言过其实，是你最容易自己给自己挖的坑。</li>
+          <li>生意别总换。933 的不耐烦，是中年最大的漏。一个方向做透，胜过十个方向都沾一点。</li>
+          <li>别一个人硬扛到病。身体喊停的时候，往往已经晚了。</li>
+        </ul>
+      </section>
+
+      <div class="end">
+        <p>最后说一句掏心的话。</p>
+        <p>你这张盘，贵人最多，劳碌也最重。它给你的不是享福的命，是<strong>成事的命</strong>。成事的人，一辈子都在学一件事：什么该扛，什么该放。</p>
+        <p>你把这一件学明白了，后半程，会比前半程轻得多。</p>
+      </div>
+
+      <p class="fine">说明：生命密码是拿阳历生日算的一套象征说法，源出占数术，流传版本很多，这里用的是 You&amp;Number 三角形 12 组联合码的通行口径。拿它照照镜子、提个醒，可以；当成命定的判决，就不必了。盘是参考，路还是自己走出来的。</p>
+    </div>
+
+    <script>
+      (function(){
+        var links = Array.prototype.slice.call(document.querySelectorAll('#chips a'));
+        var map = {};
+        links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
+        if (!('IntersectionObserver' in window)) return;
+        var obs = new IntersectionObserver(function(entries){
+          entries.forEach(function(e){
+            if (e.isIntersecting){
+              links.forEach(function(a){ a.classList.remove('on'); });
+              var a = map[e.target.id];
+              if (a) a.classList.add('on');
+            }
+          });
+        }, { rootMargin: '-30% 0px -60% 0px' });
+        document.querySelectorAll('section[id]').forEach(function(s){ obs.observe(s); });
+      })();
+    </script>
+  </body>
+</html>
