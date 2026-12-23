@@ -430,14 +430,14 @@
 
 已做成果：
 - 同类书情报与空位判断已交付，在姿色旁聊。
-- 仓库 books/zise/ 有金句库。书稿本身待归档。
+- 仓库 books/zise/jinju/ 有金句库60条最新版。书稿本身待归档。
 
 现状：情报已交付，未开写结构。
 
 待完善什么：写给谁、空位、结构。
 
 链接：
-- 仓库目录 books/zise/：https://jinsanmu.github.io/bainianwangzu/books/zise/
+- 女性金句库60条最新版：https://jinsanmu.github.io/bainianwangzu/books/zise/jinju/
 
 待老大定的事：
 - 写给谁，还是先挖空位。
@@ -475,7 +475,7 @@
 
 现状：60条，12月23日晚已同步仓库公开页。
 
-待完善什么：同步、组9组10补搜、第一条转写。
+待完善什么：组9组10补搜、第一条转写。
 
 链接：
 - 女性金句库60条最新版：https://jinsanmu.github.io/bainianwangzu/books/zise/jinju/
