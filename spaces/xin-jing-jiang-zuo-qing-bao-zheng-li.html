@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>心经讲座情报整理 · 《心经》×《西游记》</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  :root{
+    --bg:#f7f3ea; --bg2:#fffdf7; --surface:#ffffff; --surface2:#fbf7ec;
+    --ink:#2a2118; --ink2:#5c4f3d; --muted:#85755d;
+    --line:#e3d7bf; --line2:#d3c2a0;
+    --accent:#8f2d1a; --accent-soft:#f6e8e2; --accent-ink:#7a2413;
+    --gold:#8a6a24; --gold-soft:#f3ecd4;
+    --teal:#2f5d50; --teal-soft:#e3efe9;
+    --warn-bg:#fdf3e3; --warn-line:#e8c88a; --warn-ink:#7a5410;
+    --shadow:0 1px 3px rgba(60,40,10,.08),0 8px 24px rgba(60,40,10,.05);
+    color-scheme:light dark;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#171410; --bg2:#1e1a15; --surface:#24201a; --surface2:#2a251e;
+      --ink:#efe6d3; --ink2:#cbbfa6; --muted:#9c8d74;
+      --line:#3d362c; --line2:#554a39;
+      --accent:#e59a7d; --accent-soft:#3a2721; --accent-ink:#f0b79e;
+      --gold:#d9b45c; --gold-soft:#332c1a;
+      --teal:#8fc4b0; --teal-soft:#1f322b;
+      --warn-bg:#332a18; --warn-line:#6b5726; --warn-ink:#e8c88a;
+      --shadow:0 1px 3px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.25);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans SC",system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+  .serif{font-family:"Noto Serif SC","Songti SC",serif}
+  a{color:var(--accent-ink);text-decoration-color:color-mix(in srgb,var(--accent) 40%,transparent);text-underline-offset:3px;overflow-wrap:anywhere}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px 72px}
+  /* ---------- hero ---------- */
+  .hero{padding:44px 0 8px}
+  .hero-kicker{font-size:13px;letter-spacing:.14em;color:var(--accent);font-weight:700}
+  .hero h1{font-family:"Noto Serif SC",serif;font-weight:900;font-size:clamp(30px,6vw,46px);line-height:1.25;margin:10px 0 6px}
+  .hero h1 .x{color:var(--accent)}
+  .hero .sub{font-size:17px;color:var(--ink2);max-width:46em;margin:0}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 4px}
+  .chip{font-size:13px;font-weight:500;border:1px solid var(--line2);background:var(--surface);border-radius:999px;padding:5px 13px;color:var(--ink2)}
+  .chip b{color:var(--ink)}
+  .principle{margin-top:22px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:18px 20px;box-shadow:var(--shadow)}
+  .principle p{margin:0;font-size:15.5px}
+  .principle .who{margin-top:8px;font-size:13px;color:var(--muted)}
+  .howto{margin-top:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .howto div{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:13px 15px;font-size:14px}
+  .howto b{display:block;font-size:13px;color:var(--accent);letter-spacing:.06em;margin-bottom:3px}
+  @media(max-width:720px){.howto{grid-template-columns:1fr}}
+  /* ---------- nav ---------- */
+  nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin:26px -20px 0;padding:10px 20px}
+  nav.toc .row{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:2px}
+  nav.toc a{flex:0 0 auto;font-size:14px;font-weight:500;color:var(--ink2);text-decoration:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;min-height:36px;display:inline-flex;align-items:center}
+  nav.toc a:hover{color:var(--accent-ink);border-color:var(--accent)}
+  /* ---------- sections ---------- */
+  section{padding-top:52px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:8px}
+  .sec-head .no{font-family:"Noto Serif SC",serif;font-size:15px;font-weight:900;color:#fff;background:var(--accent);border-radius:6px;padding:2px 10px;flex:0 0 auto}
+  @media (prefers-color-scheme:dark){.sec-head .no{color:#1c130c}}
+  .sec-head h2{font-family:"Noto Serif SC",serif;font-size:clamp(22px,4vw,29px);font-weight:900;margin:0;line-height:1.35}
+  .sec-lede{color:var(--ink2);font-size:15.5px;max-width:48em;margin:12px 0 20px}
+  h3.sub{font-family:"Noto Serif SC",serif;font-size:19px;font-weight:700;margin:30px 0 10px}
+  p{margin:0 0 12px}
+  .src{font-size:12.5px;color:var(--muted)}
+  .src a{color:var(--muted);text-decoration-color:var(--line2)}
+  .badge{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.03em;border-radius:4px;padding:1px 7px;vertical-align:2px;white-space:nowrap}
+  .b-ver{background:var(--teal-soft);color:var(--teal);border:1px solid color-mix(in srgb,var(--teal) 35%,transparent)}
+  .b-idx{background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent)}
+  .b-folk{background:var(--accent-soft);color:var(--accent-ink);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent)}
+  /* ---------- cards / tables ---------- */
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px 22px;box-shadow:var(--shadow);margin-bottom:14px}
+  .card h3{font-family:"Noto Serif SC",serif;font-size:18.5px;margin:0 0 6px;line-height:1.45}
+  .card h3 .tag{font-family:"Noto Sans SC",sans-serif;font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.08em;display:block;margin-bottom:2px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:820px){.grid2,.grid3{grid-template-columns:1fr}}
+  table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  th{background:var(--surface2);font-weight:700;text-align:left;padding:11px 14px;border-bottom:2px solid var(--line2);font-size:13.5px}
+  td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  td.role{font-weight:700;white-space:nowrap;font-family:"Noto Serif SC",serif}
+  .tblwrap{overflow-x:auto;border-radius:12px;box-shadow:var(--shadow);margin-bottom:14px}
+  .tblwrap table{box-shadow:none;margin:0}
+  @media(max-width:640px){
+    .stack thead{display:none}
+    .stack,.stack tbody,.stack tr,.stack td{display:block;width:100%}
+    .stack tr{border-bottom:2px solid var(--line2);padding:8px 0}
+    .stack tr:last-child{border-bottom:none}
+    .stack td{border-bottom:none;padding:5px 14px}
+    .stack td.role{font-size:16px;padding-top:10px}
+    .stack td::before{content:attr(data-l);display:block;font-size:11.5px;font-weight:700;color:var(--muted);letter-spacing:.05em}
+    .stack td.role::before{display:none}
+  }
+  .stars{color:var(--gold);letter-spacing:2px;font-size:14px;white-space:nowrap}
+  ul.tight{margin:6px 0 10px;padding-left:1.25em}
+  ul.tight li{margin-bottom:5px}
+  .note{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:10px;padding:14px 17px;font-size:14.5px;margin:14px 0}
+  .note b{color:var(--warn-ink)}
+  .callout{background:var(--teal-soft);border:1px solid color-mix(in srgb,var(--teal) 30%,transparent);border-radius:10px;padding:16px 19px;margin:14px 0;font-size:15px}
+  .callout b{color:var(--teal)}
+  /* ---------- 金句 ---------- */
+  .verse{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);margin-bottom:16px;overflow:hidden}
+  .verse-head{padding:18px 22px 4px}
+  .verse-head .vno{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--accent)}
+  .verse-head blockquote{margin:6px 0 8px;font-family:"Noto Serif SC",serif;font-size:clamp(19px,3.4vw,23px);font-weight:700;line-height:1.6}
+  .verse-body{padding:4px 22px 18px}
+  .interp{display:grid;grid-template-columns:118px 1fr;gap:4px 14px;padding:9px 0;border-top:1px dashed var(--line)}
+  .interp:first-child{border-top:none}
+  .interp .who{font-size:13px;font-weight:700;color:var(--gold);padding-top:2px}
+  .interp .what{font-size:14.8px}
+  .interp .what p:last-child{margin-bottom:0}
+  .leader{background:var(--accent-soft);border-radius:8px;padding:11px 15px;font-size:14.8px;margin-top:10px}
+  .leader b{color:var(--accent-ink)}
+  @media(max-width:560px){.interp{grid-template-columns:1fr}.interp .who{padding-top:0}}
+  .extra-quotes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:720px){.extra-quotes{grid-template-columns:1fr}}
+  .eq{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:15px 17px}
+  .eq q{font-family:"Noto Serif SC",serif;font-size:16.5px;font-weight:700;line-height:1.65;display:block;quotes:"「" "」"}
+  .eq .by{font-size:13px;color:var(--muted);margin-top:7px}
+  /* ---------- tabs (西游对应) ---------- */
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 14px}
+  .tabs button{font:inherit;font-size:14px;font-weight:500;border:1px solid var(--line2);background:var(--surface);color:var(--ink2);border-radius:999px;padding:8px 16px;cursor:pointer;min-height:38px}
+  .tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+  @media (prefers-color-scheme:dark){.tabs button[aria-selected="true"]{color:#1c130c}}
+  .panel{display:none}
+  .panel.on{display:block}
+  .verdict{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+  @media(max-width:640px){.verdict{grid-template-columns:1fr}}
+  .verdict div{border-radius:8px;padding:11px 15px;font-size:14.5px}
+  .verdict .pro{background:var(--teal-soft)}
+  .verdict .con{background:var(--accent-soft)}
+  .verdict b{display:block;font-size:12.5px;letter-spacing:.06em;margin-bottom:3px}
+  .verdict .pro b{color:var(--teal)} .verdict .con b{color:var(--accent-ink)}
+  .fit{margin-top:12px;font-size:15px}
+  /* ---------- timeline ---------- */
+  .timeline{border-left:3px solid var(--line2);margin:8px 0 8px 6px;padding-left:22px}
+  .timeline .ev{position:relative;padding:0 0 18px}
+  .timeline .ev::before{content:"";position:absolute;left:-29.5px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--bg)}
+  .timeline .yr{font-family:"Noto Serif SC",serif;font-weight:900;color:var(--accent);font-size:16px}
+  .timeline p{margin:2px 0 0;font-size:15px}
+  /* ---------- 主线 ---------- */
+  .route{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:22px 24px;margin-bottom:16px}
+  .route .rno{font-size:12.5px;font-weight:700;letter-spacing:.1em;color:var(--accent)}
+  .route h3{font-family:"Noto Serif SC",serif;font-size:21px;margin:4px 0 4px;line-height:1.45}
+  .route .one{font-size:16.5px;font-weight:700;color:var(--gold)}
+  .route .anchor{margin-top:12px;border-top:1px dashed var(--line);padding-top:11px;font-size:14.5px;color:var(--ink2)}
+  .chain{display:flex;align-items:stretch;gap:0;margin:18px 0 4px;flex-wrap:wrap}
+  .chain .step{flex:1 1 150px;background:var(--surface);border:1.5px solid var(--accent);border-radius:10px;padding:13px 15px;text-align:center}
+  .chain .step b{font-family:"Noto Serif SC",serif;font-size:19px;display:block}
+  .chain .step span{font-size:13px;color:var(--ink2)}
+  .chain .arr{align-self:center;padding:0 8px;color:var(--accent);font-weight:900;font-size:18px}
+  @media(max-width:640px){.chain{flex-direction:column}.chain .arr{transform:rotate(90deg);padding:4px 0;text-align:center}}
+  details.srcbox{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:6px 20px;margin-top:14px}
+  details.srcbox summary{cursor:pointer;font-weight:700;font-size:15px;padding:10px 0}
+  details.srcbox ol{margin:4px 0 16px;padding-left:1.4em;font-size:13.5px;color:var(--ink2)}
+  details.srcbox li{margin-bottom:7px}
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:var(--muted)}
+  .filterbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 16px}
+  .filterbar span{font-size:13.5px;color:var(--muted);margin-right:2px}
+  .filterbar button{font:inherit;font-size:13.5px;border:1px solid var(--line2);background:var(--surface);color:var(--ink2);border-radius:999px;padding:6px 14px;cursor:pointer;min-height:36px}
+  .filterbar button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff;font-weight:700}
+  @media (prefers-color-scheme:dark){.filterbar button[aria-pressed="true"]{color:#1c130c}}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ================= HERO ================= -->
+  <header class="hero">
+    <div class="hero-kicker">中华文化经典 · 共读与精讲 — 第一讲备课情报</div>
+    <h1>《心经》<span class="x">×</span>《西游记》讲座情报整理</h1>
+    <p class="sub">先不做 PPT，先看别人怎么讲：7 种主流讲法、8 段经文金句的多种解读、5 套师徒对应说法、真实故事与现代案例、半天课的环节与避坑——全部注明出处，可直接拿去碰大纲。</p>
+    <div class="chips">
+      <span class="chip">场合：<b>2026 年 12 月 1 日 · 领导人会议</b></span>
+      <span class="chip">课长：<b>半天课（约 3 小时）</b></span>
+      <span class="chip">听众：<b>美容院 / 身材管理门店领导人、企业经营者</b></span>
+      <span class="chip">经文底本：<b>玄奘译本 · 260 字</b></span>
+      <span class="chip">情报整理：<b>2026 年 11 月 29 日</b></span>
+    </div>
+    <div class="principle">
+      <p><b>本场定位（定稿口径）：</b>先讲现代人痛点，再讲每一代人的时代之痛，最后在经典中找回力量。<b>不讲宗教、不讲信仰</b>，只讲三件事——怎么看清自己的心、怎么带团队、怎么做决策。海报只列经典书名，课程按正常课程塑造。</p>
+      <p class="who">出处：任务书定位与老大已确认的课程定位；本页所有内容均来自 2026-11-29 全网调研整理，每条标注来源与核实状态。</p>
+    </div>
+    <div class="howto">
+      <div><b>怎么用这页</b>先看 A 总览选讲法，再看 F 三条主线定骨架——其余都是弹药库，按需取用。</div>
+      <div><b>可信度标记</b><span class="badge b-ver">已核原文</span> 调研时打开原文逐字核过；<span class="badge b-idx">仅见摘要</span> 只见于搜索摘要，正式引用前需再核对。</div>
+      <div><b>一条铁律</b>凡标「民间流传 / 匿名」的师徒对应，课堂上只能说「这是一种解法、打个比方」，不能说成吴承恩的原意或史实。</div>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="本页目录">
+    <div class="row">
+      <a href="#a">A · 7 种讲法</a>
+      <a href="#b">B · 金句库</a>
+      <a href="#c">C · 师徒对应</a>
+      <a href="#d">D · 故事库</a>
+      <a href="#e">E · 方法与环节</a>
+      <a href="#f">F · 3 条主线</a>
+      <a href="#open">未核实清单</a>
+      <a href="#sources">全部来源</a>
+    </div>
+  </nav>
+
+  <!-- ================= A ================= -->
+  <section id="a">
+    <div class="sec-head"><span class="no">A</span><h2>总览：别人讲《心经》的 7 种主流路数</h2></div>
+    <p class="sec-lede">从法师讲记到企业家现身说法，七种路数各有长短。对本场最有用的组合是：<b>星云的讲法（听得懂）＋济群的义理（站得住）＋主管工作坊的流程（练得到）＋心理学对照的语言（不涉宗教）</b>。</p>
+
+    <div class="card">
+      <h3><span class="tag">路数 1 · 底本</span>传统讲经 · 逐句讲记</h3>
+      <p><b>代表：</b>圣严法师《心经讲记》（农禅寺）、济群法师《心经的般若正观》。圣严按序分—正宗分—流通分，正宗分再拆人类观 / 宇宙观 / 三世因果观 / 菩萨境界 / 佛道五观点逐句解说；济群分文字般若 → 观照般若 → 实相般若三层递进。</p>
+      <p><b>效果：</b>最扎实、最有权威背书，适合作讲义底本；缺点是偏义理，半天课直接照搬会闷，必须配故事和练习。</p>
+      <p class="src">圣严：<a href="https://fo.sina.com.cn/intro/lecture/2016-11-01/doc-ifxxfysn7854714.shtml?from=wap">新浪佛学《心经讲记》</a> <span class="badge b-ver">已核原文</span>　济群：<a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p>
+    </div>
+
+    <div class="card">
+      <h3><span class="tag">路数 2 · 讲法范本 ★</span>生活化 · 人间佛教讲演</h3>
+      <p><b>代表：</b>星云大师《星云大师谈心经》（美国五天讲，佛光山全集亦收）。每讲先领众诵一遍《心经》作仪式，再以提问开场——「怎么样找到我们自己」；般若分小学（正见）→ 中学（缘起）→ 大学（空性）→ 研究生（成佛）四级；全程比喻＋故事＋逆向思维。</p>
+      <p><b>效果：</b>最适合本场听众的讲法范本：听得懂、有笑点、能带走。星云自言弘法近 60 年的原则是——「讲经说法，别人听不懂，没有意思；佛法怎么样能让别人听得懂、有受用，才重要。」</p>
+      <p class="src"><a href="https://www.fjwk.net/qt/xingyunfashi/5291.html">佛弟子文库《星云大师谈心经》</a> <span class="badge b-ver">已核原文</span>　<a href="https://books.masterhsingyun.org/ArticleDetail/artcle1006">佛光山星云大师全集</a> <span class="badge b-ver">已核原文</span></p>
+    </div>
+
+    <div class="card">
+      <h3><span class="tag">路数 3 · 练</span>禅解 / 禅修导向</h3>
+      <p><b>代表：</b>圣严法师《心经禅解》（纽约东初禅寺）、叶曼讲《心经》。圣严重佛学思想与禅观，逐句解释并征引大小乘经论；叶曼从题名、译本、五不翻、三般若、六度逐项拆解，配大量生活譬喻。</p>
+      <p><b>效果：</b>适合想「练」而不只「听」的听众。叶曼的六度拆解——布施去贪、持戒、忍辱去嗔、精进治懒、禅定治散乱、般若去愚痴——可直接转成领导人自我修炼清单。</p>
+      <p class="src">叶曼：<a href="https://www.xianmi.co/zh-tw/p02/e/2211/96186/">叶曼讲《心经》</a> <span class="badge b-ver">已核原文</span>　圣严书版：<a href="https://dongshengfofa.github.io/2/wenku/文库/心的经典——心经新释（圣严法师）.html">《心的经典——心经新释》</a> <span class="badge b-idx">仅见摘要</span></p>
+    </div>
+
+    <div class="card">
+      <h3><span class="tag">路数 4 · 规模先例</span>实践 / 大众演讲</h3>
+      <p><b>代表：</b>圣严法师《心经实践》（台北国父纪念馆，连讲三晚，每场三四千人）。讲得最通俗、最生活化，分「人生的意义 / 生活的实践 / 生命的超越」，目标是日常应用而非义理探究。</p>
+      <p><b>效果：</b>证明《心经》可以对几千名非专业听众讲、且以「实践」为题——是半天课「讲一半、练一半」结构的先例。</p>
+      <p class="src">出处同圣严书版序言自述（三种讲法之别）<span class="badge b-idx">仅见摘要</span></p>
+    </div>
+
+    <div class="card">
+      <h3><span class="tag">路数 5 · 语言桥梁 ★</span>心理学 / 正念对照</h3>
+      <p><b>代表：</b>虎嗅《心理学还没说清的，佛经早就说过了》、卡巴金 MBSR 研究、雪球《世界 500 强都在打坐、冥想》。把「观」译为正念注意力训练＋元认知，把「空」译为认知重构，把「放下」译为 ACT 的接纳与认知解离；配 MBSR 系统综述与企业案例（谷歌、高盛、哈佛商学院）。</p>
+      <p><b>效果：</b>最贴合「不讲宗教、只讲心与决策」的定位。<b>但这只是类比启发，不是等同</b>——不可宣称「佛经＝心理学定论」。</p>
+      <p class="src">虎嗅：<a href="https://www.huxiu.com/brief/292124.html">huxiu.com/brief/292124</a> <span class="badge b-idx">仅见摘要</span>　MBSR 综述：<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5783379/">PMC5783379</a> <span class="badge b-idx">仅见摘要</span>　雪球：<a href="https://xueqiu.com/5413423031/136363019">xueqiu.com</a> <span class="badge b-idx">仅见摘要</span></p>
+    </div>
+
+    <div class="card">
+      <h3><span class="tag">路数 6 · 说服力</span>企业家现身说法</h3>
+      <p><b>代表：</b>桥水基金 Ray Dalio（超觉冥想）、乔布斯（禅修，见《乔布斯传》转述）。他们不讲经文，讲「我每天冥想 20 分钟×2 次，决策因此更冷静、更有创意」。</p>
+      <p><b>效果：</b>对企业家听众说服力最强，可作开场或收尾的「别人也在用」证据。<b>缺点：他们讲的是冥想 / 禅修，不是逐句讲《心经》，不可张冠李戴。</b></p>
+      <p class="src">Dalio：<a href="http://entrepreneur.com/business-news/billionaire-ray-dalio-meditation-is-the-key-to-my-success/488900">Entrepreneur</a> <span class="badge b-idx">仅见摘要</span>；<a href="https://rpc.cfainstitute.org/blogs/enterprising-investor/2013/leading-from-the-center-dalio-hagan-and-freeman-on-meditation?page=0">CFA Institute 2013 年 Georgetown 研讨</a> <span class="badge b-idx">仅见摘要</span>　乔布斯：<a href="https://juejin.cn/post/7292781589477687350">掘金聚合转述</a> <span class="badge b-idx">仅见摘要</span>（低质量聚合，轶事慎用）</p>
+    </div>
+
+    <div class="card">
+      <h3><span class="tag">路数 7 · 流程借鉴 ★</span>主管工作坊 / 行动学习</h3>
+      <p><b>代表：</b>台湾 Pro-VT®「四经一心智工作坊」（《金刚经》＋《坛经》＋《维摩诘经》＋《法华经》）。对象为中高阶主管 15–25 人／梯，6 堂×半天、6 周／6 个月；每堂＝讲授精要＋深度讨论＋经典金句共修＋真实议题个案共修＋角色扮演＋同侪督导＋行动实验；工具含觉察日志、行动实验卡、冲突对话脚本、愿景共创手册；延寿机制为「内圣圈」月度督导＋内部 Facilitator 培训。</p>
+      <p><b>效果：</b>唯一找到的、成体系的「经典×主管」工作坊设计，流程与工具可直接借鉴；缺点是商业推广文，且讲四经而非单讲《心经》，需裁剪。</p>
+      <p class="src"><a href="https://n.yam.com/Article/20261104167875">蕃薯藤新闻转载</a> <span class="badge b-idx">仅见摘要</span></p>
+    </div>
+
+    <div class="callout"><b>七种路数共用的课程方法：</b>① 开场先诵一遍经（星云）或先静默 3 分钟再诵，建立仪式感而非宗教感；② 用一个大问题开场；③ 义理由浅入深分级（正见→缘起→空性）；④ 每段义理配一个比喻＋一个故事（黄金 / 茶杯 / 水与波 / 四房太太 / 哭婆变笑婆，见 D 节）；⑤ 结尾落到一句可带走的话＋一个 3 分钟练习（见 E 节）。</div>
+  </section>
+
+  <!-- ================= B ================= -->
+  <section id="b">
+    <div class="sec-head"><span class="no">B</span><h2>金句库：8 段经文 × 多种解读</h2></div>
+    <p class="sec-lede">全文底本为玄奘译《般若波罗蜜多心经》，260 字——圣严、叶曼、济群三源一致。叶曼注：共有 11 种汉译本、70 余种注释本，玄奘本最流通，贞观二十三年（649 年）译出。每段经文下面给出不同讲者的解读角度，最后一条「领导人译法」是调研报告为本场听众做的转译，可直接用。</p>
+
+    <article class="verse">
+      <div class="verse-head"><span class="vno">B1 · 开经第一句</span>
+        <blockquote>观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄。</blockquote></div>
+      <div class="verse-body">
+        <div class="interp"><div class="who">字面 / 人物</div><div class="what"><p>「观自在」即观世音菩萨；玄奘避唐太宗李世民「世」字讳，删「世」作「观自在」（良智上师／梁乃崇《心经要义》）。「舍利子」即舍利弗，佛陀十大弟子中智慧第一，是本经当机众——星云、济群、圣严三源一致。</p><p class="src"><a href="https://fojiaowang.com.cn/plus/view.php?aid=3638">fojiaowang.com.cn</a> <span class="badge b-idx">仅见摘要</span></p></div></div>
+        <div class="interp"><div class="who">济群法师</div><div class="what"><p>「观」是观照内心、培养观照力；「慈悲没有敌人，智慧不起烦恼」；「关键不在问题本身，而在我们怎样看待、处理问题」。照见不是认识，而是像镜子照物的大圆镜智。</p><p class="src"><a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="interp"><div class="who">南怀瑾（转引，慎用）</div><div class="what"><p>把全经浓缩为一句「照见五蕴皆空」，再浓缩为一字「照」——照即照顾，动一个念头都要照顾，善念保存、恶念放下。</p><p class="src"><a href="https://m.sfrx.cn/html/2016/yshy_0517/428.html">书法艺术网转载</a> <span class="badge b-idx">仅见摘要</span>（非南怀瑾官方出版物）</p></div></div>
+        <div class="interp"><div class="who">心理学对照</div><div class="what"><p>「观」＝正念注意力训练＋元认知：从「我好失败」（认同念头），到「我注意到一个『我好失败』的念头出现了」（观察念头）。</p><p class="src"><a href="https://www.huxiu.com/brief/292124.html">虎嗅</a> <span class="badge b-idx">仅见摘要</span></p></div></div>
+        <div class="leader"><b>领导人译法：</b>「照见」＝每天给自己的心做一次体检——身体（色）、感受（受）、想法（想）、惯性（行）、判断（识）五项指标，哪一项在失控？</div>
+      </div>
+    </article>
+
+    <article class="verse">
+      <div class="verse-head"><span class="vno">B2 · 最出名的一句</span>
+        <blockquote>色不异空，空不异色；色即是空，空即是色。受、想、行、识，亦复如是。</blockquote></div>
+      <div class="verse-body">
+        <div class="interp"><div class="who">星云大师</div><div class="what"><p>「不异」是破旧观念（空与有不是两回事），「即是」是建立新观念（更进一步：精神就是物质，物质就是精神）。比喻：黄金做成耳环／戒指／项链，金块不见了是「色即是空」；熔合又成金砖是「空即是色」；空是水、有是波，空是理、有是事，空是父（严）、有是母（慈）。<b>「空是有的意思！因为空才有，不空就没有了」</b>——茶杯不空装不了水，房子没有空间住不了人。</p><p class="src"><a href="https://books.masterhsingyun.org/ArticleDetail/artcle1006">佛光山全集</a>、<a href="https://www.fjwk.net/qt/xingyunfashi/5291.html">佛弟子文库</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="interp"><div class="who">济群法师</div><div class="what"><p>空有两个层面：① 无自性——一切是因缘和合的条件假象，如桌子是木头、铁钉、油漆等的组合，「缘聚则生，缘坏则灭」；② 空性——最高真实，超越二元对立。认为空是没有，是断见（错误）。可套用的公式：<b>「财富不异空，空不异财富；财富即是空，空即是财富」</b>——任何具体问题都可代入。</p><p class="src"><a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="interp"><div class="who">南怀瑾（转引）</div><div class="what"><p>「不异」是方便说，「即是」是究竟说；核心逻辑是「一切是因缘生，无自性，无实体，不可得，所以是性空」；色如聚沫、受如水泡。</p><p class="src">来源同 B1 南怀瑾条 <span class="badge b-idx">仅见摘要</span></p></div></div>
+        <div class="interp"><div class="who">心理学对照</div><div class="what"><p>终极认知重构：任何事本身是「空」的，没有被预先焊死的「好／坏」标签，标签是大脑贴的；失业可重构为灾难，也可重构为开启新事业的契机。</p><p class="src"><a href="https://www.huxiu.com/brief/292124.html">虎嗅</a> <span class="badge b-idx">仅见摘要</span></p></div></div>
+        <div class="leader"><b>领导人译法：</b>「空」＝没有固定不变的本质，所以能转化。业绩、口碑、团队状态都不是死的，条件变了就能变；「色即是空」不是不要业绩，而是不要把一时的业绩当成永远的自己。</div>
+      </div>
+    </article>
+
+    <article class="verse">
+      <div class="verse-head"><span class="vno">B3</span>
+        <blockquote>是诸法空相，不生不灭，不垢不净，不增不减。</blockquote></div>
+      <div class="verse-body">
+        <div class="interp"><div class="who">济群法师</div><div class="what"><p>诸法空相即空性，超越生灭、垢净、增减；垢净（好／不好、有无价值）是人赋予的，相对层面有，绝对层面没有不变的垢净。</p><p class="src"><a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="leader"><b>领导人译法：</b>一次成败不增不减你的本质。门店这个月好，不代表你永远好；这个月差，也不代表你不行——评价要看条件与趋势，不贴永久标签。</div>
+      </div>
+    </article>
+
+    <article class="verse">
+      <div class="verse-head"><span class="vno">B4 · 一连串「无」</span>
+        <blockquote>是故空中无色，无受想行识，无眼耳鼻舌身意……无无明，亦无无明尽，乃至无老死，亦无老死尽。无苦集灭道，无智亦无得。</blockquote></div>
+      <div class="verse-body">
+        <div class="interp"><div class="who">圣严法师</div><div class="what"><p>这是正宗分中的宇宙观（五蕴、十二处、十八界）与三世因果观（十二因缘、四谛），讲「人在宇宙之中就是解脱自在」「在生来死去之中就是解脱自在」。</p><p class="src"><a href="https://fo.sina.com.cn/intro/lecture/2016-11-01/doc-ifxxfysn7854714.shtml?from=wap">新浪佛学《心经讲记》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="interp"><div class="who">济群法师</div><div class="what"><p>经中「空、无、不」都是否定词，否定的是错误的认识，不是存在本身；「无智亦无得」是能所双亡——观照的智慧与所观对象，在空性层面都空了。</p><p class="src"><a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="interp"><div class="who">《西游记》现场教学</div><div class="what"><p>第 43 回悟空对唐僧说：你忘了「无眼耳鼻舌身意」——眼不视色、耳不听声、鼻不嗅香、舌不尝味、身不知寒暑、意不存妄想，此谓祛褪六贼；你如今怕妖魔、不肯舍身、要斋吃、喜香甜、惊耳、凝眸，「招来这六贼纷纷，怎生得西天见佛」。</p><p class="src">程毅中《〈心经〉与「心猿」》，<a href="http://www.eastlit.pku.edu.cn/yjdt/1201821eastlit1204613.htm">北京大学东方文学研究中心</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="leader"><b>领导人译法：</b>「无」不是没有，是「不被它绑住」——眼睛看了差评，耳朵听了抱怨，心里可以不跟它走。</div>
+      </div>
+    </article>
+
+    <article class="verse">
+      <div class="verse-head"><span class="vno">B5 · 全经的因果链 ★</span>
+        <blockquote>以无所得故，菩提萨埵，依般若波罗蜜多故，心无挂碍，无挂碍故，无有恐怖，远离颠倒梦想，究竟涅槃。</blockquote></div>
+      <div class="verse-body">
+        <div class="interp"><div class="who">济群法师 · 因果链</div><div class="what"><p>无所得（超越能所对立的实相智慧）→ 心无挂碍（挂碍源于执着，执着源于无明）→ 无有恐怖（恐怖即患得患失）→ 远离颠倒梦想（不再胡思乱想）→ 究竟涅槃（烦恼平息的安静状态）。「身处浮躁时代的我们，胡思乱想，躁动不安，夜不能寐，是因为内心烦恼的力量太强。」</p><p class="src"><a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="interp"><div class="who">叶曼 · 论颠倒</div><div class="what"><p>颠倒＝把不常执为常、苦执为乐、无我执为我、不净执为净（常乐我净颠倒）；妄想＝不能作思想的主人，追着外缘跑，成了外尘的奴隶。</p><p class="src"><a href="https://www.xianmi.co/zh-tw/p02/e/2211/96186/">叶曼讲《心经》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="interp"><div class="who">现代译法 · 图灵子</div><div class="what"><p>「恐怖不是从外面来的，恐怖需要一个支点才能撬动你，那个支点就是挂碍」——心里挂着怕失去的东西（职位、手艺、领先），钩子是你自己挂的；「无挂碍不是无所谓，松开不是松开手里的活」，而是不把存在抵押给一件事的成败；颠倒＝把暂时的当成永恒、流动的当成固定的、工具当成自己、名字当成命。</p><p class="src"><a href="https://daowiki.tulingzi.com/ai-xinjing/06.html">《AI 与心经》⑥</a> <span class="badge b-idx">仅见摘要</span>（通俗专栏，非学术；引用须注明出处性质）</p></div></div>
+        <div class="interp"><div class="who">《西游记》现场</div><div class="what"><p>第 32 回悟空宽解唐僧：「你记得那乌巢和尚的《心经》云『心无挂碍；无挂碍，方无恐怖，远离颠倒梦想』之言？但只是扫除心上垢，洗净耳边尘。不受苦中苦，难为人上人。」</p><p class="src">程毅中引录，<a href="http://www.eastlit.pku.edu.cn/yjdt/1201821eastlit1204613.htm">北大东方文学研究中心</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="leader"><b>领导人译法：</b>挂碍＝放不下：放不下一个客户、一场活动、一次失败、一个「必须是这样」的结果。先松钩子，恐怖自己塌掉；人不是变懒，是变快——「恐惧让你守城，松开让你出城」（图灵子语，引用需注明出处）。</div>
+      </div>
+    </article>
+
+    <article class="verse">
+      <div class="verse-head"><span class="vno">B6</span>
+        <blockquote>三世诸佛，依般若波罗蜜多故，得阿耨多罗三藐三菩提。</blockquote></div>
+      <div class="verse-body">
+        <div class="interp"><div class="who">济群法师</div><div class="what"><p>三世诸佛都以此智慧成就无上菩提——大慈悲、大智慧、大解脱、大自在的生命。</p><p class="src"><a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="interp"><div class="who">星云大师</div><div class="what"><p>「般若是三世诸佛之母」，没有般若就没有佛；佛祖的母亲不是摩耶夫人，而是般若。</p><p class="src"><a href="https://www.fjwk.net/qt/xingyunfashi/5291.html">佛弟子文库</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="leader"><b>领导人译法：</b>这不是某一个人的专利，是古今所有「走通了的人」共同走的路——看清、放下、再出发。</div>
+      </div>
+    </article>
+
+    <article class="verse">
+      <div class="verse-head"><span class="vno">B7</span>
+        <blockquote>故知般若波罗蜜多，是大神咒，是大明咒，是无上咒，是无等等咒，能除一切苦，真实不虚。</blockquote></div>
+      <div class="verse-body">
+        <div class="interp"><div class="who">济群法师</div><div class="what"><p>般若是无上的大智慧，无以媲美，神力巨大，能真正解除烦恼。</p><p class="src"><a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="note" style="margin:4px 0 2px"><b>课堂提示：</b>此处的「咒」不是神秘咒语，而是对般若的赞叹与收束，下一句即转入咒语本身（B8）。不可讲成「念了就灵」的功利许诺。</div>
+      </div>
+    </article>
+
+    <article class="verse">
+      <div class="verse-head"><span class="vno">B8 · 收尾咒语</span>
+        <blockquote>故说般若波罗蜜多咒，即说咒曰：揭谛揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。</blockquote></div>
+      <div class="verse-body">
+        <div class="interp"><div class="who">语源学</div><div class="what"><p>gate＝去／已去；pāragate＝到彼岸；pārasaṃgate＝共到彼岸（saṃ＝共）；bodhi＝觉；svāhā＝成就／善哉。递进是「去 → 到彼岸 → 大家一起到彼岸 → 觉证安立」，是义理的浓缩与行程式宣示，不是神秘外力；常见误读是神秘化、误作次第修位、忽略「无所得」前提。</p><p class="src"><a href="https://bodhi.lawtw.com/zhs/news/202510291912335cd158">菩提道佛学网《心经解义 26》</a> <span class="badge b-idx">仅见摘要</span></p></div></div>
+        <div class="interp"><div class="who">济群 · 通俗译</div><div class="what"><p>「去啊，去啊，去那个没有烦恼、迷惑，充满安静、喜悦的生命状态。」</p><p class="src"><a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a> <span class="badge b-ver">已核原文</span></p></div></div>
+        <div class="leader"><b>领导人译法（收尾金句）：</b>四个「去」是四步行动令——① 去：离开旧看法；② 到彼岸：走到对岸的新做法；③ 一起去：带团队一起走；④ 觉悟了：走通了就安住。收尾可带领全场齐诵一遍作结，但须说明这是「行动口号」，不是宗教仪式。</div>
+      </div>
+    </article>
+
+    <h3 class="sub">B9 · 其他可直接用的金句（均有出处，非编造）</h3>
+    <div class="extra-quotes">
+      <div class="eq"><q>慈悲没有敌人，智慧不起烦恼。</q><div class="by">济群法师 <span class="badge b-ver">已核原文</span> — 适合讲带团队：对内慈悲，对事智慧。来源：<a href="https://www.xianmi.co/p02/a/74/76015/">《心经的般若正观》</a></div></div>
+      <div class="eq"><q>般若不是知识，不是学问。／ 聪明反被聪明误。</q><div class="by">星云大师 <span class="badge b-ver">已核原文</span> — 适合破「懂很多道理却过不好」的痛点。来源：<a href="https://www.fjwk.net/qt/xingyunfashi/5291.html">佛弟子文库</a></div></div>
+      <div class="eq"><q>千年暗室，一灯即明。</q><div class="by">圣严法师引禅门语，见《心经讲记》第二讲转述（星云亦用此喻）<span class="badge b-ver">已核原文</span></div></div>
+      <div class="eq"><q>佛在灵山莫远求，灵山只在汝心头。人人有个灵山塔，好向灵山塔下修。</q><div class="by">《西游记》第 85 回悟空引述，程毅中引录 <span class="badge b-ver">已核原文</span> — 最适合本场收尾：力量不在外面，在自己心里。</div></div>
+      <div class="eq"><q>Whatever success I've had in life has been more due to my meditating than anything else.</q><div class="by">Ray Dalio 对 CNBC 语，引自 Entrepreneur：「我一生中取得的任何成功，更多归功于冥想而非其他任何事。」另有：「我能给任何人的最好建议……就是冥想……它给你平静与从容。」来源：<a href="http://entrepreneur.com/business-news/billionaire-ray-dalio-meditation-is-the-key-to-my-success/488900">entrepreneur.com</a> <span class="badge b-idx">仅见摘要</span></div></div>
+    </div>
+  </section>
+
+  <!-- ================= C ================= -->
+  <section id="c">
+    <div class="sec-head"><span class="no">C</span><h2>《西游记》师徒结合：5 种对应说法</h2></div>
+    <p class="sec-lede">这是老大点名要结合的部分。先说总提醒：<b>除 C1 五行说有原著文字可查外，其余对应均为后人附会／解读，没有吴承恩亲笔说明。</b>程毅中（北大）明确指出：悟空深通佛法、讲解《心经》，很可能是世德堂本修订者的新创，且「孙行者还是一个心猿，他的行动与他的佛学信仰互相抵触」。点开每个说法看对应表、出处与优劣。</p>
+
+    <div class="tabs" role="tablist" aria-label="师徒对应说法切换">
+      <button role="tab" aria-selected="true" data-panel="p-c2">C2 一人五分身 · 开场首选</button>
+      <button role="tab" aria-selected="false" data-panel="p-c3">C3 五蕴说 · 扣经文最紧</button>
+      <button role="tab" aria-selected="false" data-panel="p-c5">C5 团队角色 · 带团队最实用</button>
+      <button role="tab" aria-selected="false" data-panel="p-c1">C1 五行说 · 原著最硬</button>
+      <button role="tab" aria-selected="false" data-panel="p-c4">C4 心魔说 · 故事弹药库</button>
+    </div>
+
+    <div class="panel on" id="p-c2">
+      <div class="card">
+        <h3>C2 · 身—心—情—性—意：一人五分身 <span class="badge b-folk">民间流传 · 无署名原作者</span></h3>
+        <p>传播最广的一种说法：师徒五人，其实只是一个人。出处为民间流传长文，昆仑策转载，无署名原作者。文中还以 72 变对《楞严经》心有 72 相、金箍棒 13,500 斤对人昼夜呼吸 13,500 息、五行山对贪嗔痴慢疑五毒等作附会——<b>这些数字附会不可当考据</b>。</p>
+        <div class="tblwrap"><table class="stack">
+          <thead><tr><th>角色</th><th>对应</th><th>讲法</th></tr></thead>
+          <tbody>
+            <tr><td class="role">唐僧</td><td data-l="对应">身</td><td data-l="讲法">身体／方向／信念的载体</td></tr>
+            <tr><td class="role">孙悟空</td><td data-l="对应">心</td><td data-l="讲法">骚动不安、七十二变的心；斜月三星洞＝「心」字（斜月一钩、三星三点）；紧箍咒＝定心真言</td></tr>
+            <tr><td class="role">猪八戒</td><td data-l="对应">情欲</td><td data-l="讲法">情、爱、欲；好吃懒做、见色起意</td></tr>
+            <tr><td class="role">沙和尚</td><td data-l="对应">本性</td><td data-l="讲法">老实、沉稳、如金子般珍贵的本性</td></tr>
+            <tr><td class="role">白龙马</td><td data-l="对应">意志力</td><td data-l="讲法">起初如野马，定下目标才能专心取经；心意合一才能到西天</td></tr>
+          </tbody></table></div>
+        <p>配套讲法：每个妖怪都是心魔——白骨精＝情爱欲／人皮面具；蜘蛛精＝七情六欲／情丝；真假美猴王＝二心／猜忌；红孩儿＝仇恨之火。</p>
+        <div class="verdict">
+          <div class="pro"><b>优点</b>一句话就能记住（「师徒五人只是一个人」），开场 3 分钟就能立住「取经就是修心」的主线；心魔讲法极生动。</div>
+          <div class="con"><b>缺点</b>无学术出处，部分数字附会不可当考据；「情欲／本性」划分较粗，讲深了容易滑向道德说教。</div>
+        </div>
+        <p class="fit">适合度 <span class="stars">★★★★★</span> 开场／主线首选，但须注明「民间解法」。</p>
+        <p class="src">出处：<a href="http://www.kunlunce.com/e/wap/show2025.php?bclassid=0&classid=140&id=109248">昆仑策转载</a> <span class="badge b-idx">仅见摘要</span></p>
+      </div>
+    </div>
+
+    <div class="panel" id="p-c3">
+      <div class="card">
+        <h3>C3 · 五蕴说：与《心经》经文贴合最紧 <span class="badge b-folk">匿名网络解读 · 非定说</span></h3>
+        <p>出处为匿名 GitHub Pages《取经团队动力学》。该页自言：「五蕴是佛教对『人』的拆解——色、受、想、行、识。取经五人即一人。唐僧是身（色），八戒是感（受），白龙马是想（想），沙僧是行（行），悟空是识（识）。五人合一，便是一个完整的人。」又以此解「五蕴皆空」的组织隐喻：五人各自不能成事，合一方能成佛；没有一个「团队的我」，只有五蕴和合的临时相；第 100 回团队解散、各人成佛，恰是「五蕴皆空」的最终验证。</p>
+        <div class="tblwrap"><table class="stack">
+          <thead><tr><th>角色</th><th>五蕴</th><th>职能定位</th><th>性质</th></tr></thead>
+          <tbody>
+            <tr><td class="role">唐僧</td><td data-l="五蕴">色蕴</td><td data-l="职能定位">团长／名义领导</td><td data-l="性质">戒——立规则</td></tr>
+            <tr><td class="role">孙悟空</td><td data-l="五蕴">识蕴</td><td data-l="职能定位">技术骨干／实际领导</td><td data-l="性质">心——主分别</td></tr>
+            <tr><td class="role">猪八戒</td><td data-l="五蕴">受蕴</td><td data-l="职能定位">润滑剂／减压阀</td><td data-l="性质">欲——主感受</td></tr>
+            <tr><td class="role">沙僧</td><td data-l="五蕴">行蕴</td><td data-l="职能定位">执行者／默默承担</td><td data-l="性质">行——主持续</td></tr>
+            <tr><td class="role">白龙马</td><td data-l="五蕴">想蕴</td><td data-l="职能定位">坐骑／隐性后备</td><td data-l="性质">意——主承载</td></tr>
+          </tbody></table></div>
+        <div class="verdict">
+          <div class="pro"><b>优点</b>与《心经》第一句「照见五蕴皆空」直接咬合，是五种说法中唯一能让「西游」与「心经」在经文层面合上的；可自然带出「五蕴皆空 ≠ 五个人不存在，而是没有一个固定不变的『我』在其中作祟」。</div>
+          <div class="con"><b>缺点</b>作者匿名、无学术发表、无其他独立来源佐证同一分法；白龙马＝想蕴、沙僧＝行蕴与直觉（马＝行、沙僧＝忍）有冲突，课上需解释「想是承载方向的意念，马驮着唐僧走就是承载着想走」，否则听众会质疑。</div>
+        </div>
+        <p class="fit">适合度 <span class="stars">★★★★☆</span> 主线首选之一，须注明「当代网络解读，非原著／非经论定说」。</p>
+        <p class="src">出处：<a href="https://1273984347.github.io/xiyouji/reader/themes/取经团队动力学.html">《取经团队动力学》</a> <span class="badge b-ver">已核原文</span>（页面本身已核，作者匿名）</p>
+      </div>
+    </div>
+
+    <div class="panel" id="p-c5">
+      <div class="card">
+        <h3>C5 · 团队角色／创业团队说：讲带团队最实用 <span class="badge b-folk">当代作者类比</span></h3>
+        <p>出处同 C3 匿名页。该页另附贝尔宾／MBTI 对照（唐僧 INFJ／悟空 ESTP／八戒 ESFP／沙僧 ISTJ／白龙马 ISFJ）与三次大冲突分析——<b>MBTI 对照无实证研究支撑，只能作课堂游戏</b>。</p>
+        <div class="tblwrap"><table class="stack">
+          <thead><tr><th>西游角色</th><th>团队角色（该页类比）</th><th>现代对照</th></tr></thead>
+          <tbody>
+            <tr><td class="role">唐僧</td><td data-l="团队角色">创始人：有愿景、有资源（御弟身份）、无能力</td><td data-l="现代对照">名义领导：合法性高、能力低</td></tr>
+            <tr><td class="role">孙悟空</td><td data-l="团队角色">CTO：有能力、有脾气、可替代性低</td><td data-l="现代对照">实际领导：能力高、合法性低；权力—权威分离</td></tr>
+            <tr><td class="role">猪八戒</td><td data-l="团队角色">COO／HR：管人、调节气氛、动摇时想撤退</td><td data-l="现代对照">弱者权力：靠「分行李回高老庄」的退场威胁换话语权</td></tr>
+            <tr><td class="role">沙僧</td><td data-l="团队角色">后端工程师：沉默、稳定、不可或缺</td><td data-l="现代对照">沉默权力：不表态，表态即定论</td></tr>
+            <tr><td class="role">白龙马</td><td data-l="团队角色">早期投资人：出资出力、不抢话语权</td><td data-l="现代对照">隐性后备，危急时刻出手</td></tr>
+            <tr><td class="role">观音／如来</td><td data-l="团队角色">董事会：关键时刻出手、定方向</td><td data-l="现代对照">—</td></tr>
+            <tr><td class="role">紧箍咒</td><td data-l="团队角色">权力契约：不是惩罚工具，是契约的物化</td><td data-l="现代对照">第 100 回「今已成佛，自然去矣」——约束变自觉，契约自解；制度的最高境界是内化为自觉</td></tr>
+          </tbody></table></div>
+        <p><b>三次大冲突（现成的团队案例课）：</b>三打白骨精＝价值观冲突（悟空看本质、唐僧看表象）；真假美猴王＝权力冲突（对紧箍咒合法性的反抗）；火焰山＝信任冲突（团队对悟空不可替代性的集体焦虑）。</p>
+        <div class="verdict">
+          <div class="pro"><b>优点</b>领导人一听就想用，能直接讨论「你的团队里谁是悟空、谁是八戒、你的紧箍咒是什么」；三次冲突是现成的团队案例课。</div>
+          <div class="con"><b>缺点</b>全部是当代作者类比，无实证研究支撑 MBTI 对照；「创业＝取经 0 到 IPO」生动但过度简化，不可当管理学定论。</div>
+        </div>
+        <p class="fit">适合度 <span class="stars">★★★★★</span> 讲带团队首选，作小组讨论素材最佳。</p>
+        <p class="src">出处：<a href="https://1273984347.github.io/xiyouji/reader/themes/取经团队动力学.html">《取经团队动力学》</a> <span class="badge b-ver">已核原文</span>（作者匿名）</p>
+      </div>
+    </div>
+
+    <div class="panel" id="p-c1">
+      <div class="card">
+        <h3>C1 · 五行说：原著有据，最硬</h3>
+        <p>原著依据：第 2 回菩提祖师「攢簇五行顛倒用，功完随作佛和仙」；第 100 回「五行论色空还寂」「五圣高居不二门」。相生相克的一种展开（低质量聚合，仅存录说法）：火克金＝唐僧念紧箍咒制悟空；金克木＝悟空专治八戒；木克土＝八戒克沙僧；土克水＝沙僧牵马；水克火＝白龙马制唐僧；相生则为互相扶持。</p>
+        <div class="tblwrap"><table class="stack">
+          <thead><tr><th>角色</th><th>五行</th><th>原著称号／依据</th></tr></thead>
+          <tbody>
+            <tr><td class="role">孙悟空</td><td data-l="五行">金</td><td data-l="依据">「金公」「心猿」</td></tr>
+            <tr><td class="role">猪八戒</td><td data-l="五行">木</td><td data-l="依据">「木母」</td></tr>
+            <tr><td class="role">沙和尚</td><td data-l="五行">土</td><td data-l="依据">「黄婆」</td></tr>
+            <tr><td class="role">白龙马</td><td data-l="五行">水</td><td data-l="依据">推断：西海龙宫水族（原著无明文）</td></tr>
+            <tr><td class="role">唐僧</td><td data-l="五行">火</td><td data-l="依据">推断：心火（原著无明文）</td></tr>
+          </tbody></table></div>
+        <div class="verdict">
+          <div class="pro"><b>优点</b>唯一有原著回目与称号支撑；「五行相生相克 → 互相制衡又互相成就」天然就是团队课。</div>
+          <div class="con"><b>缺点</b>五行与《心经》无直接经文对应，讲团队可以，讲修心需另搭桥；唐僧／白龙马的五行是后人推断。</div>
+        </div>
+        <p class="fit">适合度 <span class="stars">★★★★☆</span> 讲团队制衡首选。</p>
+        <p class="src">出处：粤语维基《西游记》寓言章 <a href="https://zh-yue.wikipedia.org/wiki/%E8%A5%BF%E9%81%8A%E8%A8%98">zh-yue.wikipedia.org</a> <span class="badge b-idx">仅见摘要</span>；相生相克展开 <a href="https://www.laitimes.com/zh/article/wnmc_xd7x.html">laitimes.com</a> <span class="badge b-idx">仅见摘要</span></p>
+      </div>
+    </div>
+
+    <div class="panel" id="p-c4">
+      <div class="card">
+        <h3>C4 · 贪嗔痴／心魔说：讲修心最直接</h3>
+        <p>这套不是「五人对应表」，是「情节对应表」：不需要记对应，听众一听就懂「我遇到的妖怪就是我心里的魔」。</p>
+        <div class="tblwrap"><table class="stack">
+          <thead><tr><th>角色／情节</th><th>对应心魔</th></tr></thead>
+          <tbody>
+            <tr><td class="role">五行山压悟空</td><td data-l="心魔">贪、嗔、痴、慢、疑五毒（昆仑策文语）</td></tr>
+            <tr><td class="role">六强盗</td><td data-l="心魔">眼看喜、耳听怒、鼻嗅爱、舌尝思、意见欲、身本忧——六根／六贼；悟空打死六贼＝六根清净乃取经之本（第 14 回「心猿归正，六贼无踪」）</td></tr>
+            <tr><td class="role">白骨精三变</td><td data-l="心魔">情、爱、欲；人皮面具引动本能欲望</td></tr>
+            <tr><td class="role">火焰山／牛魔王／红孩儿</td><td data-l="心魔">嗔火、仇恨之火；「牛王本是心猿变」「打破顽空参佛面」</td></tr>
+            <tr><td class="role">真假美猴王</td><td data-l="心魔">二心：悟空的神狂之心、唐僧的道昧之心、八戒沙僧的嫉妒之心、师徒间的猜忌之心</td></tr>
+            <tr><td class="role">比丘国鹿精</td><td data-l="心魔">多心；第 79 回假唐僧剖肚皆是红心、白心、黄心、悭贪心、利名心、嫉妒心等，「多心」之喻</td></tr>
+          </tbody></table></div>
+        <p>学理支撑：第 13 回「心生，种种魔生；心灭，种种魔灭」；第 32 回「魔自心生」（程毅中北大文）。每个故事都能落到一个职场场景：差评＝白骨精、内斗＝真假美猴王、发火＝火焰山。</p>
+        <div class="verdict">
+          <div class="pro"><b>优点</b>不需要记对应表，一听就懂；故事与职场场景一一对应，代入感强。</div>
+          <div class="con"><b>缺点</b>是情节对应而非人物对应，单独用撑不起半天课结构，需与 C2 或 C3 叠加使用。</div>
+        </div>
+        <p class="fit">适合度 <span class="stars">★★★★☆</span> 作故事弹药库，不作主结构。</p>
+        <p class="src">出处：昆仑策民间长文 <span class="badge b-idx">仅见摘要</span>；六贼与心魔学理见程毅中 <a href="http://www.eastlit.pku.edu.cn/yjdt/1201821eastlit1204613.htm">北大文</a> <span class="badge b-ver">已核原文</span></p>
+      </div>
+    </div>
+
+    <h3 class="sub">六个维度横向比较</h3>
+    <div class="tblwrap"><table class="stack">
+      <thead><tr><th>维度</th><th>C1 五行</th><th>C2 身心性情意</th><th>C3 五蕴</th><th>C4 心魔</th><th>C5 团队角色</th></tr></thead>
+      <tbody>
+        <tr><td class="role">与《心经》经文咬合度</td><td data-l="C1 五行">低</td><td data-l="C2 身心性情意">中</td><td data-l="C3 五蕴"><b>最高</b></td><td data-l="C4 心魔">中</td><td data-l="C5 团队角色">低</td></tr>
+        <tr><td class="role">与原著可验证度</td><td data-l="C1 五行"><b>最高</b></td><td data-l="C2 身心性情意">低</td><td data-l="C3 五蕴">低</td><td data-l="C4 心魔">中（六贼／心猿有原著）</td><td data-l="C5 团队角色">低</td></tr>
+        <tr><td class="role">开场吸引力</td><td data-l="C1 五行">中</td><td data-l="C2 身心性情意"><b>最高</b></td><td data-l="C3 五蕴">高</td><td data-l="C4 心魔">高</td><td data-l="C5 团队角色">高</td></tr>
+        <tr><td class="role">讲带团队的实用性</td><td data-l="C1 五行">中</td><td data-l="C2 身心性情意">中</td><td data-l="C3 五蕴">中</td><td data-l="C4 心魔">中</td><td data-l="C5 团队角色"><b>最高</b></td></tr>
+        <tr><td class="role">讲修心的深度</td><td data-l="C1 五行">中</td><td data-l="C2 身心性情意">高</td><td data-l="C3 五蕴"><b>最高</b></td><td data-l="C4 心魔">高</td><td data-l="C5 团队角色">中</td></tr>
+        <tr><td class="role">翻车风险</td><td data-l="C1 五行">低</td><td data-l="C2 身心性情意">中（附会数字）</td><td data-l="C3 五蕴">中（匿名来源）</td><td data-l="C4 心魔">低</td><td data-l="C5 团队角色">中（MBTI 无实证）</td></tr>
+      </tbody></table></div>
+
+    <div class="callout"><b>推荐组合（不是单选）：</b>开场用 <b>C2（一人五分身）</b>立主线 → 主体用 <b>C3（五蕴）</b>扣《心经》经文 → 团队段落用 <b>C5（名义领导 vs 实际领导＋紧箍咒契约＋三次冲突）</b>做讨论 → 故事段落用 <b>C4（心魔）</b>做弹药 → 点缀用 <b>C1（五行相生相克）</b>讲制衡。全程每换一种说法都加一句「这是一种解法，不是吴承恩亲口说的」，既生动又不失真。</div>
+  </section>
+
+  <!-- ================= D ================= -->
+  <section id="d">
+    <div class="sec-head"><span class="no">D</span><h2>故事库</h2></div>
+    <p class="sec-lede">故事分四组：真实的玄奘（与小说对照讲，效果最好）、260 字的来历、星云的故事教学（可直接借用）、现代人应对焦虑与决策的案例（附可信度）。</p>
+
+    <h3 class="sub">D1 · 玄奘取经的真实故事</h3>
+    <div class="timeline">
+      <div class="ev"><span class="yr">约 602–664 年</span><p>玄奘本姓陈名祎，洛阳缑氏人，13 岁出家，21 岁受戒；因各家佛学说法不一、译本矛盾，立志西行直探原典。<span class="src">（生卒年另有 600–664 一说，见故宫文；课堂宜说「约 602 年出生」）</span></p></div>
+      <div class="ev"><span class="yr">629 年 · 贞观三年</span><p>未获李世民批准，混在灾民中「冒越宪章，私往天竺」——<b>是偷渡，不是奉旨</b>；回国时先请罪，太宗未追责。</p></div>
+      <div class="ev"><span class="yr">629–645 年 · 往返 17 年</span><p>旅程五万里，历 138 国，带回 657 部／526 夹经；<b>无三徒弟、无白龙马护驾</b>，独行穿越莫贺延碛八百里沙河。</p></div>
+      <div class="ev"><span class="yr">645 年起 · 译经约 20 年</span><p>回长安后拒绝还俗做官；译 75 部 1335 卷，《大般若经》600 卷约译 5 年；口授《大唐西域记》12 卷（辩机执笔）；筑大雁塔藏经。</p></div>
+      <div class="ev"><span class="yr">649 年 · 贞观二十三年</span><p>译出《心经》。664 年在玉华宫圆寂，圆寂前仍在译《大般若经》，每日凌晨 3 点起。</p></div>
+    </div>
+    <p>鲁迅誉为「中华民族的脊梁」、梁启超称「千古一人」——均为转引、未核原文，课堂引用宜说「据传鲁迅／梁启超曾这样评价」。</p>
+    <div class="callout"><b>课堂用法：</b>先问「你以为的唐僧是什么样？」（小说：柔弱、爱哭、只会喊悟空）→ 再讲真实玄奘（27 岁偷渡、独行五万里、回国后 19 年每天译经 16 小时以上）→ 落点：<b>「取经不是靠人保护，是靠一颗心不回头；你的『西天』是什么？你为它偷渡过吗？」</b></div>
+    <p class="src">来源：<a href="https://3g.k.sohu.com/t/n928927236?serialId=cdfce7ee8e2c8d5dfcf2eeaa59869e5d&showType=">搜狐／河南卫视</a> <span class="badge b-idx">仅见摘要</span>；<a href="https://www.163.com/dy/article/KMC0A76L0552N4FE.html?f=post2020_dy_recommends">网易史话</a> <span class="badge b-idx">仅见摘要</span>；《大慈恩寺三藏法师传》卷一、卷六（程毅中引录）<span class="badge b-ver">已核原文</span>；<a href="https://www.dpm.org.cn/Uploads/File/2024/07/18/u6698e38c44cb9.pdf">故宫博物院《雁塔圣教序的诞生》</a> <span class="badge b-idx">仅见摘要</span></p>
+
+    <h3 class="sub">D2 · 《心经》260 字的来历</h3>
+    <div class="grid2">
+      <div class="card"><h3>是《大般若经》的精要</h3><p>据印顺法师《般若波罗蜜多心经讲记》，本经是《大般若经》〈学观品〉的心要，古德摘出单行流通，故名《心经》；东初老人《般若心经思想史》亦云是六百卷《大般若》的精要。</p><p class="src">圣严《心经讲记》转述 <span class="badge b-ver">已核原文</span></p></div>
+      <div class="card"><h3>六百卷 → 五千字 → 260 字</h3><p>南怀瑾（转引）说：把六百卷《大般若经》浓缩为五千字的是《金刚经》，再把五千字浓缩为二百多字的是《心经》。</p><p class="src"><a href="https://m.sfrx.cn/html/2016/yshy_0517/428.html">书法艺术网转载</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card"><h3>无「如是我闻」</h3><p>玄奘本开篇即「观自在菩萨」，没有一般经的序分（叶曼、圣严均指出）；一说佛入甚深三昧、文殊向舍利子转述观自在的修法，佛出定后印可（叶曼转述诸说）。</p><p class="src">叶曼讲《心经》 <span class="badge b-ver">已核原文</span></p></div>
+      <div class="card"><h3>两个「授经」故事：一个传说，一个小说</h3><p><b>病僧授经（当传说讲，不当史实）：</b>《大慈恩寺三藏法师传》卷一载，玄奘在蜀见病僧身疮臭秽，施衣食，病者授《多心经》；至莫贺延碛逢恶鬼，念观音不去，诵此经发声皆散。李亢《独异志》作罽宾国老僧口授。叶曼提醒：心经实为 649 年回国后四年才译出，与「西行途中得经」传说年代不合。<br><b>乌巢禅师授经（小说情节）：</b>《西游记》第 19 回浮屠山乌巢禅师口授《多心经》54 句 270 字，「若遇魔障之处但念此经自无伤害」；唐僧终身念诵，称「是我随身衣钵」，却「只是念得，不曾求那师父解得」，反由悟空讲解（第 32／43／85／93 回）。</p><p class="src">程毅中北大文 <span class="badge b-ver">已核原文</span>；叶曼 <span class="badge b-ver">已核原文</span>；乌巢禅师考据 <a href="http://yuln.com/book/xiyouji/baike/rw-wuchaochanshi.html">yuln.com</a> <span class="badge b-idx">仅见摘要</span></p></div>
+    </div>
+
+    <h3 class="sub">D3 · 星云大师的故事教学（可直接借用，注明出处）</h3>
+    <div class="tblwrap"><table class="stack">
+      <thead><tr><th>故事</th><th>内容</th><th>用法</th></tr></thead>
+      <tbody>
+        <tr><td class="role">四房太太</td><td data-l="内容">富翁死前求四太太殉葬被拒（身体）、三太太要改嫁（金钱财产）、二太太只送葬（亲友）、大太太愿同死（心）——「万般带不去，唯有业随身」，平时最不关心的心，最后跟着走</td><td data-l="用法">讲「你到底在为什么活」</td></tr>
+        <tr><td class="role">哭婆变笑婆</td><td data-l="内容">老太太两个女儿分别嫁给卖伞的与卖米粉的，晴天为大女儿哭、雨天为二女儿哭；师父教她晴天想二女儿（晒粉赚钱）、雨天想大女儿（卖伞好），从此只笑不哭</td><td data-l="用法">讲「观念一转，苦变乐」——色即是空的活例子</td></tr>
+        <tr><td class="role">瓶中鹅</td><td data-l="内容">鹅在瓶中长大出不来，瓶子舍不得打破；南泉禅师喊一声「培休！」——「你怎么跑到瓶子里面去呢？」鹅即心，世间海阔天空，一个小瓶子怎么缚得住你</td><td data-l="用法">讲「挂碍是自己钻进去的瓶子」</td></tr>
+        <tr><td class="role">盲人摸象／酒缸藏男女</td><td data-l="内容">各摸一部分便以为是全部；酒缸水面倒影被误认为藏了男女，打破酒缸才知是假象</td><td data-l="用法">讲「凡所有相，皆是虚妄」与「颠倒梦想」</td></tr>
+        <tr><td class="role">香严智闲除草开悟</td><td data-l="内容">锄头碰石「一击忘所知」，悟「父母未生我之前本来面目」</td><td data-l="用法">讲「道理听懂不等于悟到，要在做事中一击而悟」</td></tr>
+        <tr><td class="role">老和尚「空对有对都对」</td><td data-l="内容">大徒弟说应讲「有」才契机，师父说对；小徒弟说应讲「空」才是真理，师父也说对；侍者问究竟谁对，师父说「你的对」——空就是有，有就是空</td><td data-l="用法">讲「不二」与「不争对错」</td></tr>
+      </tbody></table></div>
+    <p class="src">来源：<a href="https://www.fjwk.net/qt/xingyunfashi/5291.html">佛弟子文库《星云大师谈心经》</a>、<a href="https://books.masterhsingyun.org/ArticleDetail/artcle1006">星云大师全集</a> <span class="badge b-ver">已核原文</span></p>
+
+    <h3 class="sub">D4 · 现代人用《心经》／禅修／正念应对焦虑、压力、决策、带团队</h3>
+    <div class="filterbar" role="group" aria-label="按可信度筛选案例">
+      <span>只看：</span>
+      <button aria-pressed="true" data-f="all">全部</button>
+      <button aria-pressed="false" data-f="solid">可放心引用</button>
+      <button aria-pressed="false" data-f="hedge">须带「据报道／据传」</button>
+      <button aria-pressed="false" data-f="no">不可当真事讲</button>
+    </div>
+    <div id="cases">
+      <div class="card" data-cred="solid"><h3>Ray Dalio：冥想是我成功的最重要因素</h3><p>桥水基金创始人，自 1968 年起每天超觉冥想 20 分钟×2 次；「我一生中取得的任何成功，更多归功于冥想而非其他任何事」；冥想如「20 分钟假期」，决策更清晰、创意涌现。CFA Institute 2013 年 Georgetown 研讨称，冥想让他「像走进果园，一眼看出哪个果子最熟」，决策脱离情绪依附、更快更准。</p><p><b>用法：</b>Entrepreneur／CFA Institute 为正规财经来源，可放心引用原话；<b>但 Dalio 练的是超觉冥想，不是逐句念《心经》，须说明。</b></p><p class="src"><a href="http://entrepreneur.com/business-news/billionaire-ray-dalio-meditation-is-the-key-to-my-success/488900">Entrepreneur</a>、<a href="https://rpc.cfainstitute.org/blogs/enterprising-investor/2013/leading-from-the-center-dalio-hagan-and-freeman-on-meditation?page=0">CFA Institute</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card" data-cred="solid"><h3>MBSR 职场证据：本报告中最硬的科学证据</h3><p>系统综述 23 项研究：最强结果为情绪耗竭、压力、心理痛苦、抑郁、焦虑、职业压力下降，正念、个人成就感、自我关怀、睡眠、放松改善。</p><p><b>用法：</b>PMC 同行评议综述；但结论措辞是「<b>可能</b>改善」，不可夸大为「治愈」。</p><p class="src"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5783379/">PMC5783379</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card" data-cred="hedge"><h3>乔布斯：禅修磨炼直觉与至简审美</h3><p>《乔布斯传》载，禅修磨炼了他对直觉的欣赏、过滤分散精力的事、培养至简审美；17 岁赴印度，18 岁随乙川弘文习曹洞宗；名言「不要让别人的意见左右你内心的想法，勇敢忠于内心的直觉」。</p><p><b>用法：</b>掘金文为聚合转述，宜说「据《乔布斯传》记载」，而非当面采访。</p><p class="src"><a href="https://juejin.cn/post/7292781589477687350">掘金聚合</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card" data-cred="hedge"><h3>谷歌／高盛／哈佛商学院：正念进大公司</h3><p>谷歌为上千员工开正念培训、静默觉知午餐、步行迷宫；高盛聘冥想教练；哈佛商学院领导力课加入正念，西点军校设打坐课；达沃斯近三年将冥想纳入主题。</p><p><b>用法：</b>雪球文 2019 年，个案未逐一核实，宜说「据报道」。</p><p class="src"><a href="https://xueqiu.com/5413423031/136363019">雪球</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card" data-cred="hedge"><h3>抄经 7 天挑战：每天 10 分钟</h3><p>每天 10 分钟，7 天抄完一部 260 字《心经》；手写被认为可抑制大脑默认模式网络过度活跃，睡前抄经被认为可启动副交感、降低皮质醇助眠。</p><p><b>用法：</b>通俗站，未给原始论文，宜作「体验方法」而非科学定论。</p><p class="src"><a href="https://www.blindchan.com/practice">blindchan.com/practice</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card" data-cred="hedge"><h3>每代人的时代之痛（开场共鸣素材）</h3><p>60 后下岗潮、70 后亚洲金融危机、80 后改革试验田（421 家庭、高校扩招、住房商品化、35 岁魔咒、房贷、延迟退休、双重内卷）、90 后房价暴涨（房价收入比 20:1、996 福报）、00 后学历贬值（录取率 5%→90%、毕业生 280 万→1222 万、考编、躺平是看清规则后的理性防御）；核心洞见是每代都觉得被时代针对，实为认知偏差＋幸存者滤镜。</p><p><b>用法：</b>文中数字未核原始统计，宜作现象描述而非精确数据引用。</p><p class="src"><a href="https://m.163.com/dy/article/K0QIFT8J05568FIR.html?clickfrom=subscribe">网易《为什么每个人都觉得自己是时代的倒霉蛋》</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card" data-cred="no"><h3>张小龙「寺院扫地僧」— 不可当真事讲</h3><p>传闻：2010 年微信研发关键期，张小龙入住寺院，扫地僧粘好他撕碎的资料并写建议，回去苦攻一年微信大成。<b>连转述者自己都写「传得很广也很玄乎，可信度不会太高」。</b></p><p class="src"><a href="https://juejin.cn/post/7292781589477687350">掘金聚合</a> <span class="badge b-idx">仅见摘要</span></p></div>
+    </div>
+  </section>
+
+  <!-- ================= E ================= -->
+  <section id="e">
+    <div class="sec-head"><span class="no">E</span><h2>课程方法与环节清单</h2></div>
+    <p class="sec-lede">别人用过的互动、提问、练习、呼吸、抄经、小组讨论都在这里；中间是按本场半天（约 3 小时）拼的时间表——<b>这是调研报告的综合建议，不是某一来源的原时间表</b>；最后是七个坑。</p>
+
+    <h3 class="sub">E1 · 方法清单（每条带出处）</h3>
+    <div class="grid2">
+      <div class="card"><h3>齐诵开场</h3><p>星云每讲先由法师领众诵一遍《心经》。本场可改为：主讲人领读一遍（约 1 分钟），说明「这是 260 字的原文，不是宗教仪式，是今天的课本」。</p><p class="src"><a href="https://www.fjwk.net/qt/xingyunfashi/5291.html">佛弟子文库</a> <span class="badge b-ver">已核原文</span></p></div>
+      <div class="card"><h3>大问题开场</h3><p>星云：「怎么样找到我们自己——本来面目？」济群：「关键不在问题本身，而在你怎样看待问题。」本场可用：<b>「你最近一次『心被绑住』是什么时候？」</b></p></div>
+      <div class="card"><h3>三分钟观照练习</h3><p>播客／通俗课常见：每天三分钟观照练习，睡前可读。本场可做：闭眼 3 分钟，默念「照见五蕴皆空」，做身体扫描（色→受→想→行→识逐项点名）。</p><p class="src"><a href="https://open.spotify.com/episode/0Z7CWlEhSWCwPsh4J7sXB2">Spotify《心经逐句浅释》简介</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card"><h3>呼吸法</h3><p>遇压力做四回合方形呼吸（吸 4 拍、停 4 拍、吐 4 拍、停 4 拍），观照念头流转；清晨 3 分钟静坐＋身体扫描；午间压力时用呼吸锚定。正念通用做法另见 MBSR 综述。</p><p class="src"><a href="https://bodhi.lawtw.com/zhs/news/20250811143352699bdb">菩提道佛学网</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card"><h3>公式化观照（济群法）</h3><p>把「色不异空……」套用于具体烦恼：「＿＿不异空，空不异＿＿；＿＿即是空，空即是＿＿」，现场每人填一个自己的挂碍（业绩／客户／员工／房贷）。</p><p class="src">济群《心经的般若正观》 <span class="badge b-ver">已核原文</span></p></div>
+      <div class="card"><h3>抄经</h3><p>7 天每天 10 分钟抄完 260 字；现场版可改为 10 分钟抄「心无挂碍，无挂碍故，无有恐怖」16 字或全经描红。<b>注意：抄经是体验专注，不是书法比赛，不评字好坏。</b></p><p class="src"><a href="https://www.blindchan.com/practice">盲公陈</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card"><h3>小组讨论（取经团队法）</h3><p>用 C5 素材：① 你的团队里谁是悟空／八戒／沙僧／白龙马？你是唐僧还是悟空？② 你的「紧箍咒」是什么？是制度还是情绪？③ 你们团队的三次大冲突对应哪一种（价值观／权力／信任）？每组 4–5 人，10 分钟讨论＋2 分钟分享。结构借鉴 Pro-VT 工作坊的个案共修＋同侪督导。</p><p class="src"><a href="https://n.yam.com/Article/20261104167875">Pro-VT 工作坊</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card"><h3>两两反馈＋角色扮演</h3><p><b>两两反馈（trigger → 信念 → 行动）：</b>记录一次被触发的情绪，拆解触发点→信念→行动，partner 互相反馈。<b>角色扮演／结构化对话：</b>模拟处理跨部门冲突的对话设计，带结构化脚本回去用。</p><p class="src">Pro-VT 工作坊，同上 <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card"><h3>冥想／静坐</h3><p>卡巴金 MBSR 剥离宗教元素的正念减压：身体扫描、呼吸锚定、正念行走；企业版可用 5 分钟静坐＋5 分钟分享感受。证据见 PMC 综述。</p><p class="src"><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5783379/">PMC 综述</a> <span class="badge b-idx">仅见摘要</span></p></div>
+      <div class="card"><h3>收尾齐诵＋行动承诺</h3><p>揭谛咒四步（去→到彼岸→一起去→觉悟）作行动令；每人写一张「本周一件要放下的挂碍＋一件要带团队一起做的改变」，贴在「灵山塔」板上。收尾金句用「佛在灵山莫远求，灵山只在汝心头」（《西游记》第 85 回）。</p><p class="src">程毅中引录 <span class="badge b-ver">已核原文</span></p></div>
+    </div>
+
+    <h3 class="sub">E2 · 半天课时间分配建议（约 3 小时 · 调研综合建议）</h3>
+    <div class="tblwrap"><table class="stack">
+      <thead><tr><th>时段</th><th>环节</th><th>内容</th><th>时长</th></tr></thead>
+      <tbody>
+        <tr><td class="role">0:00–0:15</td><td data-l="环节">开场：痛点共鸣</td><td data-l="内容">每代人的时代之痛（D4）＋提问「你最近一次心被绑住是什么时候？」＋齐读《心经》一遍</td><td data-l="时长">15′</td></tr>
+        <tr><td class="role">0:15–0:45</td><td data-l="环节">第一讲：照见——看清自己的心</td><td data-l="内容">五蕴拆解（色受想行识）＋公式化观照练习＋3 分钟呼吸／身体扫描</td><td data-l="时长">30′</td></tr>
+        <tr><td class="role">0:45–1:15</td><td data-l="环节">第二讲：色空——没有固定本质，所以能转化</td><td data-l="内容">色即是空（黄金／茶杯／水与波）＋哭婆变笑婆＋小组讨论「一个你以为改不了的事，条件变了会怎样？」</td><td data-l="时长">30′</td></tr>
+        <tr><td class="role">1:15–1:30</td><td data-l="环节">茶歇＋抄经体验</td><td data-l="内容">10 分钟抄「心无挂碍」16 字（自愿，不评分）</td><td data-l="时长">15′</td></tr>
+        <tr><td class="role">1:30–2:15</td><td data-l="环节">第三讲：取经团队——带团队与做决策</td><td data-l="内容">C2 开场（五人即一人）→ C3 五蕴 → C5 紧箍咒契约＋三次冲突小组讨论（10′）＋分享</td><td data-l="时长">45′</td></tr>
+        <tr><td class="role">2:15–2:45</td><td data-l="环节">第四讲：无挂碍——放下与决策</td><td data-l="内容">挂碍链（无所得→无挂碍→无恐怖→远离颠倒）＋达里奥／乔布斯案例＋写「本周放下一件／改变一件」</td><td data-l="时长">30′</td></tr>
+        <tr><td class="role">2:45–3:00</td><td data-l="环节">收尾：揭谛四步＋齐诵</td><td data-l="内容">揭谛咒作行动令＋齐诵《心经》一遍＋「灵山只在汝心头」收束</td><td data-l="时长">15′</td></tr>
+      </tbody></table></div>
+    <p class="src">综合圣严三晚／星云五天／Pro-VT 半天×6 的结构拼成，为调研报告的综合建议，非某一来源的原时间表。此表按约 3 小时设计；老大此前定的 90 分钟／120 分钟两版流程，用时以最终定版为准。</p>
+
+    <h3 class="sub">E3 · 七个坑要避开</h3>
+    <div class="tblwrap"><table class="stack">
+      <thead><tr><th>坑</th><th>为什么是坑</th><th>怎么避</th></tr></thead>
+      <tbody>
+        <tr><td class="role">讲成宗教／讲信仰</td><td data-l="为什么">听众是企业经营者，定位明确不讲宗教、不讲信仰；一旦出现皈依、功德、往生等语言，立即失去一半听众</td><td data-l="怎么避">全程用文化／心理学／管理学语言翻译：空＝没有固定本质、能转化；挂碍＝放不下；颠倒梦想＝戴着变色眼镜看世界；般若＝看清真相的能力。星云的示范是「讲经说法，别人听不懂，没有意思」</td></tr>
+        <tr><td class="role">讲成虚无／躺平</td><td data-l="为什么">「空＝没有、不要了、什么都不干」是最大误读，星云、济群、图灵子三源都点名批过</td><td data-l="怎么避">反复强调：①「空是有的意思，因为空才有」（星云）；②「空不否定因缘假象，空和有是统一的」（济群）；③「无挂碍不是无所谓，松开不是松开手里的活，是不把存在抵押给成败」（图灵子）；④ 星云「真空变妙有」——本来没有，变出佛光山事业来</td></tr>
+        <tr><td class="role">讲得太玄／只讲义理</td><td data-l="为什么">圣严自言「把它解说得深入而浅出，却是很不容易的事」；星云批评过去讲经「一定要讲得大家听不懂，才是讲的好」</td><td data-l="怎么避">每段义理 ≤5 分钟，必须配一个比喻＋一个故事＋一个练习；不用梵文原音长篇讲解，揭谛咒只讲四步行动含义</td></tr>
+        <tr><td class="role">把小说当史实／附会当定论</td><td data-l="为什么">玄奘无三徒弟、无白龙马、非奉旨取经；五行中唐僧／白龙马是推断；五蕴对应是匿名网络写作；张小龙扫地僧故事自认「可信度不会太高」</td><td data-l="怎么避">每处加「据《大慈恩寺三藏法师传》记载／据《西游记》第×回／这是一种民间解法」；D 节已逐条标注</td></tr>
+        <tr><td class="role">把心理学类比当科学定论</td><td data-l="为什么">虎嗅对照是通俗类比，MBSR 结论措辞是「可能改善」，抄经降皮质醇未给原始论文</td><td data-l="怎么避">说「这和心理学里的××很像，可以互相启发」，不说「佛经早就证明了心理学」；引用 MBSR 时保留「可能」二字</td></tr>
+        <tr><td class="role">抄经／冥想变成考核</td><td data-l="为什么">一旦评分、比较字好坏、要求盘腿打坐，会让企业家尴尬离场</td><td data-l="怎么避">抄经自愿、描红即可、不展示；冥想只做 3–5 分钟呼吸，不要求盘腿、不闭眼也可（看鼻尖／看手心）</td></tr>
+        <tr><td class="role">金句堆砌、无行动</td><td data-l="为什么">听完感动、回去不动，是半天课最常见的失败</td><td data-l="怎么避">每个金句后跟一个「本周做一件什么」的填空；收尾必须有书面承诺卡（见 E2）</td></tr>
+      </tbody></table></div>
+  </section>
+
+  <!-- ================= F ================= -->
+  <section id="f">
+    <div class="sec-head"><span class="no">F</span><h2>推荐给领导人会议的 3 条主线</h2></div>
+    <p class="sec-lede">三条主线不是三选一，是一条逻辑链——正好对应《心经》的三段结构（圣严：序分立宗 → 正宗分破执 → 流通分以咒收束行动），也对应取经路的三段（收徒拼凑 → 冲突磨合 → 凌云渡脱胎、五人合一）。这张链图可以直接放进 PPT 第一页：</p>
+    <div class="chain" aria-label="三条主线逻辑链">
+      <div class="step"><b>照见</b><span>看清 · 对应经文第一句</span></div><div class="arr">→</div>
+      <div class="step"><b>色空</b><span>看透能变 · 对应最出名的一句</span></div><div class="arr">→</div>
+      <div class="step"><b>无挂碍</b><span>放下行动 · 对应经文后半段</span></div>
+    </div>
+
+    <div class="route">
+      <span class="rno">主线一 · 照见</span>
+      <h3>先看清自己的心，再带团队</h3>
+      <p class="one">一句话：「五个人就是一个人，五蕴就是你自己。」</p>
+      <p><b>结构：</b>开场用 C2（一人五分身）立住「取经就是修心」→ 用 C3（五蕴表）拆解：唐僧＝身（色）、八戒＝感受（受）、白龙马＝想法（想）、沙僧＝惯性（行）、悟空＝判断（识）→ 现场做 3 分钟身体扫描＋公式化观照（「＿＿不异空」填自己的挂碍）。</p>
+      <p><b>为什么选它：</b>这是唯一同时满足「扣《心经》经文＋扣《西游记》＋扣领导人自我觉察」三扣的主线；济群「观照力是修心核心要培养的力量」、南怀瑾一字「照」都支撑它。</p>
+      <p class="anchor"><b>金句锚点：</b>「照见五蕴皆空，度一切苦厄。」「佛在灵山莫远求，灵山只在汝心头。」</p>
+    </div>
+
+    <div class="route">
+      <span class="rno">主线二 · 色空</span>
+      <h3>没有固定不变的本质，所以一切都能转化</h3>
+      <p class="one">一句话：「空不是没有，是还能变。」</p>
+      <p><b>结构：</b>星云黄金／茶杯／水与波三比喻 → 哭婆变笑婆（观念一转）→ 每代人的时代之痛（80 后试验田、90 后房价、00 后学历贬值，见 D4）→ 小组讨论「一个你以为改不了的局面，换个条件会怎样？」→ 落到门店经营：一次差评、一个员工离职、一个活动失败，都不是你的本质。</p>
+      <p><b>为什么选它：</b>最能破「虚无」误读，也最能给经营者希望；星云「真空变妙有」（本来没有，变出佛光山事业）是企业家最听得进去的「空」的证明。</p>
+      <p class="anchor"><b>金句锚点：</b>「色即是空，空即是色。」「空是有的意思，因为空才有，不空就没有了。」（星云）</p>
+    </div>
+
+    <div class="route">
+      <span class="rno">主线三 · 无挂碍</span>
+      <h3>放下不是放弃，是为了更好地决策与带团队</h3>
+      <p class="one">一句话：「先松钩子，再做决策；先安自己的心，再安团队的心。」</p>
+      <p><b>结构：</b>济群挂碍链（无所得 → 心无挂碍 → 无有恐怖 → 远离颠倒梦想）→ C5 团队段：名义领导 vs 实际领导、紧箍咒契约（约束变自觉才算成功）、三次大冲突（价值观／权力／信任）小组讨论 → 达里奥「冥想是我成功的最重要因素」＋乔布斯「忠于内心直觉」作企业家证据 → 收尾揭谛四步（去 → 到彼岸 → 一起去 → 觉悟）＋每人写「本周放下一件／改变一件」。</p>
+      <p><b>为什么选它：</b>直接回答本场要解决的「怎么带团队、怎么做决策」；把「放下」从个人修养升级为领导力——不被一次成败绑住，才能看清全局；不被情绪绑住，才能听进不同意见。</p>
+      <p class="anchor"><b>金句锚点：</b>「心无挂碍，无挂碍故，无有恐怖，远离颠倒梦想。」「慈悲没有敌人，智慧不起烦恼。」（济群）</p>
+    </div>
+  </section>
+
+  <!-- ================= OPEN ================= -->
+  <section id="open">
+    <div class="sec-head"><span class="no">!</span><h2>未能核实 / 开放问题（明列，不编造）</h2></div>
+    <div class="note"><b>先说结论：</b>以下 9 条是这次调研没找到可靠来源、或来源本身有问题的说法。课堂上要么不用，要么按标注的方式带保留语气讲。</div>
+    <ol style="padding-left:1.4em;margin:0">
+      <li style="margin-bottom:10px"><b>曾仕强、樊登系统讲《心经》的可靠来源未找到。</b>搜索只返回曾仕强语录聚合（<a href="http://www.jideba.com/zhishi/160387.html">jideba.com</a>，内容为中国式管理语录，无《心经》逐句讲解）与播客《心经逐句浅释》（Spotify，非樊登）。<b>不要在课上说「曾仕强／樊登这样讲心经」。</b></li>
+      <li style="margin-bottom:10px"><b>五蕴对应表（C3）与团队角色／MBTI 对照（C5）为匿名网络写作</b>（GitHub Pages，无作者署名），无其他独立来源佐证同一分法；贝尔宾／MBTI 对照无实证依据，只能作课堂游戏。</li>
+      <li style="margin-bottom:10px"><b>身心性情意说法（C2）无署名原作者</b>，昆仑策为转载；其中「金箍棒 13,500 斤＝昼夜呼吸 13,500 息」等数字附会不可当考据。</li>
+      <li style="margin-bottom:10px"><b>南怀瑾《心经》解读</b>所用来源为书法艺术网转载，非南怀瑾官方出版物，引用时宜注明「据网络转载的南怀瑾解读」。</li>
+      <li style="margin-bottom:10px"><b>玄奘生卒年有 602 与 600 两种说法</b>（搜狐／网易作 602–664；故宫文作 600–664），本页作「约 602–664」，课堂宜说「约 602 年出生」。</li>
+      <li style="margin-bottom:10px"><b>世代之痛文中的数字</b>（房价收入比 20:1、录取率 5%→90%、毕业生 280 万→1222 万、投递 23 份简历获一次面试）未核原始统计，宜作现象描述。</li>
+      <li style="margin-bottom:10px"><b>张小龙扫地僧、乔布斯空房间打坐决策等轶事</b>为转述／聚合，宜说「据传／据《乔布斯传》记载」，不可当面采访。</li>
+      <li style="margin-bottom:10px"><b>本次未做 PPT</b>（按要求只做信息整理）；半天课时间表（E2）为调研综合建议，非某一来源的原时间表。</li>
+      <li><b>未核实的讲者：</b>梁冬、吴伯凡、费勇等人讲《心经》的系统课程，未在本次搜索中获得可靠来源，不列入推荐。</li>
+    </ol>
+
+    <details class="srcbox" id="sources">
+      <summary>全部来源清单（29 条 · 点开查看）</summary>
+      <ol>
+        <li>圣严法师《心经讲记》，新浪佛学 2016-11-01：<a href="https://fo.sina.com.cn/intro/lecture/2016-11-01/doc-ifxxfysn7854714.shtml?from=wap">fo.sina.com.cn</a> <span class="badge b-ver">已核原文</span></li>
+        <li>圣严法师《心的经典——心经新释》书版：<a href="https://dongshengfofa.github.io/2/wenku/文库/心的经典——心经新释（圣严法师）.html">dongshengfofa.github.io</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>星云大师《星云大师谈心经》，佛弟子文库：<a href="https://www.fjwk.net/qt/xingyunfashi/5291.html">fjwk.net</a> <span class="badge b-ver">已核原文</span></li>
+        <li>星云大师《佛光山星云大师全集·色即是空章》：<a href="https://books.masterhsingyun.org/ArticleDetail/artcle1006">books.masterhsingyun.org</a> <span class="badge b-ver">已核原文</span></li>
+        <li>济群法师《心经的般若正观》，刊于《佛教观察》2009 年 3 月：<a href="https://www.xianmi.co/p02/a/74/76015/">xianmi.co</a> <span class="badge b-ver">已核原文</span></li>
+        <li>叶曼讲《心经》：<a href="https://www.xianmi.co/zh-tw/p02/e/2211/96186/">xianmi.co</a> <span class="badge b-ver">已核原文</span></li>
+        <li>南怀瑾解读《心经》（书法艺术网转载）：<a href="https://m.sfrx.cn/html/2016/yshy_0517/428.html">m.sfrx.cn</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>良智上师（梁乃崇）《心经要义》：<a href="https://fojiaowang.com.cn/plus/view.php?aid=3638">fojiaowang.com.cn</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>程毅中《〈心经〉与「心猿」》，北京大学东方文学研究中心 2002-03-20：<a href="http://www.eastlit.pku.edu.cn/yjdt/1201821eastlit1204613.htm">eastlit.pku.edu.cn</a> <span class="badge b-ver">已核原文</span></li>
+        <li>《取经团队动力学》（匿名 GitHub Pages）：<a href="https://1273984347.github.io/xiyouji/reader/themes/取经团队动力学.html">1273984347.github.io</a> <span class="badge b-ver">已核原文</span></li>
+        <li>《西游记》民间解法（昆仑策转载，无署名）：<a href="http://www.kunlunce.com/e/wap/show2025.php?bclassid=0&classid=140&id=109248">kunlunce.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>五行说（粤语维基）：<a href="https://zh-yue.wikipedia.org/wiki/%E8%A5%BF%E9%81%8A%E8%A8%98">zh-yue.wikipedia.org</a> <span class="badge b-idx">仅见摘要</span>；天天看点：<a href="https://www.laitimes.com/zh/article/wnmc_xd7x.html">laitimes.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>乌巢禅师考据：<a href="http://yuln.com/book/xiyouji/baike/rw-wuchaochanshi.html">yuln.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>菩提道佛学网《心经究竟想要告诉我们什么？》：<a href="https://bodhi.lawtw.com/zhs/news/20250811143352699bdb">bodhi.lawtw.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>菩提道佛学网《心经解义 26·揭谛咒》：<a href="https://bodhi.lawtw.com/zhs/news/202510291912335cd158">bodhi.lawtw.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>虎嗅《心理学还没说清的，佛经早就说过了》：<a href="https://www.huxiu.com/brief/292124.html">huxiu.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>MBSR 职场系统综述（PMC）：<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5783379/">ncbi.nlm.nih.gov</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>雪球《世界 500 强都在打坐、冥想》：<a href="https://xueqiu.com/5413423031/136363019">xueqiu.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>Ray Dalio 冥想（Entrepreneur）：<a href="http://entrepreneur.com/business-news/billionaire-ray-dalio-meditation-is-the-key-to-my-success/488900">entrepreneur.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>Dalio 等冥想与领导力（CFA Institute）：<a href="https://rpc.cfainstitute.org/blogs/enterprising-investor/2013/leading-from-the-center-dalio-hagan-and-freeman-on-meditation?page=0">rpc.cfainstitute.org</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>乔布斯禅修（掘金聚合）：<a href="https://juejin.cn/post/7292781589477687350">juejin.cn</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>Pro-VT® 四经一心智工作坊：<a href="https://n.yam.com/Article/20261104167875">n.yam.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>抄经／断舍离（盲公陈）：<a href="https://www.blindchan.com/practice">blindchan.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>玄奘史（搜狐）：<a href="https://3g.k.sohu.com/t/n928927236?serialId=cdfce7ee8e2c8d5dfcf2eeaa59869e5d&showType=">3g.k.sohu.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>玄奘史（网易）：<a href="https://www.163.com/dy/article/KMC0A76L0552N4FE.html?f=post2020_dy_recommends">163.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>故宫《雁塔圣教序的诞生》：<a href="https://www.dpm.org.cn/Uploads/File/2024/07/18/u6698e38c44cb9.pdf">dpm.org.cn（PDF）</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>世代之痛（网易）：<a href="https://m.163.com/dy/article/K0QIFT8J05568FIR.html?clickfrom=subscribe">m.163.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>图灵子《AI 与心经》⑥：<a href="https://daowiki.tulingzi.com/ai-xinjing/06.html">daowiki.tulingzi.com</a> <span class="badge b-idx">仅见摘要</span></li>
+        <li>《心经逐句浅释》播客：<a href="https://open.spotify.com/episode/0Z7CWlEhSWCwPsh4J7sXB2">open.spotify.com</a> <span class="badge b-idx">仅见摘要</span>；曾仕强语录聚合（无心经讲解）：<a href="http://www.jideba.com/zhishi/160387.html">jideba.com</a> <span class="badge b-idx">仅见摘要</span></li>
+      </ol>
+    </details>
+  </section>
+
+  <footer>
+    <p>本页为备课情报整理，不是讲稿、更不是 PPT。下一步按老大的做事原则：情报先行——先拿这份整理碰大纲、定主线（F 节三条）和时长，再做 PPT。整理时间 2026 年 11 月 29 日；「已核原文」指调研当日打开原文核实，「仅见摘要」指只见于搜索摘要、正式引用前需再核对。</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  // ---- C 节师徒对应选项卡 ----
+  var tabs = document.querySelectorAll('.tabs button[role="tab"]');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(b){ b.setAttribute('aria-selected','false'); });
+      btn.setAttribute('aria-selected','true');
+      document.querySelectorAll('.panel').forEach(function(p){ p.classList.remove('on'); });
+      var panel = document.getElementById(btn.getAttribute('data-panel'));
+      if(panel) panel.classList.add('on');
+    });
+  });
+  // ---- D4 案例可信度筛选 ----
+  var fbtns = document.querySelectorAll('.filterbar button[data-f]');
+  var cards = document.querySelectorAll('#cases .card[data-cred]');
+  fbtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      fbtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-f');
+      cards.forEach(function(c){
+        if(f === 'all' || c.getAttribute('data-cred') === f){ c.classList.remove('hidden'); }
+        else { c.classList.add('hidden'); }
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
