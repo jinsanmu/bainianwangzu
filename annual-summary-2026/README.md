@@ -364,7 +364,7 @@
 
 ### 《精神脱贫》书与短视频（推进中）
 页面：https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/jingshen-tuopin.html
-一句话：电子书2026年12月23日244页，已同步仓库。两套线怎么合一，还没定。
+一句话：电子书2026年12月23日244页，公开入口已更新到244页最新版。两套线怎么合一，还没定。
 
 这是什么：一本书加短视频。框架是老大定的。四象限看精神和物质的富有贫穷。精神贡献值看个人与家庭。谁在做主看身口意、注意力、精力体力心力。三力底座是创造力、生命力、感知力。精神受控如何回归家园，再到计划清单。内在建设是核心，艺术、哲学、品味、角度、价值观、心性、修养都在里面。
 
@@ -385,7 +385,7 @@
 - 写法先归纳成线，文明化叙事，道理在句子里。
 
 已做成果：
-- 电子书一页页翻，图文并茂，四象限只做坐标图。2026年12月23日244页，已同步仓库 tuopin/ 目录，仓库里有电子书和12月14到23日每日稿共14个文件。
+- 电子书一页页翻，图文并茂，四象限只做坐标图。2026年12月23日244页。公开入口 tuopin/ 此前一直是旧12页版，12月23日晚已覆盖为244页最新版，旧版备份在 tuopin/index-old-12p-2026-12-23.html。仓库 tuopin/ 共15个文件，含电子书、旧版备份、素材页和12月14到23日每日稿。
 - 每日任务约8点30分在精神脱贫旁聊更新。
 - 内容走五种形式，老大已定。短视频口播、公众号长文、音频晨读、金句卡片、杂志专栏。精神受控五版样板已出，文件在 workspace/jing-shen-tuo-pin/内容走法-精神受控样板-2026-12-20.md。
 - 素材编号到20。悟心、锦昭、周禮等逐字稿校对存档，原文与发挥分开标。
@@ -396,7 +396,7 @@
 待完善什么：两套线合一、五版样板确认、蓝色深浅、八颗药丸留删。
 
 链接：
-- 公开站仓库目录 tuopin/：https://jinsanmu.github.io/bainianwangzu/tuopin/
+- 《精神脱贫》电子书244页最新版：https://jinsanmu.github.io/bainianwangzu/tuopin/
 - 精神脱贫全框架（Muse内空间，无公开链接）
 
 待老大定的事：
@@ -450,7 +450,7 @@
 
 ### 女性金句素材库（待老大定）
 页面：https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/female-quotes.html
-一句话：60条已进库，本地网页已重建，GitHub还没有同步。组9组10有缺口。
+一句话：60条已进库，2026年12月23日晚已同步到仓库公开页。组9组10有缺口。
 
 这是什么：只收女性身材、智慧、思维、成长金句素材。老大原话照录，疑似转写标出待确认。搜来的标出处，假托名人的不用。先存，不往成品上套。
 
@@ -470,15 +470,15 @@
 - 标杆句是你的身材就是你的作品。
 
 已做成果：
-- 2026年12月17日60条。仓库 books/zise/jinju 还是53条旧版，本地已60条。
+- 2026年12月17日60条。仓库此前是31条旧版，12月23日晚已同步60条最新版，公开页打开就是60条。
 - 第一条头肩比腰臀笔都是你掌控人生的政局，疑似转写错误，未确认前原样留着。
 
-现状：60条，本地新版，仓库53条旧版。
+现状：60条，12月23日晚已同步仓库公开页。
 
 待完善什么：同步、组9组10补搜、第一条转写。
 
 链接：
-- 仓库金句库（53条旧版）：https://jinsanmu.github.io/bainianwangzu/books/zise/
+- 女性金句库60条最新版：https://jinsanmu.github.io/bainianwangzu/books/zise/jinju/
 
 待老大定的事：
 - 同步GitHub还是先补搜。组9年龄阶段、组10美业顾客有缺口。
@@ -487,7 +487,7 @@
 下一步：
 - 老大定了再同步或补搜。
 
-接手先看：先看本地60条版。同步前先对条数，仓库是旧版。
+接手先看：公开页已是60条最新版，本地在 workspace/zise/jinju-site/。
 
 ### 《心想事成》书与小程序（待老大定）
 页面：https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/xinxiangshicheng.html
@@ -1139,7 +1139,7 @@
 
 已做成果：
 - 仓库公开，main分支。盘点时全仓36个文件。顶层有README、index、封面图和apps、assets、books、magazine、stills、studio、tuopin、yizi八个目录。
-- 只有tuopin目录活着，14个文件，最近推送2026年12月23日9点。金句库停在53条旧版。其余目录多是占位说明。根索引已滞后。
+- tuopin目录活着，15个文件，电子书12月23日晚更新到244页。金句库12月23日晚同步到60条。其余目录多是占位说明。根索引已滞后。
 - 本总结站发布在 annual-summary-2026 目录，就是补这一课。
 
 现状：仓库已连，本总结站已发布。
@@ -1388,14 +1388,14 @@
 |---|---|---|---|
 |主聊|老大主动聊的事，中枢分活收活|推进中|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/ai-dept.html|
 |年会主持策划资料|主持需求、核对表、倒排、天气提示已备|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/annual-meeting.html|
-|《精神脱贫》写书与短视频|每日更新，12月23日电子书244页已同步仓库|推进中|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/jingshen-tuopin.html|
+|《精神脱贫》写书与短视频|每日更新，12月23日电子书244页，公开入口已更新最新版|推进中|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/jingshen-tuopin.html|
 |推送汇总|每日AI情报等推送只进这里，12月23日素材站112卡|推进中|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/ai-cases.html|
 |配置玄学技能做命理AI|命理引擎与个人盘解读|推进中|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/mingli-engine.html|
 |12月30号领导人培训|课件214页，改法待定|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/leadership-1230.html|
 |百年望族·家风家训|74节脉络与孟母样板，味儿待确认|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/bainian-jiafeng.html|
 |心想事成·帮助14亿人心想事成|总策划案与可点击原型已交付|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/xinxiangshicheng.html|
 |开源Mika AI神器介绍|分析已交付未安装，三选一待选|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/creative-ideas.html|
-|女性身材·智慧·成长金句素材库|60条已进库，同步补搜待定|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/female-quotes.html|
+|女性身材·智慧·成长金句素材库|60条已进库并同步公开页，补搜待定|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/female-quotes.html|
 |提示词模板小程序构想|任务打法库定位已摆|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/prompt-app.html|
 |构建人生修炼手册应用|汇总站已成，依恋类型定纳入|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/rensheng-shoulian.html|
 |《姿色》写书|同类书情报与空位判断已交付|待老大定|https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/zise.html|
