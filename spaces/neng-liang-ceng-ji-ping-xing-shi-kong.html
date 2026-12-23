@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>能量层级·平行时空</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+    </style>
+    <style>
+      :root{
+        --bg:#faf7f1; --bg2:#f3eee3; --card:#fffdf8; --ink:#28231c; --ink2:#5c554a;
+        --line:#ddd3c0; --pine:#1f4d3f; --pine-soft:#e3ede7; --gold:#c07f16; --gold-soft:#f7ead0;
+        --red:#b23a26; --shadow:0 10px 30px rgba(60,45,20,.10);
+        color-scheme:light dark;
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#16140f; --bg2:#1d1a13; --card:#211e16; --ink:#ece5d5; --ink2:#b3a98f;
+          --line:#3a3423; --pine:#7fc4a8; --pine-soft:#22352c; --gold:#e0a83e; --gold-soft:#3a2f16;
+          --red:#e08a76; --shadow:0 10px 30px rgba(0,0,0,.45);
+        }
+      }
+      *{box-sizing:border-box}
+      html{scroll-behavior:smooth}
+      @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+      body{
+        margin:0; background:var(--bg); color:var(--ink);
+        font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Source Han Sans SC",sans-serif;
+        font-size:17px; line-height:1.75;
+      }
+      .wrap{max-width:1060px; margin:0 auto; padding:0 18px 72px}
+      .kai{font-family:"KaiTi","STKaiti","Microsoft YaHei",serif}
+      h1,h2,h3{line-height:1.35; margin:0}
+      p{margin:0}
+      section{margin-top:56px}
+      .sec-head{margin-bottom:18px}
+      .sec-head h2{font-size:clamp(24px,4.6vw,34px); font-weight:800; letter-spacing:.01em}
+      .sec-head .sub{color:var(--ink2); margin-top:8px; max-width:44em}
+
+      /* ---------- 开头 ---------- */
+      .lead{padding:44px 0 6px}
+      .lead h1{font-size:clamp(30px,6vw,46px); font-weight:900; max-width:16em}
+      .lead h1 .hl{color:var(--pine)}
+      .lead .big{margin-top:20px; font-size:clamp(18px,2.6vw,21px); max-width:40em}
+      .lead .big b{color:var(--pine)}
+      .misread{
+        margin-top:28px; background:var(--card); border:1px solid var(--line);
+        border-radius:14px; padding:20px 22px; box-shadow:var(--shadow);
+        display:grid; gap:14px;
+      }
+      @media (min-width:760px){ .misread{grid-template-columns:1fr 1fr} }
+      .misread .wrong{color:var(--ink2)}
+      .misread .wrong s{text-decoration-color:var(--red); text-decoration-thickness:2px}
+      .misread .right b{color:var(--pine)}
+      .misread .tag{font-size:13px; font-weight:700; letter-spacing:.12em; color:var(--ink2); display:block; margin-bottom:4px}
+
+      /* ---------- 谁在做主（核心） ---------- */
+      .master{
+        background:var(--bg2); border:1px solid var(--line); border-radius:18px;
+        padding:26px 22px 8px; margin-top:56px;
+      }
+      .master h2{font-size:clamp(24px,4.6vw,34px); font-weight:800}
+      .master .intro{margin-top:10px; max-width:46em}
+      .two-hearts{display:grid; gap:16px; margin:22px 0 6px}
+      @media (min-width:820px){ .two-hearts{grid-template-columns:1fr 1fr} }
+      .heart-card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px 22px}
+      .heart-card .glyph{
+        font-family:"KaiTi","STKaiti",serif; font-size:44px; line-height:1;
+        width:64px; height:64px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+        margin-bottom:12px;
+      }
+      .heart-card.se .glyph{background:#efe3d8; color:#8a4b2c}
+      .heart-card.ben .glyph{background:var(--gold-soft); color:var(--gold)}
+      @media (prefers-color-scheme: dark){
+        .heart-card.se .glyph{background:#3a2a1e; color:#d99a6c}
+      }
+      .heart-card h3{font-size:21px; font-weight:800; margin-bottom:6px}
+      .heart-card h3 small{font-size:14px; color:var(--ink2); font-weight:400}
+      .heart-card p{color:var(--ink2)}
+      .heart-card p b{color:var(--ink)}
+      .master .keyline{
+        margin:18px 0 20px; padding:16px 20px; border-radius:12px;
+        background:var(--pine-soft); font-size:clamp(18px,2.6vw,21px); font-weight:700;
+      }
+      .master .keyline .kai{color:var(--pine)}
+
+      /* ---------- 时空带 ---------- */
+      .modebar{
+        display:flex; flex-wrap:wrap; gap:10px; align-items:stretch; margin:20px 0 6px;
+      }
+      .mode-btn{
+        flex:1 1 220px; text-align:left; cursor:pointer; border:2px solid var(--line);
+        background:var(--card); color:var(--ink); border-radius:14px; padding:12px 16px;
+        font:inherit; min-height:56px;
+      }
+      .mode-btn .t{font-weight:800; font-size:18px; display:block}
+      .mode-btn .d{font-size:14px; color:var(--ink2); display:block; margin-top:2px}
+      .mode-btn[aria-pressed="true"]{border-color:var(--pine); background:var(--pine-soft)}
+      .mode-note{color:var(--ink2); font-size:15px; margin-top:8px}
+      .explorer{display:grid; gap:18px; margin-top:16px}
+      @media (min-width:900px){
+        .explorer{grid-template-columns:minmax(300px,420px) 1fr; align-items:start}
+        .detail{position:sticky; top:16px}
+      }
+      .bands{display:flex; flex-direction:column; gap:6px}
+      .band{
+        display:flex; align-items:center; gap:12px; width:100%; text-align:left; cursor:pointer;
+        background:var(--card); border:1px solid var(--line); border-radius:12px;
+        padding:8px 14px 8px 10px; font:inherit; color:var(--ink); min-height:52px;
+        transition:border-color .15s, background .15s;
+      }
+      .band:hover{border-color:var(--gold)}
+      .band.sel{border-color:var(--pine); border-width:2px; padding:7px 13px 7px 9px; background:var(--pine-soft)}
+      .band .num{font-weight:800; font-variant-numeric:tabular-nums; min-width:3.2em; text-align:right; color:var(--ink2)}
+      .band.sel .num{color:var(--ink)}
+      .band .nm{font-weight:700; font-size:18px}
+      .band .fl{margin-left:auto; color:var(--ink2); font-size:14px; text-align:right}
+      .band .heart-badge{
+        display:none; font-family:"KaiTi","STKaiti",serif; font-size:15px; font-weight:700;
+        background:var(--gold); color:#fff; border-radius:999px; padding:1px 9px; margin-left:8px;
+      }
+      .band.sel .heart-badge{display:inline-block}
+      .divider{
+        display:flex; align-items:center; gap:12px; color:var(--gold); font-weight:800; font-size:15px;
+        padding:4px 2px;
+      }
+      .divider::before,.divider::after{content:""; flex:1; border-top:2px dashed var(--gold); opacity:.55}
+      .candy{
+        flex:none; width:30px; height:30px; border-radius:50%;
+        box-shadow:inset -4px -5px 8px rgba(0,0,0,.28), inset 3px 4px 6px rgba(255,255,255,.45), 0 2px 5px rgba(0,0,0,.18);
+      }
+      .candy.big{width:74px; height:74px; box-shadow:inset -8px -10px 16px rgba(0,0,0,.28), inset 6px 8px 12px rgba(255,255,255,.45), 0 6px 14px rgba(0,0,0,.2)}
+      .band.sel .candy{outline:3px solid var(--gold); outline-offset:2px}
+
+      .detail{
+        background:var(--card); border:1px solid var(--line); border-radius:18px;
+        padding:24px 22px; box-shadow:var(--shadow);
+      }
+      .detail .top{display:flex; gap:18px; align-items:center}
+      .detail .lvl-num{font-size:15px; color:var(--ink2); font-weight:700; letter-spacing:.08em}
+      .detail h3{font-size:clamp(26px,4vw,34px); font-weight:900}
+      .detail .flavor{color:var(--gold); font-weight:700; margin-top:2px}
+      .voice{
+        margin-top:18px; font-size:clamp(19px,3vw,23px); font-weight:700; line-height:1.55;
+        font-family:"KaiTi","STKaiti","Microsoft YaHei",serif;
+      }
+      .voice::before{content:"心里的话 —— "; font-family:"Microsoft YaHei",sans-serif; font-size:14px; color:var(--ink2); font-weight:700; letter-spacing:.1em; display:block; margin-bottom:4px}
+      .drows{margin-top:18px; display:grid; gap:12px}
+      .drow{display:grid; grid-template-columns:5.2em 1fr; gap:10px}
+      .drow .k{color:var(--ink2); font-weight:700; font-size:15px; padding-top:2px}
+      .frame{
+        margin-top:18px; border-radius:12px; padding:14px 16px; border:1px solid var(--line);
+      }
+      .frame .fk{font-weight:800; font-size:15px; letter-spacing:.06em; display:flex; align-items:center; gap:8px}
+      .frame p{margin-top:4px}
+      .frame.on-se{background:#f6ece1; border-color:#dfc3a5}
+      .frame.on-ben{background:var(--gold-soft); border-color:var(--gold)}
+      .frame.dim{opacity:.48}
+      @media (prefers-color-scheme: dark){
+        .frame.on-se{background:#332619; border-color:#5c452a}
+      }
+      .sun-ico{width:20px; height:20px; flex:none}
+
+      /* ---------- 一天的糖 ---------- */
+      .dayline{display:flex; flex-wrap:wrap; gap:10px; margin-top:6px}
+      .moment{
+        display:flex; align-items:center; gap:9px; cursor:pointer; font:inherit; color:var(--ink);
+        background:var(--card); border:1px solid var(--line); border-radius:999px; padding:7px 14px 7px 8px; min-height:44px;
+      }
+      .moment .candy{width:22px; height:22px}
+      .moment.sel{border-color:var(--pine); border-width:2px; background:var(--pine-soft); padding:6px 13px 6px 7px}
+      .moment .tm{font-weight:800; font-variant-numeric:tabular-nums}
+      .moment .ev{color:var(--ink2); font-size:15px}
+      .playrow{margin-top:16px; display:flex; flex-wrap:wrap; gap:12px; align-items:center}
+      .play-btn{
+        cursor:pointer; font:inherit; font-weight:800; color:#fff; background:var(--pine);
+        border:none; border-radius:999px; padding:10px 26px; min-height:48px; font-size:17px;
+      }
+      .play-note{color:var(--ink2); font-size:15px}
+
+      /* ---------- 自测 ---------- */
+      .chips{display:flex; flex-wrap:wrap; gap:10px; margin-top:6px}
+      .chip{
+        cursor:pointer; font:inherit; color:var(--ink); background:var(--card);
+        border:1px solid var(--line); border-radius:999px; padding:9px 18px; min-height:44px;
+      }
+      .chip:hover{border-color:var(--gold)}
+      .chip.sel{border-color:var(--pine); border-width:2px; background:var(--pine-soft); padding:8px 17px}
+
+      /* ---------- 练法 ---------- */
+      .steps{display:grid; gap:0; margin-top:8px}
+      .step{display:grid; grid-template-columns:64px 1fr; gap:16px; padding:20px 0; border-top:1px solid var(--line)}
+      .step:first-child{border-top:none}
+      .step .no{
+        font-family:"KaiTi","STKaiti",serif; font-size:40px; line-height:1.1; color:var(--gold); font-weight:700;
+      }
+      .step h3{font-size:20px; font-weight:800; margin-bottom:4px}
+      .step p{color:var(--ink2); max-width:44em}
+      .step p b{color:var(--ink)}
+
+      /* ---------- 全表 ---------- */
+      .tblwrap{overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:var(--card)}
+      table{border-collapse:collapse; width:100%; min-width:620px; font-size:16px}
+      th,td{padding:10px 14px; text-align:left; border-top:1px solid var(--line); vertical-align:middle}
+      thead th{border-top:none; color:var(--ink2); font-size:14px; letter-spacing:.08em; background:var(--bg2)}
+      td.num{font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap}
+      td .candy{width:20px; height:20px; display:inline-block; vertical-align:-4px; margin-right:8px}
+      tr.hl td{background:var(--gold-soft); font-weight:700}
+      @media (max-width:640px){
+        .tblwrap{overflow-x:visible}
+        table{min-width:0; font-size:15px}
+        thead{display:none}
+        tbody tr{display:flex; flex-wrap:wrap; align-items:center; gap:2px 12px; padding:10px 14px; border-top:1px solid var(--line)}
+        tbody tr:first-child{border-top:none}
+        tbody td{border-top:none; padding:0}
+        tbody td:nth-child(4), tbody td:nth-child(5){color:var(--ink2); font-size:14px}
+        tbody td:nth-child(4)::after{content:" ·"}
+        tr.hl td{background:transparent}
+        tr.hl{background:var(--gold-soft)}
+      }
+      .src{margin-top:14px; color:var(--ink2); font-size:14.5px}
+      footer{margin-top:64px; padding-top:20px; border-top:1px solid var(--line); color:var(--ink2); font-size:14.5px}
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+
+      <!-- 开头：先把误读纠正过来 -->
+      <div class="lead">
+        <h1>心在哪一层，<br />就活在<span class="hl">哪个世界</span>。</h1>
+        <p class="big">
+          美国精神科医生大卫·霍金斯在《Power vs. Force》里，把人的意识状态从 20 排到 1000，画了一张能量层级图。
+          很多人拿这张图给人分高低，好像谁在上面谁就高级。分错了。
+          <b>这张图画的不是人，是心。</b>地狱、人间、天堂，不是三个地方，是同一颗心在不同时候住进的不同时空——
+          门都开着，当下的心随时能进任何一个。
+        </p>
+        <div class="misread">
+          <p class="wrong"><span class="tag">不要这样读</span>
+            <s>有的人的心在地狱，有的人的心在人间，有的人的心在天堂。</s><br />
+            这样读，等于把人钉死在一层，一辈子翻不了身。</p>
+          <p class="right"><span class="tag">要这样读</span>
+            <b>我们的心，有时在这一层，有时在那一层。</b><br />
+            早上还在平和里，中午堵车就掉进愤怒，晚上想通了又回到接纳。层是状态，不是身份；状态随时在变。</p>
+        </div>
+      </div>
+
+      <!-- 核心：谁在做主 -->
+      <div class="master">
+        <h2>先说最要紧的一层：谁在做主</h2>
+        <p class="intro">
+          层级本身不是问题。问题是：你的心在这一层的时候，是你看着它，还是它推着你走？
+          这取决于两个心，哪一个在做主。
+        </p>
+        <div class="two-hearts">
+          <div class="heart-card se">
+            <div class="glyph">色</div>
+            <h3>色心做主 <small>被外境和情绪牵着走的心</small></h3>
+            <p>
+              人家一个眼神、一句话、一个脸色，心就被勾走了。被欲望、面子、恐惧推着跑，自己还不知道。
+              <b>色心做主的时候，人没有觉照：不知道自己在生气，只觉得对方可恨；不知道自己在害怕，只觉得世界危险。</b>
+              这就是无知无明——不是没知识，是看不见自己。连自己此刻在哪个时空，都不知道。
+            </p>
+          </div>
+          <div class="heart-card ben">
+            <div class="glyph">本</div>
+            <h3>本心做主 <small>此心光明，每个人心里都有的那个太阳</small></h3>
+            <p>
+              本心一直在，没丢过，只是常被云遮住。本心做主，不是没有情绪，
+              是情绪来了，你看得见：<b>哦，我现在掉进愤怒了，嘴里是辣的。</b>
+              看见的那一刻，你就不完全是那团火了，你是看着火的人。
+              《心经》里「观自在」的观，就是这个看；看见了不被牵着走，就是自在。
+            </p>
+          </div>
+        </div>
+        <p class="keyline">层级不可怕。<span class="kai">可怕的是不知道自己在哪一层。</span>知道了，门就开着，随时能换。</p>
+      </div>
+
+      <!-- 平行时空带 -->
+      <section id="explorer-sec">
+        <div class="sec-head">
+          <h2>十七个平行时空，一颗心随时进出</h2>
+          <p class="sub">
+            每个层级配一颗糖，一种颜色、一个味道。点任意一层，心就进去，看这一层里的人怎么过日子。
+            再切换上面的「谁在做主」，同一层、同一个你，看看区别在哪。
+          </p>
+        </div>
+
+        <div class="modebar" role="group" aria-label="谁在做主">
+          <button class="mode-btn" id="mode-se" aria-pressed="true">
+            <span class="t">色心做主</span>
+            <span class="d">没有觉照，被这一层推着走，自己还不知道</span>
+          </button>
+          <button class="mode-btn" id="mode-ben" aria-pressed="false">
+            <span class="t">本心做主</span>
+            <span class="d">觉照亮着，先看见自己在哪一层</span>
+          </button>
+        </div>
+        <p class="mode-note" id="mode-note"></p>
+
+        <div class="explorer">
+          <div class="bands" id="bands" role="listbox" aria-label="能量层级"></div>
+          <div class="detail" id="detail" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <!-- 一天的糖 -->
+      <section>
+        <div class="sec-head">
+          <h2>今天，你吃了哪几颗糖</h2>
+          <p class="sub">
+            下面不是八个人，是同一个人的一天。心没有被哪一层判死刑，它一直在动。
+            点任意一颗，看那一刻他在哪个时空；也可以从头放一遍这一天。
+          </p>
+        </div>
+        <div class="dayline" id="dayline"></div>
+        <div class="playrow">
+          <button class="play-btn" id="play-day">放一遍这一天</button>
+          <span class="play-note">从早上六点半，到晚上九点四十，心走了八个时空。</span>
+        </div>
+      </section>
+
+      <!-- 此刻自测 -->
+      <section>
+        <div class="sec-head">
+          <h2>此刻，你的心在哪一层</h2>
+          <p class="sub">不用想大道理。对照下面这些话，哪一句最像你现在的状态，点它。这不是测你这个人，是认一认此刻嘴里这颗糖。</p>
+        </div>
+        <div class="chips" id="chips"></div>
+      </section>
+
+      <!-- 怎么让本心做主 -->
+      <section>
+        <div class="sec-head">
+          <h2>怎么让本心做主</h2>
+          <p class="sub">不是一级一级往上爬。心不是爬楼梯，心是转身。下面三件事，都是在事上就能练的。</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="no">一</div>
+            <div>
+              <h3>先认糖</h3>
+              <p>心里不舒服的时候，先停一秒，问自己一句：<b>我现在吃的是哪颗糖？</b>认出来的那一刻，觉照就亮了。认不出来，就会被这颗糖带着跑一整天，还以为是别人惹的。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="no">二</div>
+            <div>
+              <h3>不跟云较劲</h3>
+              <p>情绪是云。云本来就是变化的，不用赶它，也不用信它说的每一句话。<b>安住在本心、在觉照上，像太阳安住在天上，云自己会飘走，甚至被照破。</b>烦恼占上风，是因为此刻智慧不够；智慧升起来，烦恼自己就退了。</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="no">三</div>
+            <div>
+              <h3>在事上磨</h3>
+              <p>不用等大事。排队被人插了队、堵在路上、孩子把牛奶打翻在刚拖好的地上，都是练觉照的地方。<b>理可以在一句话里明白，事得一件一件去过。</b>事上磨一次，心里就亮一点。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 全表 -->
+      <section>
+        <div class="sec-head">
+          <h2>完整层级表</h2>
+          <p class="sub">霍金斯原图的十七个层级。200 是分界线：以下靠硬撑，叫「用力」；以上是自然带动，叫「力量」。</p>
+        </div>
+        <div class="tblwrap">
+          <table>
+            <thead>
+              <tr><th>数值</th><th>层级</th><th>这颗糖</th><th>心里的状态</th><th>看世界的方式</th></tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+        <p class="src">资料来源：大卫·霍金斯《Power vs. Force》（1995）意识能量层级图；层级的情绪与人生观按原图，糖的味道和讲法是本课的翻译。</p>
+      </section>
+
+      <footer>
+        <p>这张图最好的用法，不是拿去量别人，是照自己：此刻，我的心在哪一层，嘴里是哪颗糖，谁在做主。看见了，就已经往亮处走了一步。</p>
+      </footer>
+    </main>
+
+    <script>
+      // 数值 / 层级 / 颜色 / 糖味 / 心里的话 / 眼中的世界 / 身体感觉 / 插队那件事 / 色心做主 / 本心做主 / 原图情绪 / 原图人生观
+      var LEVELS = [
+        { n:"700–1000", name:"开悟", color:"#c9b06a", flavor:"说不出来的味道，糖像是化了",
+          voice:"语言到这一层，就不够用了。",
+          world:"万物像是一体的，没有分开的我和世界。",
+          body:"——",
+          queue:"——",
+          driven:"这一层谈不上被色心做主。霍金斯说，修到这一层的人极少，一个就能影响很多人。",
+          aware:"讲课点到为止。这一层不是想出来的，是修出来的。",
+          emo:"不可言说", view:"存在本身" },
+        { n:"600", name:"平和", color:"#6fa8bf", flavor:"清水一样的甜，淡而长",
+          voice:"什么都不缺，什么都不用争。",
+          world:"安安静静，各有各的秩序。",
+          body:"像湖面，没有波澜，呼吸都慢了下来。",
+          queue:"队还是那条队，心里没有起伏。",
+          driven:"这一层不是装出来的，装不出来。云很少遮得住这里的太阳。",
+          aware:"不用刻意去看什么。心安住着，事来了就应，事走了就空。",
+          emo:"极乐", view:"圆满" },
+        { n:"540", name:"喜悦", color:"#e3a81c", flavor:"果子的甜，亮亮的",
+          voice:"活着真好。",
+          world:"普通日子也发亮，一碗面、一阵风，都让人高兴。",
+          body:"轻快，想笑，走路带风。",
+          queue:"这点小事，搅不动今天的好心情。",
+          driven:"这一层很少被带偏。硬要说，是乐过了头，忘了脚下还有正事。",
+          aware:"看见喜悦，也让它自然来去，不抓着不放。",
+          emo:"宁静", view:"完整" },
+        { n:"500", name:"爱", color:"#d96f92", flavor:"蜜一样的甜，暖",
+          voice:"希望你好，不为什么。",
+          world:"看谁都顺眼，愿意搭把手。",
+          body:"心里是暖的、满的，像晒了太阳。",
+          queue:"笑着让一让，还提醒他一句：刚出锅的，小心烫。",
+          driven:"爱被色心用偏，就成了讨好和控制：我对你好，你得听我的。那不是爱，是交易。",
+          aware:"看见心里有暖意。不求回报地给，给完就放下。",
+          emo:"敬畏", view:"仁慈" },
+        { n:"400", name:"理性", color:"#3f9e8f", flavor:"薄荷味，清清凉凉",
+          voice:"先把道理弄明白，再说。",
+          world:"像一张摊开的图，条理清楚。",
+          body:"头脑清醒，不急不躁。",
+          queue:"看了看队伍，算了下时间，还来得及，不值得为这事动气。",
+          driven:"只讲道理，不讲人情。什么都要论个对错，赢了道理，凉了人心。",
+          aware:"看见道理，也看见人。明白是工具，不是用来压人的。",
+          emo:"理解", view:"有意义" },
+        { n:"350", name:"接纳", color:"#4da464", flavor:"温润的甜，不冲",
+          voice:"人和事都有它的来路，我接得住。",
+          world:"不顺眼的人，也能看见他有他的难处。",
+          body:"呼吸顺，心里宽，像屋里开了窗。",
+          queue:"他可能真有急事。人都有难处，让一让没什么。",
+          driven:"接纳滑成迁就：什么都让，什么都忍，自己的底线也没了。",
+          aware:"看见人和事本来的样子，不较劲，也不认命。接得住，也立得住。",
+          emo:"宽恕", view:"和谐" },
+        { n:"310", name:"主动", color:"#7fae4c", flavor:"清甜",
+          voice:"来吧，我愿意试试。",
+          world:"机会比困难多，路好像都通着。",
+          body:"有劲，想动起来，手脚都利索。",
+          queue:"顺手扶一把后面抱孩子的人，让她先站前面也行。",
+          driven:"热情过头，什么都揽，摊子铺得太大，把自己耗干。",
+          aware:"看见自己有劲。劲要用在刀刃上，先挑最要紧的一件做。",
+          emo:"乐观", view:"充满希望" },
+        { n:"250", name:"中立", color:"#b3ac4e", flavor:"淡淡的甜",
+          voice:"行吧，这样也可以。",
+          world:"不较劲了。事情就是事情。",
+          body:"松下来了，肩膀不耸着了。",
+          queue:"哦，插就插吧，一分钟的事，不值当生气。",
+          driven:"什么都无所谓，也可能滑成不上心：该管的也不管了。",
+          aware:"看见自己松下来了。松，不是垮；心稳了，才看得清下一步。",
+          emo:"信任", view:"满意" },
+        { n:"200", name:"勇气", color:"#d99a26", flavor:"微甜，带一点回甘",
+          voice:"难是难。但我敢面对。",
+          world:"问题还在，可我不再躲了。",
+          body:"脚底下有根了，腰挺得起来。",
+          queue:"平平静静开口：麻烦您排下队，大家都赶时间。",
+          driven:"硬撑出来的勇，是逞强：不肯认错，不肯求人，累到倒下也不说。",
+          aware:"敢面对，也敢认错、敢求人帮忙。这才是真有勇气。",
+          emo:"肯定", view:"可行" },
+        { n:"175", name:"骄傲", color:"#cf7a2e", flavor:"甜里带酸，端着",
+          voice:"我比他们强。他们懂什么。",
+          world:"人分三六九等，我得在上面那一等。",
+          body:"端着，累也不说累，输不起。",
+          queue:"冷笑一声：什么素质。嘴上说不计较，心里计较得很。",
+          driven:"输不起、错不起，别人一句实话都听不进去。慢慢地，没人敢跟你说真话了。",
+          aware:"看见自己在端着。放下面子，事情反而好办。",
+          emo:"轻蔑", view:"苛求" },
+        { n:"150", name:"愤怒", color:"#c33d2a", flavor:"辣的，呛嗓子",
+          voice:"凭什么这样对我！",
+          world:"到处都是针对我的人，一件小事也能点着。",
+          body:"血往头上涌，牙咬得紧，手想拍桌子。",
+          queue:"当场就想理论，声音都大了，排队的人都回头看。",
+          driven:"话赶话，事没解决，先把关系弄僵；回家还越想越气，一晚上没睡好。",
+          aware:"看见火上来了。先闭嘴，喘口气——这一层最容易说错话、办错事。",
+          emo:"仇恨", view:"对立" },
+        { n:"125", name:"欲望", color:"#b3543f", flavor:"甜得发腻，吃了还想吃",
+          voice:"我还要更多。凭什么他有，我没有？",
+          world:"眼睛只盯着自己没有的东西，别人有的都刺眼。",
+          body:"坐不住，总想刷手机、买东西、再吃一口。",
+          queue:"盯着他手里那份早餐，急得冒火：本来该是我的。",
+          driven:"被想要的东西牵着鼻子走。得到了也不满足，马上盯上下一个。",
+          aware:"看见自己在馋、在比。问一句：我是真需要，还是只是眼红？",
+          emo:"渴求", view:"令人失望" },
+        { n:"100", name:"恐惧", color:"#7d6a94", flavor:"发苦，嗓子发紧",
+          voice:"万一出事怎么办？",
+          world:"到处都是危险，谁都不可信。",
+          body:"心跳得快，手心出汗，后背发凉。",
+          queue:"想开口又不敢，怕吵起来，怕他动手。忍了，心里还一直想。",
+          driven:"还没发生的事，先在心里演一百遍，把自己吓住，什么都不敢做。",
+          aware:"看见自己在怕。怕的多半是想象，先把眼前这一件小事看清楚。",
+          emo:"焦虑", view:"可怕" },
+        { n:"75", name:"悲伤", color:"#5f7185", flavor:"咸的，是眼泪的味儿",
+          voice:"我失去的，再也回不来了。",
+          world:"走到哪儿，都能碰见提醒我伤心的东西。",
+          body:"胸口发紧，眼泪说来就来。",
+          queue:"今天怎么这么倒霉。眼泪差点掉下来。",
+          driven:"一件小事就能把旧伤口全勾出来，整个人泡在难过里，出不来。",
+          aware:"看见自己在难过。难过就难过一会儿，不用装没事，也不用一直泡着。",
+          emo:"懊悔", view:"悲剧" },
+        { n:"50", name:"冷漠", color:"#93755a", flavor:"没味儿，像嚼蜡",
+          voice:"算了。什么都无所谓了。",
+          world:"灰扑扑的，什么事都提不起劲。",
+          body:"没力气，不想动，不想说话。",
+          queue:"插就插吧。排到什么时候都行，反正也没别的事。",
+          driven:"不是想通了，是劲儿泄了。日子推着你走，你也不反抗。",
+          aware:"看见自己麻木了。先睡一觉、吃顿热饭，把身体的劲儿养回来，再说别的。",
+          emo:"绝望", view:"无望" },
+        { n:"30", name:"内疚", color:"#854631", flavor:"又酸又苦",
+          voice:"都怪我。要不是我，就不会这样。",
+          world:"眼睛只盯着自己做错的那几件事，一遍遍回放。",
+          body:"心里堵着一块石头，夜里睡不踏实。",
+          queue:"我要是早点出门，就不会碰上这事。还是怪自己。",
+          driven:"一有事就先往自己身上揽，用惩罚自己代替解决问题。",
+          aware:"看见自己在自责。错了就改，自责本身不解决问题。",
+          emo:"指责", view:"怨天尤人" },
+        { n:"20", name:"羞愧", color:"#6e3b2c", flavor:"苦得发涩",
+          voice:"我这个人不行，活着都多余。",
+          world:"谁看我一眼，都像在笑话我。",
+          body:"头抬不起来，只想找个地方躲。",
+          queue:"肯定是我看着好欺负。低着头，算了。",
+          driven:"把别人的一个眼神，都听成对自己的否定；越躲，越觉得自己不行。",
+          aware:"先看见：我现在掉进羞愧里了。这是一种感觉，不是对我的判决。",
+          emo:"屈辱", view:"悲惨" }
+      ];
+
+      var DAY = [
+        { t:"6:30",  ev:"刚醒，屋里安静，孩子还没闹", lv:1 },
+        { t:"7:40",  ev:"堵在路上，眼看要迟到", lv:10 },
+        { t:"9:10",  ev:"会上方案被否，心里一沉", lv:13 },
+        { t:"11:00", ev:"听说同行又开了新店，心里发慌", lv:12 },
+        { t:"13:30", ev:"午饭后犯困，什么都不想干", lv:14 },
+        { t:"16:00", ev:"顾客夸了一句，干劲上来了", lv:6 },
+        { t:"19:20", ev:"回家路上想通了：各有各的路", lv:5 },
+        { t:"21:40", ev:"陪孩子读书，心里暖暖的", lv:3 }
+      ];
+
+      var CHIPS = [
+        { txt:"什么都不想干，只想躺着", lv:14 },
+        { txt:"心里一团火，看谁都不顺", lv:10 },
+        { txt:"总怕出事，睡不踏实", lv:12 },
+        { txt:"忍不住跟人比，越比越急", lv:11 },
+        { txt:"错都在我，翻来覆去地想", lv:15 },
+        { txt:"输不起，也错不起", lv:9 },
+        { txt:"心里稳，事来了接得住", lv:5 },
+        { txt:"说不上来，就是高兴", lv:2 }
+      ];
+
+      var state = { sel: 8, mode: "se", playing: false }; // 默认停在 200 勇气，分界线
+
+      function candyStyle(c){ return "background:radial-gradient(circle at 32% 30%, rgba(255,255,255,.75), rgba(255,255,255,0) 42%), " + c; }
+
+      var bandsEl = document.getElementById("bands");
+      var detailEl = document.getElementById("detail");
+      var modeNote = document.getElementById("mode-note");
+
+      // 建时空带（高在上，低在下，200 处加分界线）
+      LEVELS.forEach(function(L, i){
+        if (i === 9) {
+          var div = document.createElement("div");
+          div.className = "divider";
+          div.textContent = "200 · 分界线 —— 以下用力，以上力量";
+          bandsEl.appendChild(div);
+        }
+        var b = document.createElement("button");
+        b.className = "band"; b.type = "button"; b.dataset.i = i;
+        b.setAttribute("role","option");
+        b.innerHTML =
+          '<span class="candy" style="' + candyStyle(L.color) + '"></span>' +
+          '<span class="num">' + L.n + '</span>' +
+          '<span class="nm">' + L.name + '</span>' +
+          '<span class="heart-badge">心在这里</span>' +
+          '<span class="fl">' + L.flavor.split("，")[0] + '</span>';
+        b.addEventListener("click", function(){ select(i, false); });
+        bandsEl.appendChild(b);
+      });
+
+      var SUN = '<svg class="sun-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2" fill="currentColor" stroke="none"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5 5l1.8 1.8M17.2 17.2L19 19M19 5l-1.8 1.8M6.8 17.2L5 19"/></svg>';
+      var CLOUD = '<svg class="sun-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M7 18.5h9.6a4.3 4.3 0 0 0 .9-8.5A6 6 0 0 0 5.9 11 3.6 3.6 0 0 0 7 18.5z"/></svg>';
+
+      function renderDetail(){
+        var L = LEVELS[state.sel];
+        var seOn = state.mode === "se";
+        detailEl.innerHTML =
+          '<div class="top">' +
+            '<span class="candy big" style="' + candyStyle(L.color) + '"></span>' +
+            '<div><div class="lvl-num">能量 ' + L.n + '</div>' +
+            '<h3>' + L.name + '</h3>' +
+            '<div class="flavor">这颗糖：' + L.flavor + '</div></div>' +
+          '</div>' +
+          '<p class="voice">“' + L.voice + '”</p>' +
+          '<div class="drows">' +
+            '<div class="drow"><span class="k">眼中的世界</span><span>' + L.world + '</span></div>' +
+            '<div class="drow"><span class="k">身体的感觉</span><span>' + L.body + '</span></div>' +
+            '<div class="drow"><span class="k">同一件小事</span><span>赶时间排队买早餐，被人插了队——' + L.queue + '</span></div>' +
+          '</div>' +
+          '<div class="frame ' + (seOn ? "on-se" : "dim") + '">' +
+            '<div class="fk">' + CLOUD + '色心做主时</div><p>' + L.driven + '</p></div>' +
+          '<div class="frame ' + (!seOn ? "on-ben" : "dim") + '">' +
+            '<div class="fk">' + SUN + '本心做主时</div><p>' + L.aware + '</p></div>';
+        modeNote.textContent = seOn
+          ? "现在是色心做主：你被这一层推着走，自己还不知道。下面每一层，先看「被推着走」的样子。"
+          : "现在是本心做主：太阳在天上，你看着这一层。层级没变，变的是谁做主。";
+      }
+
+      function select(i, scroll){
+        state.sel = i;
+        var bands = bandsEl.querySelectorAll(".band");
+        bands.forEach(function(b){ b.classList.toggle("sel", +b.dataset.i === i); b.setAttribute("aria-selected", +b.dataset.i === i ? "true" : "false"); });
+        document.querySelectorAll(".moment").forEach(function(m){ m.classList.toggle("sel", +m.dataset.lv === i); });
+        document.querySelectorAll(".chip").forEach(function(c){ c.classList.toggle("sel", +c.dataset.lv === i); });
+        renderDetail();
+        if (scroll) {
+          var target = bandsEl.querySelector('.band[data-i="' + i + '"]');
+          if (target) target.scrollIntoView({ block:"center", behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+        }
+      }
+
+      // 谁在做主 切换
+      var btnSe = document.getElementById("mode-se"), btnBen = document.getElementById("mode-ben");
+      function setMode(m){
+        state.mode = m;
+        btnSe.setAttribute("aria-pressed", m === "se" ? "true" : "false");
+        btnBen.setAttribute("aria-pressed", m === "ben" ? "true" : "false");
+        renderDetail();
+      }
+      btnSe.addEventListener("click", function(){ setMode("se"); });
+      btnBen.addEventListener("click", function(){ setMode("ben"); });
+
+      // 一天的糖
+      var dayEl = document.getElementById("dayline");
+      DAY.forEach(function(d){
+        var L = LEVELS[d.lv];
+        var m = document.createElement("button");
+        m.className = "moment"; m.type = "button"; m.dataset.lv = d.lv;
+        m.innerHTML = '<span class="candy" style="' + candyStyle(L.color) + '"></span>' +
+          '<span class="tm">' + d.t + '</span><span class="ev">' + d.ev + ' · ' + L.name + '</span>';
+        m.addEventListener("click", function(){ stopPlay(); select(d.lv, true); });
+        dayEl.appendChild(m);
+      });
+
+      var playTimer = null;
+      function stopPlay(){
+        if (playTimer) { clearInterval(playTimer); playTimer = null; }
+        state.playing = false;
+        document.getElementById("play-day").textContent = "放一遍这一天";
+      }
+      document.getElementById("play-day").addEventListener("click", function(){
+        if (state.playing) { stopPlay(); return; }
+        state.playing = true;
+        this.textContent = "停下";
+        var step = 0;
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var gap = reduced ? 500 : 1600;
+        select(DAY[0].lv, true);
+        playTimer = setInterval(function(){
+          step++;
+          if (step >= DAY.length) { stopPlay(); return; }
+          select(DAY[step].lv, true);
+        }, gap);
+      });
+
+      // 此刻自测
+      var chipsEl = document.getElementById("chips");
+      CHIPS.forEach(function(c){
+        var b = document.createElement("button");
+        b.className = "chip"; b.type = "button"; b.dataset.lv = c.lv;
+        b.textContent = c.txt;
+        b.addEventListener("click", function(){ stopPlay(); select(c.lv, true); });
+        chipsEl.appendChild(b);
+      });
+
+      // 完整层级表
+      var tbody = document.getElementById("tbody");
+      LEVELS.forEach(function(L){
+        var tr = document.createElement("tr");
+        if (L.n === "200") tr.className = "hl";
+        tr.innerHTML = '<td class="num">' + L.n + '</td><td><b>' + L.name + '</b></td>' +
+          '<td><span class="candy" style="' + candyStyle(L.color) + '"></span>' + L.flavor.split("，")[0] + '</td>' +
+          '<td>' + L.emo + '</td><td>' + L.view + '</td>';
+        tbody.appendChild(tr);
+      });
+
+      select(state.sel, false);
+    </script>
+  </body>
+</html>
