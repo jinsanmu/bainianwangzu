@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>把心讲透 · 可视化</title>
+<style>
+:root{
+  --bg:#f6f1e8; --surface:#fffcf6; --surface2:#fdf6e9; --ink:#1f1c18; --muted:#6f6a61; --line:#e6ddd0;
+  --accent:#b5452a; --accent-soft:#fdeee8; --teal:#256d5e; --teal-soft:#e6f2ee; --gold:#9c7c2e; --gold-soft:#fbf2d3;
+  --wang:#b45309; --wang-bg:#fef3c7; --zhen:#0f766e; --zhen-bg:#ccfbf1;
+  --radius:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#121418; --surface:#1c1f24; --surface2:#23262c; --ink:#ece8df; --muted:#a9a49a; --line:#2e333b; --accent-soft:#3a2320; --teal-soft:#1a2e2a; --gold-soft:#2e2a1a; --wang-bg:#2a2210; --zhen-bg:#122e2a; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;line-height:1.7}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer;min-height:44px}
+.wrap{max-width:1020px;margin:0 auto;padding:0 18px 56px}
+
+/* hero */
+.hero{position:relative;padding:36px 0 8px;overflow:hidden}
+.hero-big{font-family:"KaiTi","STKaiti","Microsoft YaHei",serif;font-size:clamp(54px,13.5vw,168px);line-height:1;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.hero-big span{color:var(--accent)}
+.hero h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:10px 0 10px;letter-spacing:-.02em}
+.hero p.lead{font-size:17px;color:var(--muted);max-width:680px;margin:0}
+.hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.pill{font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:22px -18px 0;padding:10px 18px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);min-height:36px;display:inline-flex;align-items:center}
+.nav a.active{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+
+/* sections */
+section{margin-top:42px;scroll-margin-top:76px}
+.sec-head{display:flex;gap:16px;align-items:flex-start}
+.sec-num{width:44px;height:44px;flex:0 0 44px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:18px;margin-top:2px}
+.sec-head h2{margin:0;font-size:26px;line-height:1.25;letter-spacing:-.02em}
+.sec-head p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}}
+
+/* two hearts */
+.toggle{display:flex;background:var(--surface2);border:1px solid var(--line);border-radius:999px;padding:4px;gap:4px;margin:16px 0}
+.toggle button{flex:1;border:0;background:transparent;border-radius:999px;padding:10px;font-weight:700;font-size:15px}
+@media(max-width:600px){.toggle{flex-direction:column;border-radius:18px}.toggle button{border-radius:14px;text-align:left}}
+.toggle button.on-wang{background:#fff;border:1px solid #f59e0b;color:#92400e;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.toggle button.on-zhen{background:#fff;border:1px solid #14b8a6;color:#0f766e;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+@media(prefers-color-scheme:dark){.toggle button.on-wang,.toggle button.on-zhen{background:var(--surface)}}
+.heart-visual{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:center}
+@media(max-width:700px){.heart-visual{grid-template-columns:1fr}}
+.wave-box{height:180px;border-radius:16px;display:grid;place-items:center;position:relative;overflow:hidden;border:1px dashed var(--line)}
+.wave{font-size:72px}
+.tag{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.list{margin:10px 0 0;padding-left:18px}
+.list li{margin:6px 0}
+
+/* jin gang layers */
+.layers{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.layer-btn{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:10px 16px;font-weight:700}
+.layer-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.progress{height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin:14px 0}
+.progress i{display:block;height:100%;background:var(--accent);transition:width .4s}
+.quote{font-family:"KaiTi","STKaiti",serif;font-size:20px;line-height:1.6;background:var(--surface2);border-left:4px solid var(--accent);padding:16px 18px;border-radius:0 14px 14px 0;margin:16px 0}
+.small{font-size:13px;color:var(--muted)}
+
+/* three hearts timeline */
+.timeline{position:relative;margin:28px 6px 10px;height:6px;background:linear-gradient(90deg,#d6cFC2,var(--accent),#d6cfc2);border-radius:999px}
+.timeline-dot{position:absolute;top:50%;width:22px;height:22px;background:#fff;border:3px solid var(--accent);border-radius:50%;transform:translate(-50%,-50%);transition:left .5s}
+.three-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.three-btns button{border-radius:14px;border:1px solid var(--line);background:var(--surface);padding:12px 8px;font-weight:700}
+.three-btns button.active{border-color:var(--accent);background:var(--accent-soft)}
+
+/* kong */
+.kong-diagram{display:flex;align-items:center;justify-content:center;gap:0;margin:20px 0;flex-wrap:wrap}
+.kong-circle{width:132px;height:132px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:800;font-size:22px;border:2px solid var(--line)}
+.kong-circle.se{background:#fff7ed;border-color:#fdba74}
+.kong-circle.kong{background:var(--teal-soft);border-color:#5eead4}
+.kong-eq{font-size:28px;font-weight:800;padding:0 10px;color:var(--muted)}
+.water-btns{display:flex;gap:8px;flex-wrap:wrap}
+.water-btns button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;font-weight:600}
+@media(prefers-color-scheme:dark){.water-btns button{background:var(--surface)}}
+.water-btns button.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+.water-stage{height:150px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#fff,#f0fdfa);display:flex;align-items:flex-end;justify-content:center;padding:16px;margin-top:14px}
+@media(prefers-color-scheme:dark){.water-stage{background:var(--surface2)}}
+.water-shape{transition:all .5s;background:#7dd3fc;border:2px solid #38bdf8;display:grid;place-items:center;color:#075985;font-weight:700;font-size:13px;text-align:center;padding:6px}
+
+/* seven places */
+.seven-layout{display:grid;grid-template-columns:300px 1fr;gap:18px}
+@media(max-width:720px){.seven-layout{grid-template-columns:1fr}}
+.body-wrap{background:var(--surface2);border-radius:16px;border:1px solid var(--line);padding:16px;text-align:center}
+.seven-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
+@media(max-width:720px){.seven-grid{grid-template-columns:repeat(4,1fr)}}
+.seven-grid button{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface);font-weight:800}
+.seven-grid button.active{background:var(--ink);color:var(--bg)}
+.chip{display:inline-block;font-size:12px;font-weight:700;padding:4px 8px;border-radius:999px;background:#fee2e2;color:#991b1b}
+
+/* five books */
+.five-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.five-tabs::-webkit-scrollbar{display:none}
+.five-tabs button{white-space:nowrap;border-radius:999px;border:1px solid var(--line);background:var(--surface);padding:10px 16px;font-weight:700}
+.five-tabs button.active{background:var(--ink);color:var(--bg)}
+.compare{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}
+.compare th,.compare td{padding:12px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.compare th{font-size:12px;letter-spacing:.06em;color:var(--muted)}
+@media(max-width:640px){.compare thead{display:none}.compare tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.compare td{display:block;border:0;padding:4px 0}.compare td b{display:block}}
+
+.final{background:var(--ink);color:var(--bg);border-radius:24px;padding:26px;margin-top:42px}
+.final h2{margin:0 0 10px;font-size:26px}
+.final p{opacity:.9}
+.final-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+@media(max-width:700px){.final-grid{grid-template-columns:1fr}}
+.final-grid div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px}
+.foot{font-size:13px;color:var(--muted);text-align:center;margin-top:28px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-big">把<span>心</span>讲透</div>
+    <h1>五部经典，讲的是同一颗心<br>只是下手的地方不一样</h1>
+    <p class="lead">金刚经破相，心经照空，楞严经觅心，达摩安心，黄檗无心。先把妄心和真心分清，后面五条路就通了。这张图，就是给你上课时顺着讲的那条线。</p>
+    <div class="hero-meta">
+      <span class="pill">金刚经 · 破相</span><span class="pill">心经 · 空</span><span class="pill">楞严经 · 七处征心</span><span class="pill">达摩四论</span><span class="pill">黄檗 · 传心法要</span>
+    </div>
+    <nav class="nav" id="topNav">
+      <a href="#liangceng">① 两层心</a><a href="#jingang">② 金刚经破相</a><a href="#xinjing">③ 心经讲空</a><a href="#lengyan">④ 楞严觅心</a><a href="#damo">⑤ 达摩与黄檗</a><a href="#zongbiao">⑥ 五路总表</a>
+    </nav>
+  </header>
+
+  <!-- 1 两层心 -->
+  <section id="liangceng">
+    <div class="sec-head"><div class="sec-num">1</div><div><h2>先分清：妄心和真心</h2><p>不分清这两层，后面全讲混了。波浪是妄心，水是真心。</p></div></div>
+    <div class="card">
+      <div class="toggle" role="tablist">
+        <button id="btnWang" class="on-wang" onclick="showHeart('wang')">🌊 妄心 · 我们天天用的念头心</button>
+        <button id="btnZhen" onclick="showHeart('zhen')">💧 真心 · 常住真心，性净明体</button>
+      </div>
+      <div class="heart-visual">
+        <div class="wave-box" id="waveBox" style="background:#fffbeb">
+          <div style="text-align:center">
+            <div class="wave" id="waveIcon">🌊🌊🌊</div>
+            <div style="font-weight:800;font-size:20px" id="waveTitle">波浪 — 起起灭灭</div>
+            <div class="small" id="waveSub">念头一个接一个，抓不住</div>
+          </div>
+        </div>
+        <div>
+          <div class="tag" id="heartTag" style="color:var(--wang)">WANG XIN · 八识</div>
+          <h3 style="margin:6px 0" id="heartTitle">眼耳鼻舌身意 + 末那 + 阿赖耶 = 八识</h3>
+          <ul class="list" id="heartList">
+            <li><b>生灭的：</b>念头起来就灭，过去、现在、未来都不可得</li>
+            <li><b>抓不住：</b>七处征心，七个地方都安放不下它</li>
+            <li><b>误认的苦：</b>把波浪当成水，把妄想当成自己，就有了轮转和焦虑</li>
+          </ul>
+          <p class="small" id="heartNote">楞严经原话：皆由不知常住真心，性净明体，用诸妄想，此想不真，故有轮转。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 金刚经 -->
+  <section id="jingang">
+    <div class="sec-head"><div class="sec-num">2</div><div><h2>金刚经：一个维度一个维度破相</h2><p>你说的对——破相是手段，无住生心才是落点。破而不生心，是躲，不是悟。</p></div></div>
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center"><b>破相三层 · 点一点，一层层剥开</b><span class="small" id="layerStep">第 1 / 3 层</span></div>
+      <div class="progress"><i id="layerBar" style="width:33%"></i></div>
+      <div class="layers">
+        <button class="layer-btn active" data-layer="0" onclick="showLayer(0)">第一层 · 破我相</button>
+        <button class="layer-btn" data-layer="1" onclick="showLayer(1)">第二层 · 破法相</button>
+        <button class="layer-btn" data-layer="2" onclick="showLayer(2)">第三层 · 破空相</button>
+      </div>
+      <div id="layerContent">
+        <h3 style="margin:8px 0 6px">我相、人相、众生相、寿者相</h3>
+        <p style="margin:0">觉得“我”是个实实在在、固定不变的东西。先破这个——我一直在变，昨天的我和今天的我，已经不是一个人了。</p>
+      </div>
+      <div class="quote">“若见诸相非相，则见如来。”<br><span style="font-size:15px;color:var(--muted)">相还在，人还在，事还在做，只是不再被相骗了。</span></div>
+
+      <hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+      <h3 style="margin:0">三心不可得 · 时间上也抓不住</h3>
+      <p class="small" style="margin:6px 0 0">点下面三个时间，看为什么都不可得。这就是焦虑的根：手总想抓已经过去的，和还没来的。</p>
+      <div class="timeline"><div class="timeline-dot" id="timeDot" style="left:12%"></div></div>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted)"><span>过去</span><span>现在</span><span>未来</span></div>
+      <div class="three-btns">
+        <button class="active" onclick="showTime(0,this)">过去心不可得</button>
+        <button onclick="showTime(1,this)">现在心不可得</button>
+        <button onclick="showTime(2,this)">未来心不可得</button>
+      </div>
+      <p id="timeText" style="margin:14px 0 0;background:var(--surface2);padding:14px;border-radius:12px"><b>过去心：</b>已经灭了。你后悔的那件事、那句话，当时的心早就不在了，你抓的是一个影子。</p>
+      <div class="quote" style="border-color:var(--teal)">落点：“应无所住而生其心”<br><span style="font-size:15px;color:var(--muted)">手松开了，心才生得起来，才能去做事、去帮人。</span></div>
+    </div>
+  </section>
+
+  <!-- 3 心经 -->
+  <section id="xinjing">
+    <div class="sec-head"><div class="sec-num">3</div><div><h2>心经：空，不是没有，是无自性</h2><p>空，才能生妙有。心满了、执死了，什么都进不来；心空了，才装得下新的人、新的事、新的路。</p></div></div>
+    <div class="card">
+      <div class="kong-diagram">
+        <div class="kong-circle se">色<br><span style="font-size:13px;font-weight:400">一切现象</span></div>
+        <div class="kong-eq">即是</div>
+        <div class="kong-circle kong">空<br><span style="font-size:13px;font-weight:400">无自性</span></div>
+        <div class="kong-eq">即是</div>
+        <div class="kong-circle se">色</div>
+      </div>
+      <p style="text-align:center;max-width:620px;margin:0 auto"><b>色即是空</b>，不是色先有、后来变空，是色当体就离不开因缘，单独站不住。<b>空即是色</b>，是空性不碍显现，该有的都有。</p>
+
+      <h3 style="margin:22px 0 8px">用水打个比方，一点就通</h3>
+      <p class="small" style="margin:0 0 10px">水没有固定的形，所以什么形都能成。点一点，看水变成什么样：</p>
+      <div class="water-btns">
+        <button class="active" onclick="changeWater('cup',this)">倒进杯子</button>
+        <button onclick="changeWater('river',this)">倒进河里</button>
+        <button onclick="changeWater('ice',this)">冻成冰</button>
+      </div>
+      <div class="water-stage"><div class="water-shape" id="waterShape" style="width:110px;height:90px;border-radius:8px 8px 18px 18px">杯子的形</div></div>
+      <p id="waterText" style="margin:12px 0 0"><b>杯子：</b>水要是自己有个死形，就装不进杯子了。正因为空，才装得进。</p>
+      <div class="quote">“以无所得故，心无挂碍。”<br><span style="font-size:15px;color:var(--muted)">空的后面跟着的是无挂碍，是自由，不是麻木，更不是什么都不干。</span></div>
+    </div>
+  </section>
+
+  <!-- 4 楞严 -->
+  <section id="lengyan">
+    <div class="sec-head"><div class="sec-num">4</div><div><h2>楞严经：七处征心，七次都说“无有是处”</h2><p>阿难问心在哪里，答了七次，佛破了七次。破的不是心，是妄心的位置。</p></div></div>
+    <div class="card">
+      <div class="seven-layout">
+        <div class="body-wrap">
+          <svg width="160" height="220" viewBox="0 0 160 220" fill="none" aria-label="人体示意">
+            <circle cx="80" cy="28" r="20" stroke="currentColor" stroke-width="1.5" opacity=".5"/>
+            <path d="M80 48 L80 130 M50 70 L110 70 M80 130 L58 195 M80 130 L102 195" stroke="currentColor" stroke-width="1.5" opacity=".5" stroke-linecap="round"/>
+            <circle id="dotOnBody" cx="80" cy="80" r="10" fill="#b5452a"/>
+            <text x="80" y="84" text-anchor="middle" fill="white" font-size="11" font-weight="700" id="dotNum">1</text>
+          </svg>
+          <div style="font-weight:700" id="bodyLabel">第 1 处 · 在身内</div>
+          <div class="small">红点是阿难说的位置</div>
+          <div class="seven-grid" id="sevenGrid">
+            <button class="active" onclick="showSeven(0)">1</button><button onclick="showSeven(1)">2</button><button onclick="showSeven(2)">3</button><button onclick="showSeven(3)">4</button><button onclick="showSeven(4)">5</button><button onclick="showSeven(5)">6</button><button onclick="showSeven(6)">7</button>
+          </div>
+        </div>
+        <div>
+          <span class="chip">佛破曰：无有是处</span>
+          <h3 id="sevenTitle" style="margin:10px 0 6px">第一处 · 在身内</h3>
+          <p id="sevenAnan" style="margin:0"><b>阿难说：</b>心当然在身体里面。</p>
+          <p id="sevenBreak" style="margin:10px 0 0;background:var(--surface2);padding:14px;border-radius:12px"><b>佛怎么破：</b>心若真在身内，你该先看见自己的五脏六腑，再看见外面的世界。可你从来是先看见世界，没先看见内脏。</p>
+          <p class="small" style="margin-top:12px">七处破完，不是说没有心，是说妄心根本找不到一个放它的地方。觅不到妄心，才认得出真心。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 达摩 黄檗 -->
+  <section id="damo">
+    <div class="sec-head"><div class="sec-num">5</div><div><h2>达摩安心，黄檗无心</h2><p>一个说“心不可得就是安心”，一个说“直下无心便是究竟”。路更直了。</p></div></div>
+    <div class="grid2">
+      <div class="card">
+        <div class="tag" style="color:var(--accent)">达摩 · 少室六门</div>
+        <h3 style="margin:6px 0">四论，一句话就是见性</h3>
+        <ul class="list">
+          <li><b>《血脉论》</b> — 三界兴起同归，前佛后佛以心传心，不立文字。若欲觅佛，须是见性，见性即是佛。不见性，念佛诵经也无益处——不是反对念佛，是心不回头，向外求不到。</li>
+          <li><b>《悟性论》</b> — 将心求法者为迷，不将心求法者为悟。众生心生则佛法灭，心灭则佛法生。</li>
+          <li><b>《破相论》</b>（观心论）— 以观心一法总摄诸法。在口曰诵，在心曰念，念从心起才是觉行之门。破常、乐、我、净四种颠倒。</li>
+          <li><b>《安心法门》</b> — 理入凝住壁观，行入四行：报冤、随缘、无所求、称法。</li>
+        </ul>
+        <div class="quote" style="font-size:17px">慧可：“心不安，求师安心。”<br>达摩：“将心来，与汝安。”<br>慧可：“觅心了不可得。”<br>达摩：“吾与汝安心竟。”</div>
+      </div>
+      <div class="card">
+        <div class="tag" style="color:var(--teal)">黄檗希运 · 传心法要</div>
+        <h3 style="margin:6px 0">诸佛与众生，唯是一心</h3>
+        <p>黄檗是六祖的嫡孙，裴休记录。开篇就定调：</p>
+        <div class="quote" style="border-color:var(--teal);font-size:17px">“此心无始已来，不曾生不曾灭，不青不黄、无形无相……当体便是，动念即乖，犹如虚空，无有边际。唯此一心即是佛。”</div>
+        <ul class="list">
+          <li><b>核心三字：无心</b> — 不是没有心，是无一切执着心，内如木石不动，外如虚空不塞。</li>
+          <li><b>“供养十方诸佛，不如供养一个无心道人。”</b></li>
+          <li><b>忘境易，忘心难：</b>“凡夫取境，道人取心；心境双忘，乃是真法。”忘掉外境还容易，忘掉心里抓着不放的“我”，最难。人不敢忘心，怕落空，不知道空本无空。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 总表 -->
+  <section id="zongbiao">
+    <div class="sec-head"><div class="sec-num">6</div><div><h2>合起来：五个下手处，同一颗心</h2><p>上课收尾就用这张表，一句话一个下手处，学员一下就记住。</p></div></div>
+    <div class="card" style="padding:8px 16px 16px">
+      <div class="five-tabs" style="margin-top:10px">
+        <button class="active" onclick="filterFive('all',this)">全部看</button>
+        <button onclick="filterFive('po',this)">只看破</button>
+        <button onclick="filterFive('wu',this)">只看悟</button>
+      </div>
+      <table class="compare">
+        <thead><tr><th>经典</th><th>下手处</th><th>一句话</th><th>落点</th></tr></thead>
+        <tbody id="fiveBody">
+          <tr data-cat="po"><td><b>金刚经</b></td><td>破相</td><td>一层层破我相、法相、空相，三心不可得</td><td>应无所住而生其心</td></tr>
+          <tr data-cat="po"><td><b>心经</b></td><td>照空</td><td>色即是空，空即是色，空中生妙有</td><td>心无挂碍</td></tr>
+          <tr data-cat="wu"><td><b>楞严经</b></td><td>觅心</td><td>七处征心，妄心无处可安</td><td>认出常住真心</td></tr>
+          <tr data-cat="wu"><td><b>达摩四论</b></td><td>安心</td><td>觅心了不可得</td><td>不可得本身就是安心</td></tr>
+          <tr data-cat="wu"><td><b>黄檗传心法要</b></td><td>无心</td><td>唯是一心，心境双忘</td><td>直下无心，便是究竟</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="final">
+      <h2>落到生活里，就一句话</h2>
+      <p>焦虑，是妄心在抓过去和未来；应无所住，是手松开，不是手没了；空中生妙有，是手松开了，才接得住新的东西。</p>
+      <div class="final-grid">
+        <div><b>抓过去</b><br><span style="opacity:.85;font-size:14px">后悔、放不下——过去心不可得，抓的是影子</span></div>
+        <div><b>抓未来</b><br><span style="opacity:.85;font-size:14px">焦虑、怕失去——未来心不可得，还没生出来</span></div>
+        <div><b>手松开</b><br><span style="opacity:.85;font-size:14px">无所住而生心——事照做，人照帮，心不被相拽着走</span></div>
+      </div>
+    </div>
+    <p class="foot">依洛缇商学院 · 中华文化经典共读与精讲系列备课用图<br>讲佛菩萨与经典，带着恭敬讲；生活里的例子，讲人话。</p>
+  </section>
+</div>
+
+<script>
+var hearts={
+  wang:{tag:"WANG XIN · 八识",color:"var(--wang)",bg:"#fffbeb",icon:"🌊🌊🌊",wTitle:"波浪 — 起起灭灭",wSub:"念头一个接一个，抓不住",title:"眼耳鼻舌身意 + 末那 + 阿赖耶 = 八识",list:["<b>生灭的：</b>念头起来就灭，过去、现在、未来都不可得","<b>抓不住：</b>七处征心，七个地方都安放不下它","<b>误认的苦：</b>把波浪当成水，把妄想当成自己，就有了轮转和焦虑"],note:"楞严经原话：皆由不知常住真心，性净明体，用诸妄想，此想不真，故有轮转。"},
+  zhen:{tag:"ZHEN XIN · 常住真心",color:"var(--zhen)",bg:"#f0fdfa",icon:"💧",wTitle:"水 — 不生不灭",wSub:"波浪一直在换，水一直都在",title:"常住真心，性净明体",list:["<b>不生不灭：</b>不增不减，不在内、不在外、不在中间，却无处不在","<b>能知的没换：</b>东西一直在变，看的功能没变；念头一直在换，能知的那个没换","<b>空而生妙有：</b>正因为空，才装得下新人、新事、新路"],note:"妄心是波浪，真心是水。波浪是水起的，离了水，波浪也没有。"}
+};
+function showHeart(k){
+  var d=hearts[k];
+  document.getElementById('btnWang').className=k==='wang'?'on-wang':'';
+  document.getElementById('btnZhen').className=k==='zhen'?'on-zhen':'';
+  document.getElementById('waveBox').style.background=d.bg;
+  document.getElementById('waveIcon').textContent=d.icon;
+  document.getElementById('waveTitle').textContent=d.wTitle;
+  document.getElementById('waveSub').textContent=d.wSub;
+  var tag=document.getElementById('heartTag'); tag.textContent=d.tag; tag.style.color=d.color;
+  document.getElementById('heartTitle').textContent=d.title;
+  document.getElementById('heartList').innerHTML=d.list.map(function(x){return '<li>'+x+'</li>'}).join('');
+  document.getElementById('heartNote').textContent=d.note;
+}
+var layers=[
+  {t:"我相、人相、众生相、寿者相",b:"觉得“我”是个实实在在、固定不变的东西。先破这个——我一直在变，昨天的我和今天的我，已经不是一个人了。"},
+  {t:"法尚应舍，何况非法",b:"连佛法、布施、持戒这些好东西，执住了也是相。好相抓得太紧，一样被它绑住。金刚经连“法”都要破，就是怕你换个好东西继续抓。"},
+  {t:"连“我已经破了相”也要放下",b:"破到最后，连“我已经空了”“我已经悟了”这个得意也要放下。不然你又立了一个空相，站在上面下不来。破干净了，才谈得上生心。"}
+];
+function showLayer(i){
+  document.querySelectorAll('.layer-btn').forEach(function(b){b.classList.toggle('active',+b.dataset.layer===i)});
+  document.getElementById('layerStep').textContent='第 '+(i+1)+' / 3 层';
+  document.getElementById('layerBar').style.width=((i+1)/3*100)+'%';
+  document.getElementById('layerContent').innerHTML='<h3 style="margin:8px 0 6px">'+layers[i].t+'</h3><p style="margin:0">'+layers[i].b+'</p>';
+}
+var times=[
+  {pos:"12%",html:"<b>过去心：</b>已经灭了。你后悔的那件事、那句话，当时的心早就不在了，你抓的是一个影子。"},
+  {pos:"50%",html:"<b>现在心：</b>刚起就成了过去。你说“现在”两个字，说完就过去了，根本停不住、抓不牢。"},
+  {pos:"88%",html:"<b>未来心：</b>还没生出来。你焦虑的那个结果还没发生，你先在心里受了一遍苦。"}
+];
+function showTime(i,btn){
+  document.querySelectorAll('.three-btns button').forEach(function(b){b.classList.remove('active')}); btn.classList.add('active');
+  document.getElementById('timeDot').style.left=times[i].pos;
+  document.getElementById('timeText').innerHTML=times[i].html;
+}
+function changeWater(type,btn){
+  document.querySelectorAll('.water-btns button').forEach(function(b){b.classList.remove('active')}); btn.classList.add('active');
+  var s=document.getElementById('waterShape'), t=document.getElementById('waterText');
+  if(type==='cup'){s.style.width='110px';s.style.height='90px';s.style.borderRadius='8px 8px 18px 18px';s.textContent='杯子的形';t.innerHTML='<b>杯子：</b>水要是自己有个死形，就装不进杯子了。正因为空，才装得进。';}
+  if(type==='river'){s.style.width='280px';s.style.height='52px';s.style.borderRadius='999px';s.textContent='河的形 — 流过去';t.innerHTML='<b>河里：</b>同一个水，到了河里就是河的形。形变了，水还是水。心也一样，境变了，真心没变。';}
+  if(type==='ice'){s.style.width='90px';s.style.height='90px';s.style.borderRadius='12px';s.style.background='#e0f2fe';s.textContent='冰 · 暂时的形';t.innerHTML='<b>冻成冰：</b>冰看着最 solid，其实化了还是水。相看着最真，其实当体就是空。'; if(type!=='ice')s.style.background='#7dd3fc';}
+  if(type!=='ice') s.style.background='#7dd3fc';
+}
+var seven=[
+  {anan:"心当然在身体里面。",brk:"心若真在身内，你该先看见自己的五脏六腑，再看见外面的世界。可你从来是先看见世界，没先看见内脏。",x:80,y:80,label:"第 1 处 · 在身内"},
+  {anan:"心在身体外面，像灯光在外照物。",brk:"心在外，身和心就成了两个不相干的东西。眼见手的时候，到底是谁在分别？身心分离，就对不上号了。",x:30,y:50,label:"第 2 处 · 在身外"},
+  {anan:"心潜伏在眼根里，像琉璃碗扣在眼睛上看东西。",brk:"隔着琉璃看山，你看得见琉璃。潜伏在根里的心，为什么看不见自己的眼？",x:80,y:28,label:"第 3 处 · 潜伏根里"},
+  {anan:"闭眼见到的黑暗，就是见内，就是心在内。",brk:"闭眼那片黑若就是身内，那黑屋子的黑，也都成了你的肠肚了。暗只是暗，不是内证。",x:80,y:28,label:"第 4 处 · 闭眼见暗"},
+  {anan:"心随所合处而有，合眼见色，合耳闻声。",brk:"能跟什么相合的，必须先是个东西。心若是个东西，它从哪一头进来跟你相合？",x:110,y:70,label:"第 5 处 · 随所合处"},
+  {anan:"心在身内身外的中间。",brk:"你说中间，中间到底在哪里？说得出那个准确位置吗？说不出，中间就不成立。",x:80,y:55,label:"第 6 处 · 在中间"},
+  {anan:"心一切无著，什么都不沾，就是心。",brk:"无著要么根本不存在，要么还剩一个“不沾”的念头。剩了念头，就不是无著了。",x:80,y:110,label:"第 7 处 · 一切无著"}
+];
+function showSeven(i){
+  document.querySelectorAll('#sevenGrid button').forEach(function(b,idx){b.classList.toggle('active',idx===i)});
+  var d=seven[i];
+  document.getElementById('sevenTitle').textContent=['第一处 · 在身内','第二处 · 在身外','第三处 · 潜伏根里','第四处 · 闭眼见暗，名为见内','第五处 · 随所合处，心则随有','第六处 · 在中间','第七处 · 一切无著'][i];
+  document.getElementById('sevenAnan').innerHTML='<b>阿难说：</b>'+d.anan;
+  document.getElementById('sevenBreak').innerHTML='<b>佛怎么破：</b>'+d.brk;
+  document.getElementById('bodyLabel').textContent=d.label;
+  var dot=document.getElementById('dotOnBody'); dot.setAttribute('cx',d.x); dot.setAttribute('cy',d.y);
+  var num=document.getElementById('dotNum'); num.setAttribute('x',d.x); num.setAttribute('y',d.y+4); num.textContent=i+1;
+}
+function filterFive(cat,btn){
+  document.querySelectorAll('.five-tabs button').forEach(function(b){b.classList.remove('active')}); btn.classList.add('active');
+  document.querySelectorAll('#fiveBody tr').forEach(function(tr){ tr.style.display=(cat==='all'||tr.dataset.cat===cat)?'':'none'; });
+}
+// nav active on scroll
+var navLinks=document.querySelectorAll('#topNav a');
+window.addEventListener('scroll',function(){
+  var ids=['liangceng','jingang','xinjing','lengyan','damo','zongbiao'];
+  var cur=ids[0];
+  ids.forEach(function(id){var el=document.getElementById(id); if(el && el.getBoundingClientRect().top<120) cur=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+cur)});
+},{passive:true});
+</script>
+</body>
+</html>
