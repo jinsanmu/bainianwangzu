@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>四个小程序预览</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB",sans-serif;background:#ECE7DD;color:#2B2B2B;transition:background .45s ease,color .45s ease;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+body[data-app="perfect"]{background:#14100D;color:#F3EAD9}
+button{border:none;cursor:pointer;font-family:inherit;min-height:36px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+[data-action]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.tabs button:active{transform:scale(.97)}
+
+/* ===== 顶部切换 ===== */
+.switcher{position:sticky;top:0;z-index:20;padding:12px 14px 10px;background:rgba(236,231,221,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:background .45s ease}
+body[data-app="perfect"] .switcher{background:rgba(20,16,13,.88)}
+.switcher .hint{text-align:center;font-size:12px;color:#8A8171;margin-bottom:10px;letter-spacing:1px}
+body[data-app="perfect"] .switcher .hint{color:#9A8B72}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:880px;margin:0 auto}
+.tabs button{min-height:52px;border-radius:14px;padding:7px 4px 6px;background:rgba(255,255,255,.55);border:1.5px solid rgba(43,43,43,.10);color:#5A5348;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;transition:all .25s ease}
+.tabs button b{font-size:15px;font-weight:700;letter-spacing:1px;line-height:1.25}
+.tabs button span{font-size:10px;letter-spacing:1px;opacity:.75;line-height:1.25}
+.tabs button .dot{width:8px;height:8px;border-radius:50%;margin-bottom:1px}
+.tabs button[data-target="huashu"] .dot{background:#E4572E}
+.tabs button[data-target="angel"] .dot{background:#C08A6B}
+.tabs button[data-target="body"] .dot{background:#1E7A66}
+.tabs button[data-target="perfect"] .dot{background:#C9A86A}
+.tabs button.on[data-target="huashu"]{background:#17130E;color:#F5EBD7;border-color:#E3B341}
+.tabs button.on[data-target="angel"]{background:#FDF9F5;color:#8C5A3E;border-color:#C08A6B}
+.tabs button.on[data-target="body"]{background:#F6FBF9;color:#14594A;border-color:#1E7A66}
+.tabs button.on[data-target="perfect"]{background:#241C12;color:#D8BE8C;border-color:#C9A86A}
+body[data-app="perfect"] .tabs button{background:rgba(255,255,255,.06);border-color:rgba(201,168,106,.28);color:#CBB894}
+body[data-app="perfect"] .tabs button.on[data-target="perfect"]{background:#241C12;color:#D8BE8C;border-color:#C9A86A}
+
+/* ===== 面板布局 ===== */
+.panel{display:none;padding:22px 16px 44px}
+.panel.on{display:block;animation:fadein .35s ease}
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.wrap{display:flex;gap:36px;justify-content:center;flex-wrap:wrap;align-items:flex-start;max-width:920px;margin:0 auto}
+.desc{width:340px;max-width:92vw;padding-top:8px}
+.desc .no{font-size:12px;letter-spacing:3px;color:#8A8171;margin-bottom:6px}
+.desc h2{font-size:24px;letter-spacing:2px;margin-bottom:6px}
+.desc .style{font-size:13px;color:#8A8171;line-height:1.7;margin-bottom:20px}
+.desc .style b{color:#2B2B2B}
+.pagelist{display:flex;flex-direction:column;gap:10px}
+.pagelist button{text-align:left;background:rgba(255,255,255,.55);border:1px solid rgba(43,43,43,.08);border-radius:14px;padding:12px 16px;color:#2B2B2B;display:flex;gap:12px;align-items:flex-start;transition:all .2s ease}
+.pagelist button .n{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #B9AE9C;color:#8A8171;display:flex;align-items:center;justify-content:center;font-size:13px;margin-top:1px}
+.pagelist button h3{font-size:15px;margin-bottom:2px}
+.pagelist button p{font-size:12px;color:#8A8171;line-height:1.65}
+.pagelist button.on{background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.panel[data-accent="huashu"] .pagelist button.on{border-color:#E3B341}
+.panel[data-accent="huashu"] .pagelist button.on .n{background:#17130E;color:#E3B341;border-color:#17130E}
+.panel[data-accent="angel"] .pagelist button.on{border-color:#C08A6B}
+.panel[data-accent="angel"] .pagelist button.on .n{background:#B07A5B;color:#fff;border-color:#B07A5B}
+.panel[data-accent="body"] .pagelist button.on{border-color:#1E7A66}
+.panel[data-accent="body"] .pagelist button.on .n{background:#1E7A66;color:#fff;border-color:#1E7A66}
+.desc .link-note{font-size:12px;color:#8A8171;line-height:1.8;margin-top:18px}
+
+/* ===== 手机框（前三个，原样） ===== */
+.phone{border-radius:38px;padding:12px;box-shadow:0 18px 44px rgba(0,0,0,.18);height:640px;width:340px;max-width:94vw;display:flex;flex-direction:column;overflow:hidden;flex:none}
+.screen{flex:1;overflow-y:auto;border-radius:28px;padding:18px 16px 12px;scrollbar-width:none}
+.screen::-webkit-scrollbar{display:none}
+.page{display:none}.page.on{display:block}
+.tabbar{display:flex;justify-content:space-around;padding:8px 0 4px;font-size:12px}
+.tabbar span{cursor:pointer;opacity:.55;padding:10px 12px;min-height:36px;display:flex;align-items:center}
+.tabbar span.on{opacity:1;font-weight:700}
+.toast{position:fixed;left:50%;bottom:calc(34px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));transform:translateX(-50%);background:#222;color:#fff;padding:11px 22px;border-radius:999px;font-size:13px;opacity:0;transition:.3s;pointer-events:none;z-index:50;max-width:90vw;text-align:center}
+.toast.show{opacity:1}
+
+/* 一、招财话术：黑金红，训练营的劲儿 */
+.p1{background:#17130E}.p1 .screen{background:linear-gradient(180deg,#241B10,#17130E);color:#F5EBD7}
+.p1 .tabbar{color:#F5EBD7}
+.p1 .kicker{color:#E3B341;letter-spacing:4px;font-size:11px}
+.p1 .title{font-size:30px;font-weight:900;margin:6px 0 2px}
+.p1 .title em{color:#E4572E;font-style:normal}
+.p1 .sub{color:#B9A888;font-size:12px;margin-bottom:16px}
+.p1 .card{background:#2B2114;border:1px solid #4A3A20;border-radius:16px;padding:16px;margin-bottom:12px}
+.p1 .tag{display:inline-block;background:#E4572E;color:#fff;font-size:11px;padding:2px 10px;border-radius:4px;font-weight:700}
+.p1 .scene{color:#B9A888;font-size:12px;margin-left:8px}
+.p1 .line{font-size:18px;font-weight:700;line-height:1.65;margin:12px 0}
+.p1 .point{color:#E3B341;font-size:12px;line-height:1.6}
+.p1 .stats{display:flex;gap:12px}.p1 .stat{flex:1;text-align:center}
+.p1 .num{font-size:28px;font-weight:900;color:#E3B341}.p1 .lab{font-size:11px;color:#B9A888}
+.p1 .btn{width:100%;background:#E4572E;color:#fff;font-size:16px;font-weight:900;padding:14px;border-radius:12px;margin-top:4px;letter-spacing:2px}
+.p1 .btn2{width:100%;background:transparent;color:#E3B341;border:1.5px solid #E3B341;font-size:14px;font-weight:700;padding:12px;border-radius:12px;margin-top:10px}
+.p1 .cat{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.p1 .cat span{border:1px solid #4A3A20;color:#B9A888;padding:8px 16px;border-radius:999px;font-size:12px;cursor:pointer;min-height:36px;display:inline-flex;align-items:center}
+.p1 .cat span.on{background:#E3B341;color:#17130E;font-weight:700;border-color:#E3B341}
+.p1 .item{font-size:14px;line-height:1.65}
+.p1 .copy{float:right;background:#E3B341;color:#17130E;font-size:11px;font-weight:700;padding:0 14px;min-height:36px;border-radius:999px}
+
+/* 二、天使档案：象牙白配玫瑰金，柔贵雅 */
+.p2{background:#F3E9E2}.p2 .screen{background:linear-gradient(180deg,#FDF9F5,#F7EEE7);color:#4A3A34}
+.p2 .tabbar{color:#8C6D5D}
+.p2 .kicker{color:#C08A6B;letter-spacing:5px;font-size:11px}
+.p2 .title{font-size:28px;font-weight:300;letter-spacing:4px;margin:8px 0 4px}
+.p2 .sub{color:#A68B7C;font-size:12px;line-height:1.7;margin-bottom:16px}
+.p2 .card{background:#fff;border:1px solid #EFDFD3;border-radius:20px;padding:16px;margin-bottom:12px;box-shadow:0 6px 18px rgba(192,138,107,.08)}
+.p2 .stats{display:flex;gap:12px}.p2 .stat{flex:1;text-align:center}
+.p2 .num{font-size:26px;font-weight:300;color:#B07A5B}.p2 .lab{font-size:11px;color:#A68B7C;letter-spacing:2px}
+.p2 .name{font-size:17px;letter-spacing:2px}
+.p2 .badge{float:right;background:#F7E8DC;color:#B07A5B;font-size:11px;padding:3px 12px;border-radius:999px;letter-spacing:1px}
+.p2 .meta{color:#A68B7C;font-size:12px;margin:6px 0;line-height:1.6}
+.p2 .note{font-size:13px;line-height:1.7}
+.p2 .four{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.p2 .dim{text-align:center;padding:18px 8px}
+.p2 .dim b{display:block;font-size:24px;font-weight:300;color:#B07A5B;margin-bottom:4px}
+.p2 .dim span{font-size:11px;color:#A68B7C;letter-spacing:2px}
+.p2 .btn{width:100%;background:linear-gradient(90deg,#C99B7A,#B07A5B);color:#fff;font-size:14px;letter-spacing:4px;padding:14px;border-radius:999px;margin-top:4px}
+.p2 .btn2{width:100%;background:transparent;color:#B07A5B;border:1px solid #D9BBA6;font-size:13px;letter-spacing:3px;padding:12px;border-radius:999px;margin-top:10px}
+
+/* 三、身材管理：白配青绿，清爽有数据感 */
+.p3{background:#DDEEE8}.p3 .screen{background:#F6FBF9;color:#173B33}
+.p3 .tabbar{color:#1E7A66}
+.p3 .kicker{color:#1E7A66;letter-spacing:4px;font-size:11px;font-weight:700}
+.p3 .title{font-size:28px;font-weight:800;margin:6px 0 2px}
+.p3 .sub{color:#6E8B83;font-size:12px;margin-bottom:16px}
+.p3 .card{background:#fff;border-radius:20px;padding:16px;margin-bottom:12px;box-shadow:0 6px 18px rgba(30,122,102,.07)}
+.p3 .ringwrap{display:flex;align-items:center;gap:16px}
+.p3 .ring{width:104px;height:104px;border-radius:50%;background:conic-gradient(#1E7A66 0 68%,#DDEEE8 68% 100%);display:flex;align-items:center;justify-content:center;flex:none}
+.p3 .ring i{width:82px;height:82px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-style:normal}
+.p3 .ring b{font-size:20px;color:#1E7A66}.p3 .ring span{font-size:10px;color:#6E8B83}
+.p3 .kv{font-size:13px;line-height:2;color:#3D5A52}.p3 .kv b{color:#173B33}
+.p3 .stats{display:flex;gap:12px}.p3 .stat{flex:1;text-align:center}
+.p3 .num{font-size:22px;font-weight:800;color:#1E7A66}.p3 .lab{font-size:11px;color:#6E8B83}
+.p3 .row{display:flex;justify-content:space-between;font-size:13px;padding:9px 0;border-bottom:1px solid #EAF3F0}
+.p3 .row:last-child{border:none}.p3 .row span{color:#6E8B83}
+.p3 .btn{width:100%;background:linear-gradient(90deg,#25A186,#1E7A66);color:#fff;font-size:16px;font-weight:800;padding:15px;border-radius:999px;margin-top:4px;letter-spacing:2px}
+.p3 .btn2{width:100%;background:#E4F2ED;color:#1E7A66;font-size:14px;font-weight:700;padding:13px;border-radius:999px;margin-top:10px}
+.p3 label{font-size:12px;color:#6E8B83;display:block;margin:12px 0 6px}
+.p3 input{width:100%;border:1.5px solid #D5E8E1;border-radius:12px;padding:12px;font-size:15px;font-family:inherit;background:#FBFDFC;min-height:44px}
+
+/* 四、完美形象：黑金高级感（原样，作用域收进 .p4） */
+.panel[data-accent="perfect"] .desc .no{color:#9A8B72}
+.panel[data-accent="perfect"] .desc h2{font-weight:300;letter-spacing:4px}
+.panel[data-accent="perfect"] .desc h2 b{color:#C9A86A;font-weight:700}
+.panel[data-accent="perfect"] .desc .style{color:#9A8B72}
+.panel[data-accent="perfect"] .desc .style b{color:#D8BE8C}
+.panel[data-accent="perfect"] .pagelist button{background:rgba(255,255,255,.04);border-color:#3A2E1E;color:#F3EAD9}
+.panel[data-accent="perfect"] .pagelist button p{color:#9A8B72}
+.panel[data-accent="perfect"] .pagelist button .n{border-color:#C9A86A;color:#C9A86A;width:30px;height:30px}
+.panel[data-accent="perfect"] .pagelist button.on{background:#241C12;border-color:#C9A86A;box-shadow:none}
+.panel[data-accent="perfect"] .pagelist button.on .n{background:#C9A86A;color:#241C12;font-weight:800}
+.panel[data-accent="perfect"] .desc .link-note{color:#9A8B72}
+.p4{background:#1E1811;border:1px solid #3A2E1E;border-radius:40px;box-shadow:0 24px 60px rgba(0,0,0,.55);height:auto}
+.p4 .screen{background:linear-gradient(180deg,#26201A,#1B1610);border-radius:30px;padding:20px 18px 16px;height:660px;color:#F3EAD9}
+.p4 .kicker{color:#C9A86A;letter-spacing:5px;font-size:11px;text-align:center}
+.p4 .title{font-size:27px;font-weight:300;letter-spacing:4px;text-align:center;margin:8px 0 4px}
+.p4 .sub{color:#9A8B72;font-size:12px;text-align:center;line-height:1.7;margin-bottom:16px}
+.p4 .stage{background:radial-gradient(ellipse at 50% 30%,#3D3222,#241C12 70%);border:1px solid #453723;border-radius:22px;padding:14px;text-align:center;position:relative;overflow:hidden}
+.p4 .stage svg{height:330px}
+.p4 .scan{position:absolute;left:8%;right:8%;height:2px;background:linear-gradient(90deg,transparent,#C9A86A,transparent);top:18%;animation:scan 2.6s ease-in-out infinite;box-shadow:0 0 14px #C9A86A}
+@keyframes scan{0%,100%{top:14%}50%{top:84%}}
+.p4 .corner{position:absolute;width:22px;height:22px;border-color:#C9A86A;border-style:solid;border-width:0}
+.p4 .c1{top:10px;left:10px;border-top-width:2px;border-left-width:2px}.p4 .c2{top:10px;right:10px;border-top-width:2px;border-right-width:2px}
+.p4 .c3{bottom:10px;left:10px;border-bottom-width:2px;border-left-width:2px}.p4 .c4{bottom:10px;right:10px;border-bottom-width:2px;border-right-width:2px}
+.p4 .btn{width:100%;background:linear-gradient(90deg,#D8BE8C,#C9A86A);color:#241C12;font-size:16px;font-weight:800;letter-spacing:3px;padding:15px;border-radius:999px;margin-top:14px}
+.p4 .btn2{width:100%;background:transparent;color:#C9A86A;border:1px solid #6B5836;font-size:14px;letter-spacing:3px;padding:13px;border-radius:999px;margin-top:10px}
+.p4 .guide{font-size:12px;color:#9A8B72;line-height:1.9;margin-top:14px}
+.p4 .guide b{color:#D8BE8C}
+.p4 .card{background:#2A2115;border:1px solid #453723;border-radius:18px;padding:15px;margin-bottom:12px}
+.p4 .score{display:flex;align-items:center;gap:16px}
+.p4 .score .big{font-size:46px;font-weight:300;color:#C9A86A}
+.p4 .score .lab{font-size:12px;color:#9A8B72;line-height:1.7}
+.p4 .bar{margin:11px 0}
+.p4 .bar .row{display:flex;justify-content:space-between;font-size:12px;color:#CBB894;margin-bottom:5px}
+.p4 .bar .track{height:6px;background:#3A2E1E;border-radius:99px;overflow:hidden}
+.p4 .bar .fill{height:100%;background:linear-gradient(90deg,#8C6D3F,#D8BE8C);border-radius:99px}
+.p4 .note{font-size:13px;line-height:1.85;color:#E4D6BC}
+.p4 .note b{color:#D8BE8C}
+.p4 .compare{position:relative;border-radius:22px;overflow:hidden;border:1px solid #453723;background:radial-gradient(ellipse at 50% 30%,#3D3222,#241C12 70%);text-align:center;padding:12px 0 4px}
+.p4 .compare svg{height:340px}
+.p4 .compare .after{position:absolute;inset:0;padding:12px 0 4px;background:radial-gradient(ellipse at 50% 30%,#4A3A22,#2A2013 70%);clip-path:inset(0 0 0 50%)}
+.p4 .tagL,.p4 .tagR{position:absolute;top:12px;font-size:11px;letter-spacing:2px;background:rgba(20,16,13,.65);padding:4px 12px;border-radius:999px;z-index:2}
+.p4 .tagL{left:12px;color:#CBB894}.p4 .tagR{right:12px;color:#D8BE8C}
+.p4 input[type=range]{width:100%;accent-color:#C9A86A;margin-top:12px;min-height:36px}
+.p4 .outfits{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.p4 .outfits button{background:#2A2115;border:1px solid #453723;color:#CBB894;font-size:15px;letter-spacing:3px;padding:13px;border-radius:14px;min-height:48px}
+.p4 .outfits button.on{background:linear-gradient(90deg,#D8BE8C,#C9A86A);color:#241C12;font-weight:800;border-color:#C9A86A}
+.p4 .aimark{text-align:center;color:#6B5B40;font-size:11px;margin-top:12px;letter-spacing:1px}
+
+@media (max-width:760px){
+  .panel{padding:16px 12px 40px}
+  .wrap{gap:18px}
+  .desc{width:100%;max-width:420px;padding-top:0}
+  .desc h2{font-size:21px}
+  .desc .style{margin-bottom:14px}
+  .pagelist{flex-direction:row;flex-wrap:wrap}
+  .pagelist button{flex:1 1 42%;padding:10px 12px}
+  .pagelist button p{display:none}
+  .pagelist button h3{font-size:14px;margin:0}
+  .desc .link-note{margin-top:12px}
+  .phone{height:620px}
+  .p4 .screen{height:640px}
+  .tabs button b{font-size:14px}
+}
+@media (prefers-reduced-motion:reduce){
+  .p4 .scan{animation:none}
+  .panel.on{animation:none}
+  body,.switcher{transition:none}
+}
+</style>
+</head>
+<body data-app="huashu">
+
+<nav class="switcher" aria-label="四个小程序切换">
+  <p class="hint">四个小程序 · 四种风格，点上面切换，手机里能翻页、按钮能点</p>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" class="on" data-action="switch" data-target="huashu"><i class="dot"></i><b>招财话术</b><span>黑金红</span></button>
+    <button type="button" role="tab" data-action="switch" data-target="angel"><i class="dot"></i><b>天使档案</b><span>象牙白玫瑰金</span></button>
+    <button type="button" role="tab" data-action="switch" data-target="body"><i class="dot"></i><b>身材管理</b><span>白配青绿</span></button>
+    <button type="button" role="tab" data-action="switch" data-target="perfect"><i class="dot"></i><b>完美形象</b><span>黑金高级感</span></button>
+  </div>
+</nav>
+
+<!-- 一、招财话术 -->
+<section class="panel on" id="panel-huashu" data-accent="huashu">
+  <div class="wrap">
+    <div class="desc">
+      <p class="no">一 / 四</p>
+      <h2>依洛缇招财话术</h2>
+      <p class="style"><b>黑金红 · 训练营的劲儿。</b><br>给员工练的，要有冲劲、开口来财。每天一句，先把这一句练到张口就来。</p>
+      <div class="pagelist" data-phone="phone-huashu">
+        <button class="on" data-action="go-page" data-page="a1"><span class="n">1</span><span><h3>今日话术</h3><p>今日一句加打卡进度</p></span></button>
+        <button data-action="go-page" data-page="a2"><span class="n">2</span><span><h3>话术库</h3><p>破冰、铺垫、说价、异议四类</p></span></button>
+        <button data-action="go-page" data-page="a3"><span class="n">3</span><span><h3>打卡</h3><p>练了几遍、用在谁身上</p></span></button>
+      </div>
+      <p class="link-note">联动：手机里「去天使档案看顾客」直接跳到天使档案。</p>
+    </div>
+    <div class="phone p1" id="phone-huashu"><div class="screen">
+      <div class="page on" id="a1">
+        <div class="kicker">每天一句 · 开口来财</div><div class="title">今日<em>话术</em></div>
+        <div class="sub">先把这一句，练到张口就来。</div>
+        <div class="card"><span class="tag">铺垫</span><span class="scene">顾客只问价格</span>
+          <div class="line">价格我肯定告诉您。先让我看一眼您的情况，适合您的方案和不适合的，价格差很多，我不能乱报。</div>
+          <div class="point">要点：不躲价格，先把诊断做在前面。</div></div>
+        <div class="stats"><div class="card stat"><div class="num">6</div><div class="lab">连续打卡</div></div>
+        <div class="card stat"><div class="num">28</div><div class="lab">累计练习</div></div></div>
+        <button class="btn" data-action="flip" data-phone="phone-huashu" data-page="a3">练完去打卡</button>
+        <button class="btn2" data-action="jump" data-target="angel" data-msg="已跳到天使档案，看顾客">去天使档案看顾客</button>
+      </div>
+      <div class="page" id="a2">
+        <div class="kicker">话术库</div><div class="title">四类<em>话术</em></div>
+        <div class="sub">破冰、铺垫、说价、异议，点分类看。</div>
+        <div class="cat"><span class="on" data-action="cat">破冰</span><span data-action="cat">铺垫</span><span data-action="cat">说价</span><span data-action="cat">异议</span></div>
+        <div class="card"><button class="copy" data-action="toast" data-msg="已复制，去微信里粘贴就能发">复制</button>
+          <div class="item">姐，您先坐，我给您倒杯水。您今天是想先了解，还是身上哪儿不舒服想看看？</div></div>
+        <div class="card"><button class="copy" data-action="toast" data-msg="已复制，去微信里粘贴就能发">复制</button>
+          <div class="item">您这身材底子其实很好，就是腰线这块儿，咱们得给它立个规矩。</div></div>
+        <div class="card"><button class="copy" data-action="toast" data-msg="已复制，去微信里粘贴就能发">复制</button>
+          <div class="item">您先别急着问多少钱，先看看您适不适合，不适合我也不卖给您。</div></div>
+      </div>
+      <div class="page" id="a3">
+        <div class="kicker">练习打卡</div><div class="title">今天<em>练了没</em></div>
+        <div class="sub">练了几遍、用在谁身上、效果怎么样，记一笔。</div>
+        <div class="card"><div class="item">今日话术：铺垫 · 顾客只问价格</div>
+          <div class="point" style="margin-top:8px">已练 5 遍 · 用在王姐身上 · 她坐下来听完了</div></div>
+        <div class="stats"><div class="card stat"><div class="num">6</div><div class="lab">连续打卡天数</div></div>
+        <div class="card stat"><div class="num">92</div><div class="lab">本月练习遍数</div></div></div>
+        <button class="btn" data-action="toast" data-msg="打卡成功，今天这一句算练完了">提交打卡</button>
+      </div>
+    </div>
+    <div class="tabbar"><span class="on" data-page="a1" data-action="tab">今日话术</span><span data-page="a2" data-action="tab">话术库</span><span data-page="a3" data-action="tab">打卡</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 二、天使档案 -->
+<section class="panel" id="panel-angel" data-accent="angel">
+  <div class="wrap">
+    <div class="desc">
+      <p class="no">二 / 四</p>
+      <h2>依洛缇天使档案</h2>
+      <p class="style"><b>象牙白配玫瑰金 · 柔贵雅。</b><br>养客的档案，要有高级感、女人味。形、神、雅、慧四张卡，先把人养好。</p>
+      <div class="pagelist" data-phone="phone-angel">
+        <button class="on" data-action="go-page" data-page="b1"><span class="n">1</span><span><h3>今日回访</h3><p>待回访顾客名单</p></span></button>
+        <button data-action="go-page" data-page="b2"><span class="n">2</span><span><h3>顾客档案</h3><p>形神雅慧加跟进记录</p></span></button>
+        <button data-action="go-page" data-page="b3"><span class="n">3</span><span><h3>新建档案</h3><p>先把人记下来</p></span></button>
+      </div>
+      <p class="link-note">联动：档案里「看她的身材打卡」跳身材管理，「去话术小程序练一句」跳招财话术。</p>
+    </div>
+    <div class="phone p2" id="phone-angel"><div class="screen">
+      <div class="page on" id="b1">
+        <div class="kicker">形 · 神 · 雅 · 慧</div><div class="title">今日回访</div>
+        <div class="sub">卡锁得住消费，锁不住关系。<br>先把人养好。</div>
+        <div class="stats"><div class="card stat"><div class="num">128</div><div class="lab">顾客档案</div></div>
+        <div class="card stat"><div class="num">5</div><div class="lab">待回访</div></div></div>
+        <div class="card"><span class="badge">大客户</span><div class="name">王姐</div>
+          <div class="meta">下次回访 12月12日 · 哈尔滨店</div>
+          <div class="note">年会邀约重点顾客，先约喝茶，再聊沈阳。</div></div>
+        <div class="card"><span class="badge">老顾客</span><div class="name">李姐</div>
+          <div class="meta">下次回访 12月13日 · 哈尔滨店</div>
+          <div class="note">引导她用身材管理小程序天天打卡。</div></div>
+        <button class="btn2" data-action="jump" data-target="huashu" data-msg="已跳到招财话术，练一句再回访">去话术小程序练一句</button>
+      </div>
+      <div class="page" id="b2">
+        <div class="kicker">顾客档案</div><div class="title">王姐</div>
+        <div class="sub">大客户 · 哈尔滨店 · 跟进人小刘</div>
+        <div class="four">
+          <div class="card dim"><b>形</b><span>形体体态</span></div>
+          <div class="card dim"><b>神</b><span>神韵</span></div>
+          <div class="card dim"><b>雅</b><span>生活品味</span></div>
+          <div class="card dim"><b>慧</b><span>智慧</span></div>
+        </div>
+        <div class="card"><div class="note">最近跟进：12月10日约了喝茶，聊到年会，她说想带闺蜜一起去沈阳看看。</div></div>
+        <button class="btn" data-action="jump" data-target="body" data-msg="已带顾客编号跳到身材管理打卡">看她的身材打卡</button>
+        <button class="btn2" data-action="toast" data-msg="保存一条新的跟进记录">记一条跟进</button>
+      </div>
+      <div class="page" id="b3">
+        <div class="kicker">新建档案</div><div class="title">新顾客</div>
+        <div class="sub">先把人记下来，再慢慢养。</div>
+        <div class="card"><div class="note">姓名、电话、门店、跟进人<br><br>形：体态情况<br>神：气质神韵<br>雅：生活品味<br>慧：关注的话题</div></div>
+        <button class="btn" data-action="toast" data-msg="档案建好了，回到顾客列表">保存档案</button>
+      </div>
+    </div>
+    <div class="tabbar"><span class="on" data-page="b1" data-action="tab">今日回访</span><span data-page="b2" data-action="tab">顾客档案</span><span data-page="b3" data-action="tab">新建档案</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 三、身材管理 -->
+<section class="panel" id="panel-body" data-accent="body">
+  <div class="wrap">
+    <div class="desc">
+      <p class="no">三 / 四</p>
+      <h2>依洛昕身材管理</h2>
+      <p class="style"><b>白配青绿 · 清爽有数据感。</b><br>给顾客天天打卡的，要轻、要看得见变化。体重、腰围、积分一眼看清。</p>
+      <div class="pagelist" data-phone="phone-body">
+        <button class="on" data-action="go-page" data-page="c1"><span class="n">1</span><span><h3>我的变化</h3><p>目标进度圈加最近记录</p></span></button>
+        <button data-action="go-page" data-page="c2"><span class="n">2</span><span><h3>今日打卡</h3><p>体重、腰围、饮食</p></span></button>
+        <button data-action="go-page" data-page="c3"><span class="n">3</span><span><h3>记录积分</h3><p>积分攒起来换产品</p></span></button>
+      </div>
+      <p class="link-note">联动：「去天使档案看我的档案」直接跳到天使档案；完美形象的「开始打造」也落到这里打卡。</p>
+    </div>
+    <div class="phone p3" id="phone-body"><div class="screen">
+      <div class="page on" id="c1">
+        <div class="kicker">一站式身材管理</div><div class="title">我的变化</div>
+        <div class="sub">天天记一点，变化看得见。</div>
+        <div class="card ringwrap"><div class="ring"><i><b>68%</b><span>本月目标</span></i></div>
+          <div class="kv">体重 <b>62.2 kg</b><br>腰围 <b>77.5 cm</b><br>已坚持 <b>21 天</b></div></div>
+        <div class="stats"><div class="card stat"><div class="num">-2.3</div><div class="lab">体重变化 kg</div></div>
+        <div class="card stat"><div class="num">-3.5</div><div class="lab">腰围变化 cm</div></div>
+        <div class="card stat"><div class="num">120</div><div class="lab">积分</div></div></div>
+        <div class="card"><div class="row">12月10日<span>62.2kg · 腰围77.5</span></div>
+          <div class="row">12月9日<span>62.5kg · 腰围78</span></div>
+          <div class="row">12月8日<span>62.6kg · 腰围78.5</span></div></div>
+        <button class="btn" data-action="flip" data-phone="phone-body" data-page="c2">今日打卡</button>
+        <button class="btn2" data-action="jump" data-target="angel" data-msg="已跳到天使档案，看我的档案">去天使档案看我的档案</button>
+      </div>
+      <div class="page" id="c2">
+        <div class="kicker">今日打卡</div><div class="title">记一笔</div>
+        <div class="sub">打卡得 10 积分，积分以后能换产品。</div>
+        <div class="card">
+          <label>体重（kg）</label><input value="62.2" inputmode="decimal">
+          <label>腰围（cm）</label><input value="77.5" inputmode="decimal">
+          <label>今天吃了什么</label><input value="早餐鸡蛋牛奶，午餐正常，晚餐少吃">
+        </div>
+        <button class="btn" data-action="toast" data-msg="打卡成功，积分加 10">提交打卡</button>
+      </div>
+      <div class="page" id="c3">
+        <div class="kicker">记录与积分</div><div class="title">我的积分</div>
+        <div class="sub">积分攒起来，以后兑换依洛昕产品。</div>
+        <div class="card"><div class="num" style="font-size:34px">120</div><div class="lab">当前积分</div></div>
+        <div class="card"><div class="row">12月10日打卡<span>+10</span></div>
+          <div class="row">12月9日打卡<span>+10</span></div>
+          <div class="row">连续打卡7天奖励<span>+50</span></div></div>
+        <button class="btn2" data-action="toast" data-msg="兑换商城还没开，先攒着">去兑换</button>
+      </div>
+    </div>
+    <div class="tabbar"><span class="on" data-page="c1" data-action="tab">我的变化</span><span data-page="c2" data-action="tab">今日打卡</span><span data-page="c3" data-action="tab">记录积分</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 四、完美形象 -->
+<section class="panel" id="panel-perfect" data-accent="perfect">
+  <div class="wrap">
+    <div class="desc">
+      <p class="no">四 / 四</p>
+      <h2>完美形象 · <b>我的最高版本</b></h2>
+      <p class="style"><b>黑金高级感。</b>拍一张现在的照片，先看清自己的身材，再看见打造之后的样子。点下面四步，或者点手机里的按钮，一步步走。</p>
+      <div class="pagelist" id="perfect-steps">
+        <button class="on" data-action="perfect" data-step="1"><span class="n">1</span><span><h3>拍一张现在的照片</h3><p>全身照一拍就行，不用填一堆表。拍得准，后面检测才准。</p></span></button>
+        <button data-action="perfect" data-step="2"><span class="n">2</span><span><h3>身材检测分析</h3><p>体型、肩颈、腰线、臀线、腿部比例、体态，一项项打分。先夸底子，再说差在哪儿，劲儿往哪儿使。</p></span></button>
+        <button data-action="perfect" data-step="3"><span class="n">3</span><span><h3>完美身材效果图</h3><p>生成打造后的样子，左右拖动和现在对比。顾客先看见结果，心就动了。</p></span></button>
+        <button data-action="perfect" data-step="4"><span class="n">4</span><span><h3>四件衣服上身</h3><p>旗袍、晚礼服、比基尼、内衣，一件件穿上看。最后落到开始打造，进身材管理打卡。</p></span></button>
+        <button data-action="toast" data-msg="顾客进店先拍一张，看见最高版本，再聊怎么走到那个样子"><span class="n">店</span><span><h3>在店里怎么用</h3><p>顾客进店先拍一张，看见自己的最高版本，再聊依姿、依洛缇怎么帮她走到那个样子。效果图存进天使档案，回访时拿出来对比。</p></span></button>
+      </div>
+      <p class="link-note">预览里的人物是示意图。正式版拍照后由 AI 生成检测和效果图，生成图会标「AI 生成」。</p>
+    </div>
+    <div class="phone p4" id="phone-perfect"><div class="screen">
+      <div class="page on" id="d1">
+        <div class="kicker">第一步 · 拍一张</div><div class="title">现在的我</div>
+        <div class="sub">全身照，正面站直，光线亮一点。</div>
+        <div class="stage"><div class="scan"></div><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+          <svg viewBox="0 0 200 420" role="img" aria-label="全身照示意图"><g fill="#8C7A5C">
+            <circle cx="100" cy="34" r="20"/><path d="M100 52 C86 52 76 60 74 76 L70 130 C69 150 74 162 80 176 L76 300 C75 340 78 380 82 408 L94 408 C96 360 98 300 100 250 C102 300 104 360 106 408 L118 408 C122 380 125 340 124 300 L120 176 C126 162 131 150 130 130 L126 76 C124 60 114 52 100 52 Z"/>
+            <path d="M74 80 C60 110 54 150 56 196 L66 198 C66 160 70 124 78 96 Z"/><path d="M126 80 C140 110 146 150 144 196 L134 198 C134 160 130 124 122 96 Z"/>
+          </g></svg>
+        </div>
+        <button class="btn" data-action="perfect" data-step="2">拍照 / 上传照片</button>
+        <div class="guide"><b>拍得准，后面才准：</b><br>· 全身入镜，头顶到脚底都拍进去<br>· 穿贴身一点的衣服，别穿宽松大外套<br>· 背景干净，人站在画面中间</div>
+        <div class="aimark">照片只用于生成你的形象报告，可随时删除</div>
+      </div>
+
+      <div class="page" id="d2">
+        <div class="kicker">第二步 · 身材检测</div><div class="title">看清自己</div>
+        <div class="sub">不是挑毛病，是知道劲儿往哪儿使。</div>
+        <div class="card score"><div class="big">76</div><div class="lab">形象综合分<br>体型：H 型偏 A 型<br>打造潜力：很高</div></div>
+        <div class="card">
+          <div class="bar"><div class="row"><span>肩颈线条</span><span>82</span></div><div class="track"><div class="fill" style="width:82%"></div></div></div>
+          <div class="bar"><div class="row"><span>腰线清晰度</span><span>64</span></div><div class="track"><div class="fill" style="width:64%"></div></div></div>
+          <div class="bar"><div class="row"><span>臀线位置</span><span>70</span></div><div class="track"><div class="fill" style="width:70%"></div></div></div>
+          <div class="bar"><div class="row"><span>腿部比例</span><span>85</span></div><div class="track"><div class="fill" style="width:85%"></div></div></div>
+          <div class="bar"><div class="row"><span>体态挺拔度</span><span>68</span></div><div class="track"><div class="fill" style="width:68%"></div></div></div>
+        </div>
+        <div class="card note">你的底子很好，<b>腿长、肩线干净</b>，这是天生的优势。现在主要差在<b>腰线没立起来、臀线偏低</b>，整个人显得没精神。把腰和臀打造出来，气质马上不一样。</div>
+        <button class="btn" data-action="perfect" data-step="3">看我打造后的样子</button>
+        <button class="btn2" data-action="perfect" data-step="1">重新拍一张</button>
+      </div>
+
+      <div class="page" id="d3">
+        <div class="kicker">第三步 · 完美身材</div><div class="title">最高版本</div>
+        <div class="sub">拖动下面的滑杆，左右对比。</div>
+        <div class="compare"><span class="tagL">现在</span><span class="tagR">打造后</span>
+          <svg viewBox="0 0 200 420" role="img" aria-label="现在的身材示意图"><g fill="#8C7A5C" transform="translate(100,0) scale(1.18,1) translate(-100,0)">
+            <circle cx="100" cy="34" r="20"/><path d="M100 52 C86 52 76 60 74 76 L70 130 C69 150 74 162 80 176 L76 300 C75 340 78 380 82 408 L94 408 C96 360 98 300 100 250 C102 300 104 360 106 408 L118 408 C122 380 125 340 124 300 L120 176 C126 162 131 150 130 130 L126 76 C124 60 114 52 100 52 Z"/>
+            <path d="M74 80 C60 110 54 150 56 196 L66 198 C66 160 70 124 78 96 Z"/><path d="M126 80 C140 110 146 150 144 196 L134 198 C134 160 130 124 122 96 Z"/>
+          </g></svg>
+          <div class="after" id="after">
+          <svg viewBox="0 0 200 420" role="img" aria-label="打造后的身材示意图"><g fill="#D8BE8C" transform="translate(100,0) scale(0.92,1) translate(-100,0)">
+            <circle cx="100" cy="34" r="20"/><path d="M100 52 C86 52 76 60 74 76 L70 130 C69 150 74 162 80 176 L76 300 C75 340 78 380 82 408 L94 408 C96 360 98 300 100 250 C102 300 104 360 106 408 L118 408 C122 380 125 340 124 300 L120 176 C126 162 131 150 130 130 L126 76 C124 60 114 52 100 52 Z"/>
+            <path d="M74 80 C60 110 54 150 56 196 L66 198 C66 160 70 124 78 96 Z"/><path d="M126 80 C140 110 146 150 144 196 L134 198 C134 160 130 124 122 96 Z"/>
+          </g></svg></div>
+        </div>
+        <input type="range" min="0" max="100" value="50" aria-label="现在与打造后对比滑杆" id="compareRange">
+        <div class="card note" style="margin-top:12px">腰线立起来，臀线提上去，整个人<b>挺拔了，精神了</b>。这不是换一个人，这是你本来就能到的样子。</div>
+        <button class="btn" data-action="perfect" data-step="4">穿上四件衣服看看</button>
+        <div class="aimark">AI 生成效果图，仅供形象参考</div>
+      </div>
+
+      <div class="page" id="d4">
+        <div class="kicker">第四步 · 四件衣服</div><div class="title">穿上看看</div>
+        <div class="sub">打造后的身材，穿什么都好看。</div>
+        <div class="outfits">
+          <button class="on" data-action="outfit" data-outfit="旗袍">旗袍</button>
+          <button data-action="outfit" data-outfit="晚礼服">晚礼服</button>
+          <button data-action="outfit" data-outfit="比基尼">比基尼</button>
+          <button data-action="outfit" data-outfit="内衣">内衣</button>
+        </div>
+        <div class="stage"><svg viewBox="0 0 200 420" id="figure" role="img" aria-label="四件衣服上身示意图"></svg></div>
+        <div class="card note" id="outfitNote" style="margin-top:12px"></div>
+        <button class="btn" data-action="toast" data-msg="保存到相册，生成分享海报">保存这张效果图</button>
+        <button class="btn2" data-action="jump" data-target="body" data-msg="已跳到身材管理，天天打卡往这个样子走">开始打造我的最高版本</button>
+        <div class="aimark">AI 生成效果图，仅供形象参考</div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+function switchApp(name){
+  document.body.setAttribute('data-app',name);
+  document.querySelectorAll('.tabs button').forEach(function(b){
+    var on=b.getAttribute('data-target')===name;
+    b.classList.toggle('on',on);
+    b.setAttribute('aria-selected',on?'true':'false');
+  });
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('on')});
+  document.getElementById('panel-'+name).classList.add('on');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function jumpApp(name,msg){switchApp(name);toast(msg)}
+function syncPhone(phone,id){
+  phone.querySelectorAll('.page').forEach(function(p){p.classList.remove('on')});
+  document.getElementById(id).classList.add('on');
+  phone.querySelectorAll('.tabbar span').forEach(function(s){
+    s.classList.toggle('on',s.getAttribute('data-page')===id);
+  });
+  var panel=phone.closest('.panel');
+  var list=panel.querySelector('.pagelist');
+  if(list){
+    var pages=Array.prototype.map.call(phone.querySelectorAll('.page'),function(p){return p.id});
+    var idx=pages.indexOf(id);
+    list.querySelectorAll('button').forEach(function(b,i){b.classList.toggle('on',i===idx)});
+  }
+  phone.querySelector('.screen').scrollTop=0;
+}
+function tab(el,id){syncPhone(el.closest('.phone'),id)}
+function flipTo(phoneId,id){syncPhone(document.getElementById(phoneId),id)}
+function goPage(btn,id){
+  var phoneId=btn.closest('.pagelist').getAttribute('data-phone');
+  syncPhone(document.getElementById(phoneId),id);
+}
+var t;
+function toast(msg){
+  var el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');
+  clearTimeout(t);t=setTimeout(function(){el.classList.remove('show')},2400);
+}
+/* 全部点击统一走这里绑定，不用内联 onclick（沙箱里会被拦，点了没反应） */
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-action]');
+  if(!el)return;
+  var a=el.getAttribute('data-action');
+  if(a==='switch')switchApp(el.getAttribute('data-target'));
+  else if(a==='jump')jumpApp(el.getAttribute('data-target'),el.getAttribute('data-msg'));
+  else if(a==='go-page')goPage(el,el.getAttribute('data-page'));
+  else if(a==='flip')flipTo(el.getAttribute('data-phone'),el.getAttribute('data-page'));
+  else if(a==='tab')tab(el,el.getAttribute('data-page'));
+  else if(a==='toast')toast(el.getAttribute('data-msg'));
+  else if(a==='perfect')goPerfect(parseInt(el.getAttribute('data-step'),10));
+  else if(a==='outfit')outfit(el,el.getAttribute('data-outfit'));
+  else if(a==='cat'){
+    el.parentNode.querySelectorAll('span').forEach(function(x){x.classList.remove('on')});
+    el.classList.add('on');toast('切换到「'+el.textContent+'」类话术');
+  }
+});
+var compareRange=document.getElementById('compareRange');
+if(compareRange){
+  compareRange.addEventListener('input',function(){
+    document.getElementById('after').style.clipPath='inset(0 0 0 '+this.value+'%)';
+  });
+}
+
+/* 完美形象 */
+var notes={
+ '旗袍':'<b>旗袍</b>最吃腰线和臀线。腰立起来、臀提上去，旗袍穿上就是韵味，站那儿不用说话。',
+ '晚礼服':'<b>晚礼服</b>看肩颈和背。肩线干净、背挺起来，礼服一上身，整个人就是主角。',
+ '比基尼':'<b>比基尼</b>藏不住，也最诚实。腰腹和臀腿打造好了，夏天敢穿、敢拍照、敢发朋友圈。',
+ '内衣':'<b>内衣</b>是离身体最近的。版型对了，胸型、腰线、臀线天天被管理着，衣服穿在外面才好看。'
+};
+var dresses={
+ '旗袍':'<path d="M78 70 L122 70 L116 150 C124 190 126 260 122 360 L104 360 L100 250 L96 360 L78 360 C74 260 76 190 84 150 Z" fill="#7A1F2B"/><path d="M84 150 C92 158 108 158 116 150 L114 166 C106 172 94 172 86 166 Z" fill="#C9A86A"/>',
+ '晚礼服':'<path d="M80 68 L120 68 L112 150 C128 220 140 320 146 408 L54 408 C60 320 72 220 88 150 Z" fill="#2E3A5C"/><path d="M88 150 C96 158 104 158 112 150 L110 164 C103 169 97 169 90 164 Z" fill="#D8BE8C"/>',
+ '比基尼':'<path d="M76 92 C88 78 96 78 100 92 C104 78 112 78 124 92 C118 112 106 116 100 104 C94 116 82 112 76 92 Z" fill="#1E7A66"/><path d="M80 176 L120 176 L114 214 C106 222 94 222 86 214 Z" fill="#1E7A66"/>',
+ '内衣':'<path d="M74 90 C88 74 97 76 100 92 C103 76 112 74 126 90 C122 116 106 120 100 106 C94 120 78 116 74 90 Z" fill="#B07A5B"/><path d="M78 172 L122 172 L118 226 C108 234 92 234 82 226 Z" fill="#B07A5B"/><path d="M78 172 L122 172 L121 184 L79 184 Z" fill="#D8BE8C"/>'
+};
+function figure(name){
+  return '<g fill="#D8BE8C"><circle cx="100" cy="34" r="20"/>'
+  +'<path d="M100 52 C86 52 76 60 74 76 L70 130 C69 150 74 162 80 176 L76 300 C75 340 78 380 82 408 L94 408 C96 360 98 300 100 250 C102 300 104 360 106 408 L118 408 C122 380 125 340 124 300 L120 176 C126 162 131 150 130 130 L126 76 C124 60 114 52 100 52 Z"/>'
+  +'<path d="M74 80 C60 110 54 150 56 196 L66 198 C66 160 70 124 78 96 Z"/><path d="M126 80 C140 110 146 150 144 196 L134 198 C134 160 130 124 122 96 Z"/></g>'
+  + dresses[name];
+}
+function outfit(el,name){
+  el.parentNode.querySelectorAll('button').forEach(function(b){b.classList.remove('on')});
+  el.classList.add('on');
+  document.getElementById('figure').innerHTML=figure(name);
+  document.getElementById('outfitNote').innerHTML=notes[name];
+}
+function goPerfect(n){
+  var phone=document.getElementById('phone-perfect');
+  phone.querySelectorAll('.page').forEach(function(p){p.classList.remove('on')});
+  document.getElementById('d'+n).classList.add('on');
+  document.querySelectorAll('#perfect-steps button').forEach(function(s,i){s.classList.toggle('on',i===n-1)});
+  phone.querySelector('.screen').scrollTop=0;
+}
+document.getElementById('figure').innerHTML=figure('旗袍');
+document.getElementById('outfitNote').innerHTML=notes['旗袍'];
+</script>
+</body>
+</html>
