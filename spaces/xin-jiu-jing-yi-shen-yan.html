@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>心 · 把深奥的话，说成人话</title>
+<style>
+:root{
+  --bg:#f8f6f1; --paper:#fffdf7; --card:#ffffff; --ink:#1c2220; --muted:#6f7772; --line:#e6e0d2;
+  --teal:#1d5c4e; --teal-light:#e8f1ed; --warm:#b7792b; --warm-bg:#fdf3df; --rose:#a63d2e; --rose-bg:#fcf0ec;
+  --shadow:0 6px 28px rgba(28,40,35,.06);
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#131716; --paper:#1b201e; --card:#1e2422; --ink:#edeade; --muted:#a9afa9; --line:#2e3531; --teal:#84c7b4; --teal-light:#1e2f2a; --warm:#e0b96f; --warm-bg:#2b2516; --rose:#e99a8a; --rose-bg:#2f211d; --shadow:0 6px 28px rgba(0,0,0,.3)}
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",system-ui,sans-serif;line-height:1.8;font-size:16px}
+a{color:var(--teal)}
+button{font-family:inherit}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 64px}
+@media(max-width:640px){.wrap{padding:0 16px 48px}}
+
+/* hero */
+.hero{padding:42px 0 8px}
+.eyebrow{font-size:13px;letter-spacing:.14em;color:var(--teal);font-weight:700}
+h1{font-size:46px;line-height:1.12;margin:14px 0 16px;font-weight:900;letter-spacing:.01em}
+@media(max-width:640px){h1{font-size:34px}}
+h1 em{font-style:normal;color:var(--teal)}
+.lede{font-size:18px;line-height:1.85;color:#2e3531;max-width:680px}
+@media(prefers-color-scheme:dark){.lede{color:#d8d5c8}}
+.lede strong{color:var(--ink)}
+.pain{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:24px;box-shadow:var(--shadow)}
+.pain h3{margin:0 0 12px;font-size:16px}
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 20px}
+@media(max-width:640px){.pain-grid{grid-template-columns:1fr}}
+.pain-grid div{font-size:15px;padding-left:18px;position:relative;color:var(--muted)}
+.pain-grid div::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-radius:50%;background:var(--warm)}
+.pain p{margin:14px 0 0;font-size:15px;border-top:1px dashed var(--line);padding-top:14px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:28px -20px 0;padding:10px 20px}
+@media(max-width:640px){.nav{margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}}
+.nav-in{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13.5px;padding:8px 13px;border:1px solid var(--line);border-radius:999px;background:var(--paper);min-height:38px;display:inline-flex;align-items:center}
+.nav a b{color:var(--teal);margin-right:4px}
+
+/* map */
+.map{margin:36px 0 8px;background:var(--teal);color:#fff;border-radius:18px;padding:26px 22px;overflow:hidden}
+@media(prefers-color-scheme:dark){.map{background:#1e3a33;color:#eaf5f0}}
+.map h2{margin:0;font-size:22px;line-height:1.3}
+.map p{margin:8px 0 0;opacity:.88;font-size:14.5px;line-height:1.7;max-width:640px}
+.map-flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;align-items:center}
+.map-flow a{color:#fff;text-decoration:none}
+.mword{width:58px;height:58px;border-radius:50%;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);display:grid;place-items:center;font-size:24px;font-weight:900}
+.mword small{display:block;font-size:10px;font-weight:400;opacity:.85;margin-top:1px;line-height:1}
+.mword-wrap{display:flex;flex-direction:column;align-items:center;gap:5px}
+.mword-wrap span{font-size:11px;opacity:.85;white-space:nowrap}
+.arrow{opacity:.5;font-size:16px}
+.map-acts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+@media(max-width:640px){.map-acts{grid-template-columns:1fr}}
+.map-acts div{background:rgba(255,255,255,.1);border-radius:10px;padding:12px 14px;font-size:13.5px;line-height:1.65}
+.map-acts b{display:block;font-size:13px;margin-bottom:2px}
+
+/* sections */
+section{margin:52px 0 0;scroll-margin-top:76px}
+.act-label{font-size:12px;letter-spacing:.14em;color:var(--warm);font-weight:800;margin-bottom:8px}
+.sec-top{display:flex;gap:18px;align-items:flex-start}
+.bigchar{flex:0 0 72px;width:72px;height:72px;border-radius:18px;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;font-size:38px;font-weight:900;color:var(--teal);box-shadow:var(--shadow)}
+@media(max-width:640px){.bigchar{flex-basis:60px;width:60px;height:60px;font-size:32px;border-radius:14px}}
+.sec-top h2{margin:2px 0 4px;font-size:27px;line-height:1.25}
+@media(max-width:640px){.sec-top h2{font-size:23px}}
+.sec-top p{margin:0;color:var(--muted);font-size:15px}
+.one-line{margin:18px 0 0;background:var(--teal-light);border-radius:12px;padding:16px 18px;font-size:17px;line-height:1.75;font-weight:700}
+.one-line span{color:var(--teal)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-top:14px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 8px;font-size:16px}
+.card p{margin:8px 0;font-size:15.5px}
+.card p:first-of-type{margin-top:0}
+.muted{color:var(--muted);font-size:14.5px}
+.example{background:var(--warm-bg);border-radius:12px;padding:16px 18px;margin-top:14px;font-size:15px}
+.example b{color:var(--warm)}
+.practice{display:flex;gap:14px;margin-top:14px;background:var(--paper);border:1px dashed color-mix(in srgb,var(--teal) 40%,var(--line));border-radius:12px;padding:16px 18px}
+.practice-icon{flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px}
+@media(prefers-color-scheme:dark){.practice-icon{color:#101613}}
+.practice p{margin:0;font-size:15px}
+.practice b{display:block;font-size:13px;color:var(--teal);letter-spacing:.06em;margin-bottom:2px}
+blockquote{margin:14px 0 0;padding:12px 16px;border-left:3px solid var(--teal);background:var(--paper);font-size:15px;line-height:1.85;color:var(--muted);border-radius:0 10px 10px 0}
+blockquote b{color:var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+@media(max-width:640px){.grid3{grid-template-columns:1fr}}
+.wuyun{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:12px}
+.wuyun .mini{background:var(--bg)}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.mini h4{margin:0 0 6px;font-size:15px}
+.mini p{margin:0;font-size:14.5px;color:var(--muted)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:14px}
+@media(max-width:640px){.vs{grid-template-columns:1fr}}
+.vs div{padding:16px 18px;background:var(--card)}
+.vs div:first-child{background:var(--rose-bg)}
+.vs h4{margin:0 0 6px;font-size:15px}
+.vs p{margin:0;font-size:14.5px;color:var(--muted)}
+
+/* diagram */
+.diagram{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;margin-top:14px;text-align:center}
+.diagram p{font-size:14px;color:var(--muted);margin:10px 0 0;text-align:left}
+
+/* wudao ladder */
+.dao-ladder{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:16px;align-items:end}
+@media(max-width:640px){.dao-ladder{grid-template-columns:1fr;align-items:stretch}}
+.dao-step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 14px;position:relative}
+.dao-step::before{content:attr(data-step);position:absolute;top:10px;right:12px;font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--warm)}
+.dao-step h4{margin:0 0 4px;font-size:19px;color:var(--teal)}
+.dao-step h4 small{font-size:12px;color:var(--warm);font-weight:700;margin-left:4px}
+.dao-step p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.7}
+.dao-step.s1{margin-bottom:0}.dao-step.s2{margin-bottom:0}.dao-step.s3{border-color:color-mix(in srgb,var(--teal) 35%,var(--line));background:var(--teal-light)}
+.dao-step.s5{background:var(--teal);border-color:var(--teal)}
+.dao-step.s5 h4{color:#fff}.dao-step.s5 h4 small{color:#f3d9a4}.dao-step.s5 p{color:rgba(255,255,255,.88)}
+@media(prefers-color-scheme:dark){.dao-step.s5 h4{color:#eaf5f0}}
+.dao-detail{display:grid;grid-template-columns:1fr;gap:0;margin-top:14px;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.dao-row{display:grid;grid-template-columns:92px 1fr 1fr;gap:0;background:var(--card)}
+@media(max-width:640px){.dao-row{grid-template-columns:1fr}}
+.dao-row+.dao-row{border-top:1px solid var(--line)}
+.dao-row>div{padding:15px 17px}
+.dao-row .dao-name{font-weight:900;font-size:17px;color:var(--teal);background:var(--paper);display:flex;flex-direction:column;justify-content:center}
+.dao-row .dao-name span{font-size:12px;color:var(--warm);font-weight:700;margin-top:2px}
+.dao-row p{margin:0;font-size:14.5px}
+.dao-row p.muted{font-size:14px}
+@media(max-width:640px){.dao-row .dao-name{flex-direction:row;gap:8px;align-items:baseline}.dao-row>div{padding:12px 16px}}
+
+/* closing */
+.closing{margin:56px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:28px 24px;box-shadow:var(--shadow)}
+.closing h2{margin:0 0 10px;font-size:24px;line-height:1.35}
+.closing p{font-size:16px}
+.nine-recap{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.nine-recap span{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 13px;font-size:13.5px}
+.nine-recap b{color:var(--teal)}
+details{margin-top:22px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:0 18px}
+summary{padding:14px 0;cursor:pointer;font-weight:700;font-size:14.5px;min-height:44px;display:flex;align-items:center}
+details p,details li{font-size:13.5px;color:var(--muted)}
+footer{margin-top:36px;padding-top:18px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <div class="eyebrow">中华文化经典 · 共读与精讲 — 第一讲《心经》大众版</div>
+  <h1>人这一生，<br>绕来绕去，<em>绕不过一个心。</em></h1>
+  <p class="lede">经典里讲的道理并不远。远的是说法太深，普通人听不懂，也用不上。这一页不堆经文，只做一件事：<strong>把“心”这件事，用过日子的话讲明白</strong>——讲给开店的、带团队的、养孩子的、正在熬一段难日子的人听。</p>
+
+  <div class="pain">
+    <h3>先说说人到底苦在哪儿</h3>
+    <div class="pain-grid">
+      <div>事情还没发生，心里已经演了十遍，最坏的结果想了个遍</div>
+      <div>一句话没说好，回家躺床上还在翻来覆去地想</div>
+      <div>对家里人没耐心，对外人又不敢发脾气，气都憋在自己身上</div>
+      <div>生意有起有落，心也跟着起起落落，一落就觉得全完了</div>
+      <div>道理听了不少，短视频刷了不少，真到事上，还是原来的反应</div>
+      <div>不是不努力，是心太累了，累到没力气好好说话、好好做事</div>
+    </div>
+    <p>这些苦，佛家不绕弯子，就一个字：<strong>心被境带走了。</strong>境一变，心就乱；人一句话，心就堵。下面九个字，就是把心一步一步带回来的路：<strong>心、情、观、照、觉、空、有、行、用。</strong>走这条路，还要认清组成一个人的五样东西——色、受、想、行、识；分清两颗心——本心和色心；记住心安顿下来的三个样子——净、静、镜；再分清功和德，最后落到每天都要管的三样：体力、精力、心力。而这条路走得有多深，从头到尾就五重：<strong>知道、见道、悟道、行道、证道</strong>——多数人卡在第一重，道理全懂，日子照旧。</p>
+  </div>
+</header>
+
+<nav class="nav" aria-label="九个字导航"><div class="nav-in">
+  <a href="#xin"><b>心</b>解烦恼</a><a href="#benxin"><b>本</b>本心色心</a><a href="#qing"><b>情</b>信号</a><a href="#guan"><b>观</b>回头看</a><a href="#zhao"><b>照</b>照破色心</a><a href="#wuyun"><b>蕴</b>五蕴</a><a href="#jue"><b>觉</b>醒一下</a><a href="#jing"><b>镜</b>净静镜</a><a href="#kong"><b>空</b>缘起性空</a><a href="#you"><b>有</b>真空妙有</a><a href="#xing"><b>行</b>时刻在作用</a><a href="#gongde"><b>德</b>功与德</a><a href="#yong"><b>用</b>起用</a><a href="#guanli"><b>管</b>三种管理</a><a href="#wudao"><b>道</b>五重次第</a>
+</div></nav>
+
+<!-- 全景图 -->
+<div class="map" aria-label="九个字全景">
+  <h2>九个字，一条路</h2>
+  <p>顺序不是随便排的。先认清烦恼从哪儿来，再学会怎么看，看清缘起性空，最后回到日子里起行、起用。像一部片子，分三幕。</p>
+  <div class="map-flow">
+    <div class="mword-wrap"><a href="#xin"><div class="mword">心</div></a></div><span class="arrow">→</span>
+    <div class="mword-wrap"><a href="#qing"><div class="mword">情</div></a></div><span class="arrow">→</span>
+    <div class="mword-wrap"><a href="#guan"><div class="mword">观</div></a></div><span class="arrow">→</span>
+    <div class="mword-wrap"><a href="#zhao"><div class="mword">照</div></a></div><span class="arrow">→</span>
+    <div class="mword-wrap"><a href="#jue"><div class="mword">觉</div></a></div><span class="arrow">→</span>
+    <div class="mword-wrap"><a href="#kong"><div class="mword">空</div></a></div><span class="arrow">→</span>
+    <div class="mword-wrap"><a href="#you"><div class="mword">有</div></a></div><span class="arrow">→</span>
+    <div class="mword-wrap"><a href="#xing"><div class="mword">行</div></a></div><span class="arrow">→</span>
+    <div class="mword-wrap"><a href="#yong"><div class="mword">用</div></a></div>
+  </div>
+  <div class="map-acts">
+    <div><b>第一幕 · 苦从哪儿来</b>心就是来解决烦恼的。烦恼压过智慧，人就乱；智慧升起来，烦恼就退了。</div>
+    <div><b>第二幕 · 学会看见</b>观、照、觉。以正见的心练觉照，像太阳出来一样，照破色心。</div>
+    <div><b>第三幕 · 空生万有，再起用</b>空不是没有，是缘起性空。正因为空，才生万有。再落到行和用——行是时刻在运作，用是把智慧用在事情上，收进每天的体力、精力、心力。</div>
+  </div>
+</div>
+
+<!-- 1 心 -->
+<section id="xin">
+  <div class="act-label">第一幕 · 苦从哪儿来</div>
+  <div class="sec-top"><div class="bigchar">心</div><div><h2>心，是来解决烦恼的</h2><p>不是心脏，也不是脑子里转的念头——讲心，就是讲怎么对治烦恼</p></div></div>
+  <div class="one-line">一句话翻译：<span>学心，不是学一个概念，是解决你的烦恼问题。烦恼和智慧天天在心里交手，谁强，谁做主。</span></div>
+  <div class="card">
+    <p>为什么人会有烦恼？说到底一句话：<strong>那一刻，烦恼战胜了你此刻的智慧。</strong>不是你没有智慧，是那一下，智慧没升起来，压不住它。火上来了，话就冲出去了；怕上来了，人就先乱了；贪上来了，分寸就没了。</p>
+    <p>反过来也一样：<strong>智慧升起来，烦恼是不是就没有了？</strong>就像屋里灯一开，黑就退了，不是你把黑赶走的，是光来了，它自己待不住。人对治不了烦恼，不怪命不好，多半是智慧还不够——不够，所以对治不了烦恼，也对治不了自己的内心。一遇事，还是被情绪、被旧习惯推着走。</p>
+    <p>所以这一页后面讲的观、照、觉、空，全是在做一件事：<strong>把智慧养起来、练出来。</strong>智慧够了，烦恼不用赶，自己就小了。</p>
+    <p>同样一件事，心定的时候是“想办法”，心乱的时候是“完了”。店还是那家店，人还是那些人，差的是心。</p>
+    <p>《金刚经》里有句话，翻成过日子的话就是：<strong>过去的事抓不住，未来的事定不住，眼下这一刻也留不住。</strong>人大部分的累，就累在想抓住。昨天那句伤人的话，已经过去了，还在心里放；明天还没来的事，已经先怕上了。</p>
+    <div class="example"><b>生活里看：</b>顾客一句差评，有人看完改服务，有人看完一晚上睡不着，第二天对员工也没好脸色。一句差评是小事，心被它牵着走，才是大事。</div>
+    <blockquote>经文原话备查：《金刚经》“过去心不可得，现在心不可得，未来心不可得。”讲的不是没有心，是<strong>心抓不住，别在抓不住的东西上耗自己</strong>。</blockquote>
+  </div>
+  <div id="benxin" style="scroll-margin-top:76px">
+    <div class="vs">
+      <div><h4>色心 · 被外境牵着走的心</h4><p>眼睛看见什么，心就跟着跑：见好处想占，见美色心动，听一句奉承就飘，碰一点损失就慌。这颗心被外面的色、声、名、利牵着，今天热、明天冷，自己做不了主。人的累，多半累在这儿。</p></div>
+      <div><h4>本心 · 人本来的那颗心</h4><p>人安静下来时，本来就有的那颗心：不贪、不躁，能体谅人，遇事知道轻重。它没有丢，只是被色心盖住了。这一页九个字做的事，就是把盖子一层层揭开，让本心出来当家。</p></div>
+    </div>
+    <p class="muted" style="margin-top:10px">所以修心不是往外再求一颗新心，是把本心找回来。本心醒过来做主，能观、能照、能应事，又不被事拴住——这颗心，后面就叫它<strong>觉照心</strong>。</p>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>心里堵的时候，先问自己一句：我现在抓着的，是已经过去的事，还是还没来的事？分清了，气先消一半。</p></div>
+</section>
+
+<!-- 2 情 -->
+<section id="qing">
+  <div class="sec-top"><div class="bigchar">情</div><div><h2>情，不是毛病，是信号</h2><p>喜怒哀乐都有来处，压住和放纵都不对</p></div></div>
+  <div class="one-line">一句话翻译：<span>情绪不是来捣乱的，是来报信的。先听它说什么，别急着赶它走，也别被它牵着走。</span></div>
+  <div class="card">
+    <p>很多人学了点道理，就觉得“有情绪就是修养不够”，硬压。压久了，要么身体出问题，要么在家里一次爆出来。还有一种是反过来，情绪一来就跟着跑，话说绝了，事做绝了，过后又后悔。</p>
+    <p>情要先认：<strong>怒，多半是觉得自己不被尊重；怕，多半是怕失去；委屈，多半是付出没被看见。</strong>认得出信号，才知道真正要解决的是什么事，而不是跟情绪本身打架。</p>
+    <div class="example"><b>生活里看：</b>员工做错一件事，老板火一下就上来了。火背后常常不是这一件事，是“说了多少遍了，怎么还这样”的累。把累说出来，比把火发出来，管用得多。</div>
+  </div>
+  <div class="vs">
+    <div><h4>压住</h4><p>脸上没事，心里记账。账越记越多，总有一天连本带利一起算。</p></div>
+    <div><h4>看懂</h4><p>情绪来了，先认它是什么、从哪儿来，再决定怎么说、怎么做。情还在，人不被它牵着走。</p></div>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>下一次火上来，先在心里给它起个名字：这是怒，这是怕，这是委屈。叫得出名字，就已经醒了一半。</p></div>
+</section>
+
+<!-- 3 观 -->
+<section id="guan">
+  <div class="act-label">第二幕 · 学会看见</div>
+  <div class="sec-top"><div class="bigchar">观</div><div><h2>观，是回头看自己</h2><p>不是看别人对不对，是看自己怎么了</p></div></div>
+  <div class="one-line">一句话翻译：<span>观，就是把一直向外看的眼睛，转回来，看一看自己此刻的心。</span></div>
+  <div class="card">
+    <p>《心经》第一个名字叫“观自在”。这位菩萨为什么自在？通俗地讲，就一条：<strong>她能观照自己，不被自己的念头和情绪推着走，所以自在。</strong>观世音、观自在是同一位，玄奘译作观自在，鸠摩罗什译作观世音。名字里就藏着方法——先观自己，才谈得上自在。</p>
+    <p>人平常的“看”，全是向外的：看别人脸色，看行情，看谁对谁错。观是反过来：这件事里，我的心动了没有？动在哪儿？是我真受了委屈，还是我的面子受了委屈？</p>
+    <div class="example"><b>生活里看：</b>开会时有人当面提意见，第一反应是反驳。观的人会先停一下：我是觉得他说得不对，还是觉得当着这么多人，我下不来台？看清这一层，话就不会说错。</div>
+    <blockquote>讲人物先讲来龙去脉：观自在菩萨在本地早已成佛，号正法明如来，现在以菩萨身寻声救苦，是西方三圣之一，道场在浙江普陀山。但她不只住在普陀山——<strong>以大悲心为道场，哪里有苦，哪里就有回应。</strong></blockquote>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>每天留三分钟，不看手机，就回想今天哪一刻心最乱。只回想，不评判自己。能回头看，就是观的开始。</p></div>
+</section>
+
+<!-- 4 照 -->
+<section id="zhao">
+  <div class="sec-top"><div class="bigchar">照</div><div><h2>照，就是太阳出来了</h2><p>此心光明，就是本心——照破一切色心</p></div></div>
+  <div class="one-line">一句话翻译：<span>你看太阳是怎么照的：不挑、不赶、不费力，光一到，黑自己就退了。照，就是让本心的光这样照着自己——照见，也照破。</span></div>
+  <div class="card">
+    <p>讲照，先看太阳。太阳不跟黑夜打架，它一出来，黑夜就没有了。人的本心也一样，本来就是光明的。<strong>此心光明，就是本心。</strong>每个人的心里，都有一个太阳。不是外面求来的，是本来就在那儿。云会飘过来，贪、怒、怕、旧习惯也会一阵一阵地来——可云本来就是变化的，来就会走，你不用管云，更不用去磨云。你只管安住在太阳本身，云自己会变、会飘走。</p>
+    <p>所以照的功夫，不是用力去想明白，是<strong>以正见的心，磨练自己的觉照功夫</strong>：看法对了，心正了，再让这份觉照天天照着自己。照什么？<strong>照破一切色心</strong>——就是前面说的那颗被外境牵着走的心。见好处就贪、听奉承就飘、遇损失就慌，那都是色心在做主。光照到了，就看清了：哦，这是色心，不是本心。看清的那一刻，它就做不了主了。</p>
+    <p>照，也是如实地看。事情是什么样，就看成什么样，不放大，不缩小，不自己加戏。</p>
+    <p>《心经》说“照见五蕴皆空”。五蕴听着深，拆开就是构成一个人的五样东西：身体、感受、想法、冲动、认识。照见它们，说人话就是：<strong>看清自己的身体会变、感受会变、想法会变，没有一样是定死的、抓得住的。</strong></p>
+    <p>人看事情最容易加戏。一句“再说吧”，能听成“他对我有意见”；一次业绩下滑，能想成“这行干不下去了”。照的功夫，就是把事实和想象分开：事实只有一句“再说吧”，后面那一大串，是自己加的。</p>
+    <div class="diagram" style="text-align:left">
+      <svg viewBox="0 0 560 120" width="100%" role="img" aria-label="事实与加戏的对照图" style="max-width:560px;display:block;margin:0 auto">
+        <rect x="10" y="30" width="150" height="60" rx="10" fill="#e8f1ed" stroke="#1d5c4e"/>
+        <text x="85" y="58" text-anchor="middle" font-size="14" font-weight="700" fill="#1d5c4e">事实</text>
+        <text x="85" y="78" text-anchor="middle" font-size="12" fill="#6f7772">他说：再说吧</text>
+        <text x="185" y="66" font-size="18" fill="#b7792b">→ 加戏 →</text>
+        <rect x="300" y="14" width="250" height="92" rx="10" fill="#fcf0ec" stroke="#a63d2e" stroke-dasharray="5 4"/>
+        <text x="425" y="42" text-anchor="middle" font-size="14" font-weight="700" fill="#a63d2e">自己脑补的一大串</text>
+        <text x="425" y="64" text-anchor="middle" font-size="12" fill="#6f7772">他对我有意见 · 他要走了</text>
+        <text x="425" y="84" text-anchor="middle" font-size="12" fill="#6f7772">是不是我哪里做错了……</text>
+      </svg>
+      <p>照见，就是只认左边那一格。右边那一格不是事实，是心在演戏。戏停了，事就小了。</p>
+    </div>
+  </div>
+  <div class="card" id="wuyun" style="scroll-margin-top:76px">
+    <h3>把“五蕴”拆开看：一个人到底由什么组成</h3>
+    <p class="muted" style="margin-top:0">《心经》说“照见五蕴皆空”。五蕴就是组成一个人的五样东西。一样一样看，全在变，全抓不住——这就是“皆空”落到人身上的样子。</p>
+    <div class="wuyun">
+      <div class="mini"><h4>色 · 身体</h4><p>看得见、摸得着的一切：自己的身体，还有桌椅、饭菜、手机。身体天天在变，累了就得歇——后面讲的体力管理，管的就是这一蕴。</p></div>
+      <div class="mini"><h4>受 · 感受</h4><p>身体和心接到的信号：舒服、难受、不痛不痒。感受来得快、去得也快，别把一时的难受，当成一辈子的事。</p></div>
+      <div class="mini"><h4>想 · 想法</h4><p>脑子给事情贴标签、编故事。“他那句话是冲我来的”，多半是想在加戏。照的功夫，就是先把这一蕴看住。</p></div>
+      <div class="mini"><h4>行 · 冲动</h4><p>心里那股要动起来的劲：想发火、想花钱、想证明自己。冲动不是命令，先停三秒，它就弱一半。</p></div>
+      <div class="mini"><h4>识 · 认识</h4><p>最后定下来的判断和成见。识里装着旧经验，帮人也误人：拿三年前的眼光看今天的人，问题就出在这一蕴。</p></div>
+    </div>
+    <p>人难受的时候，顺着五蕴查一遍就清楚了：是身体累了（色），是感受堵了（受），是自己想多了（想），是冲动顶着（行），还是老眼光在作怪（识）。找准是哪一蕴在闹，才知道往哪儿下手。</p>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>烦一件事的时候，把它写成两栏：左边只写发生了什么，右边写我猜了什么。只对左边的事实想办法。</p></div>
+  <div class="card" id="juzu" style="scroll-margin-top:76px">
+    <h3>有人问：老师，你说本自具足，怎么我觉得自己什么都没有？</h3>
+    <p>这问题问得实在，得说清楚。<strong>本自具足，具足的就是那颗太阳本身。</strong>此心光明就是本心——宇宙万事万物能通的智慧，你心里那份光明，本来就有，一点没少。这叫具足。</p>
+    <p>那为什么觉得自己什么都没有？因为人的眼睛，老盯着云看。烦恼就是云：一阵怒、一阵怕、一阵贪，飘过来，人就觉得天黑了，觉得自己啥也没有。可你想想，<strong>云本来就是变化的</strong>——它自己会聚、会散、会飘走，从来没有一片云是定住不动的。太阳什么时候因为有云，就不是太阳了？没有。云再怎么飘，太阳一直在那儿照着，一刻没停。</p>
+    <p>所以这里有个最要紧的转弯：<strong>不要去管云。</strong>云不是磨掉的，你越盯着烦恼、跟烦恼较劲，心就越跟着云跑。修行做的事，是转过来——<strong>时刻安住在本心上，安住在正见上，安住在觉照上，安住在太阳本身。</strong>人安住在太阳这边，云自然变化、自然飘走，甚至被光照破。你回头再看才明白：光明不是后来修出来的，是一直都在；智慧不是没有，是你安住下来，它自己就起用了。这，就是本自具足。</p>
+    <div class="example"><b>生活里看：</b>阴天的时候，没人会跑到天上去擦云。过一阵，风来了，云自己就散了，天还是那个天。心里也一样：烦事临头，先别急着跟情绪死磕，先把心安回正见上——这事的事实是什么？我该做的下一步是什么？心一安住，情绪那片云，自己就飘过去了。</div>
+  </div>
+</section>
+
+<!-- 5 觉 -->
+<section id="jue">
+  <div class="sec-top"><div class="bigchar">觉</div><div><h2>觉，是事上能醒一下</h2><p>不是懂多少道理，是那一刻回得过神</p></div></div>
+  <div class="one-line">一句话翻译：<span>觉悟听着大，落到生活里很小：就是情绪冲上来的那几秒，人能醒一下，不把话说绝、不把事做绝。</span></div>
+  <div class="card">
+    <p>有的人道理讲得头头是道，一遇事全忘。这不叫觉，叫知道。觉和知道差在哪儿？<strong>知道在脑子里，觉在事上。</strong>孩子顶嘴的那一刻，能先停三秒再开口，这三秒就是觉。</p>
+    <p>觉不是一下子全醒，是醒的次数越来越多，醒得越来越快。以前一件事气三天，现在气半天，明年可能气十分钟就过去了。这就是进步，看得见，量得出。</p>
+    <div class="example"><b>生活里看：</b>带团队的人最知道，批评人时多问一句“你当时是怎么想的”，和直接开骂，带出来的人完全不一样。多问那一句之前停的那一下，就是觉在起作用。</div>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>给自己定一个提醒：手机响、车门关、水杯放下，任选一个动作当铃声。动作一出现，就深呼吸一次，提醒自己“人在这儿，心也在这儿”。</p></div>
+</section>
+
+<!-- 净 静 镜 · 觉照心 -->
+<section id="jing">
+  <div class="sec-top"><div class="bigchar">镜</div><div><h2>再补三个字：净、静、镜</h2><p>观、照、觉练下去，心慢慢就长成这个样子</p></div></div>
+  <div class="grid3">
+    <div class="mini"><h4>净 · 心里不留账</h4><p>不是把环境弄干净，是事过了就过了，不翻出来反复嚼。心里不存旧账，看人看事才不带颜色。</p></div>
+    <div class="mini"><h4>静 · 人安静，心不跑</h4><p>不是没声音、不说话。菜市场里也能静。静是外面再吵，心里那根弦不跟着乱颤。先静得下来，才照得清楚。</p></div>
+    <div class="mini"><h4>镜 · 照见，但不留影</h4><p>镜子什么都照得清清楚楚，可东西一走，镜子里不留影子。心也一样：事来，看清、应对；事走，放下、不留。喜怒哀乐都照过，不往心里存。</p></div>
+  </div>
+  <div class="one-line">这三样合起来，就是一颗<span>觉照心</span>：观是回头，照是看清，觉是醒来。它不是另外求来的心，就是本心在干活——能觉、能照、能应事，又不被事拴住。</div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>今天有一件烦心事处理完，在心里说一句“过了”，就像镜子放下影子，不带进下一件事、不带回家。</p></div>
+</section>
+
+<!-- 6 空 -->
+<section id="kong">
+  <div class="act-label">第三幕 · 空生万有</div>
+  <div class="sec-top"><div class="bigchar">空</div><div><h2>空，是缘起性空</h2><p>最容易被误解的一个字，先说清不是什么</p></div></div>
+  <div class="one-line">一句话翻译：<span>空，不是没有，不是躺平。空是缘起性空：没有一样东西是自己定死、单独存在的，全是条件凑齐了才有的。正因为没有定死，才会变，才能生出万有。</span></div>
+  <div class="vs">
+    <div><h4>误解的空</h4><p>学了空就没欲望、没追求，不干事业了，不做销售了，跑去念经磕头。这是对经典最大的误解之一。把空当成无，把放下当成放弃，是人的理解出了问题，不是经典的问题。</p></div>
+    <div><h4>真正的空</h4><p>水没有固定的形状，才流得成河、润得了万物。万事万物没有定死的自性，全靠缘起——正因为空，才生万有。空不是消失，是生机。</p></div>
+  </div>
+  <div class="card">
+    <p>《心经》说“色即是空，空即是色”，说人话就是：<strong>眼前的东西是实实在在的，同时它又一直在变，两句话同时成立。</strong>身体是真的，但它天天在变；生意是真的，但行情天天在变；关系是真的，但人心天天在变。认下“会变”这一条，很多执拗自己就松了。</p>
+    <p>空为什么能生有？把“缘起性空”五个字拆开就懂了。一朵花，不是花自己凭空长出来的，是种子、土、水、阳光、季节，条件凑齐了，它才有。条件，就是缘；条件凑齐了才生起，叫缘起；它没有一个定死不变的自己，叫性空。<strong>正因为性空、不定死，条件一变，它就能变、就能生、就能长。</strong>要是一样东西定死了、谁也动不了，它反而什么都生不出来。所以讲<strong>空生万有</strong>，这个“生”不是无中生有，是缘起而生——条件凑齐，万有就生起；空不是有的对头，空是有能生出来的根。</p>
+    <div class="example"><b>生活里看：</b>一家店今年生意不好。把“不好”当成定局的人，开始摆烂；知道会变的人，去改产品、改服务、改打法。空讲到底，是给人留一条活路，不是让人出世。</div>
+    <blockquote>经文原话备查：《心经》“是诸法空相，不生不灭，不垢不净，不增不减。”说的是<strong>事物的本性没有定死的自性</strong>，不是说世间什么都不存在。</blockquote>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>遇到一件“完了”的事，在心里把句子改完：不是“完了”，是“现在这样，后面会变，我先做能做的那一步”。</p></div>
+</section>
+
+<!-- 7 有 -->
+<section id="you">
+  <div class="sec-top"><div class="bigchar">有</div><div><h2>有，是真空妙有的有</h2><p>不是“有没有”的有——先把这个有讲对，空才没白讲</p></div></div>
+  <div class="one-line">一句话翻译：<span>这里的有，不是桌子上有、口袋里有没有那个有，也不是“空了才能装得下”那个有。是真空妙有：正因为空，万事万物才能缘起、才能生长、才能起用——这个生生不息的有，才叫妙有。</span></div>
+  <div class="card">
+    <p>很多人一听空，就怕：空完了，是不是啥都没有了？恰恰反了。<strong>空讲的不是消灭有，空讲的正是有从哪儿来。</strong>东西要是有个定死的自己、谁也动不了、变不了，那它就只能是它自己，什么也生不出来。偏偏万事万物都没有定死的自己，全靠条件凑合着生起——种子遇上土和水，就有芽；芽遇上阳光和季节，就有花；花落了，又有果。所以说<strong>真空妙有</strong>：空是真的空，有也是真的有，而且这个有妙就妙在，它活、它变、它生生不息。</p>
+    <p>落到人身上也一样。心里要是塞满了定死的成见——“他就是那样的人”“我就是干不了这个”“这事没救了”——新的东西一点进不来，路全堵死。心一空，成见松了，人反而能学、能改、能翻盘：新想法有了，新做法有了，跟家里人、跟顾客的关系也能重新长出来。<strong>不是空完了去装东西，是空本身就在生东西。</strong></p>
+    <div class="grid2">
+      <div class="mini"><h4>有没有的有</h4><p>眼睛看得见、数得清的那种有：有钱没钱、有人没人。有就高兴，没就慌，全被它牵着走。</p></div>
+      <div class="mini"><h4>真空妙有的有</h4><p>条件在，它就生；条件变，它就变。看的是生机，不是存货。所以不怕失去一时的有，因为知道缘到了，还能再有。</p></div>
+    </div>
+    <div class="example"><b>生活里看：</b>一家店今年没生意。只看“有没有”的人，盯着空荡荡的店面发愁；懂妙有的人看条件：产品、服务、打法、人心，哪个条件变一变，局就能动。条件一动，新生意就生出来了——这就是空生万有落到做事上。</div>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>遇到一件“没了”的事，别急着说没了，先列条件：这件事靠哪几样条件撑着？哪一样是我今天能动的？动一样，局就开始变。</p></div>
+</section>
+
+<!-- 8 行 -->
+<section id="xing">
+  <div class="act-label">落地 · 回到日子里</div>
+  <div class="sec-top"><div class="bigchar">行</div><div><h2>行，是时刻在运作、在作用</h2><p>心一刻没停过——理可顿悟，事须践行，要在事上磨练心</p></div></div>
+  <div class="one-line">一句话翻译：<span>行有两个意思合在一起：一是你的心时时刻刻在运作、在起作用，一念接一念，从没停过；二是明白不算数，得在事上做出来、练出来。</span></div>
+  <div class="card">
+    <p>先说第一个意思。五蕴里的“行”，就是心里那股不停的劲：念头在转，情绪在动，习惯在推着你说话做事——它时刻在运作，时刻在作用。你不修它，它也照样在行，只不过行的是旧习惯：该急还急，该怨还怨。所以修行不是让心停下来，是<strong>让这份时刻在运作的力量，转到正见上来</strong>。</p>
+    <p>再说第二个意思，这里有句老话要记牢：<strong>理可顿悟，事须践行。</strong>道理可以一下子听懂——听懂那一刻是真的懂了。可懂了不等于做到了。事上的功夫没有捷径，只能一件事一件事地练：<strong>要在事上磨练心。</strong>顺境里看不出功夫，难事、烦事、得罪人的事临头，还稳得住、还正得住，那才是练出来的。离开事去练心，练的是假心；心，就是在事上磨出来的。</p>
+    <p>《心经》的主人公叫“观自在菩萨，行深般若波罗蜜多时”——注意这个“行”字。她不是想明白的，是<strong>行得深了，才照见的</strong>。顺序别弄反：不是全懂了才开始做，是边做边懂，越做越懂。</p>
+    <p>行不用大。说话慢半拍，是行；火上来先停三秒，是行；每天三分钟回头看看自己，是行；对顾客多问一句、多记一笔，是行。大道理救不了人，小动作重复一千遍，能。</p>
+    <div class="example"><b>生活里看：</b>带员工也是这样。光讲服务理念没用，把一句问候、一个动作练成习惯，门店的气质就变了。修行和做店，一个道理：都是过程做到位，结果才稳定。</div>
+  </div>
+  <div class="card" id="gongde" style="scroll-margin-top:76px">
+    <h3>行到深处，要分清：什么是功，什么是德</h3>
+    <div class="grid2" style="margin-top:10px">
+      <div class="mini"><h4>功 · 做出来的</h4><p>实实在在做成的事、练出的本事：帮门店做成一场活动，带出一个徒弟，解决一个老大难。功在事上，看得见，量得出。</p></div>
+      <div class="mini"><h4>德 · 存下来的</h4><p>做事时心里的分寸和厚道：不亏人，不占便宜，答应的事做到，别人难处时拉一把。德在心上，看不见，但人人心里有数。</p></div>
+    </div>
+    <p>老话把“功德”两个字连在一起，是有道理的：<strong>光有功、没有德，事做得越大，人走得越险；光有德、没有功，好心也办不成事。</strong>做事练功，做人养德，两条腿走路——这才是“行”的完整意思：不但要做出来，还要做得正。</p>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>九个字里只挑一个最戳自己的，定一个最小动作，连续做七天。比如“照”：每天睡前写一栏事实、一栏猜测。七天后再换下一个。</p></div>
+</section>
+
+<!-- 9 用 -->
+<section id="yong">
+  <div class="sec-top"><div class="bigchar">用</div><div><h2>用，就是起用</h2><p>智慧不是供着的，是拿出来用的——用在自己身上，用在事情上</p></div></div>
+  <div class="one-line">一句话翻译：<span>用，就是起用。体悟到了，还得让它动起来：先用在自己身上——自己的烦恼自己对治；再用在事情上——把智慧落进家里、店里、带人做事里。起不了用，懂得再多也只是知道。</span></div>
+  <div class="grid2">
+    <div class="mini"><h4>用在家里</h4><p>少一句顶撞，多一句体谅。家人不是对手，不用赢他们。心稳了，家里的气就顺了。</p></div>
+    <div class="mini"><h4>用在带人上</h4><p>先观自己的火，再开口管人。管人先管心，这句话对老板、对老师、对父母都成立。</p></div>
+    <div class="mini"><h4>用在做事上</h4><p>行情变、顾客变、对手变，都认。认了“会变”，就不在旧打法上死磕，路反而多起来。</p></div>
+    <div class="mini"><h4>用在低谷里</h4><p>低谷也是会变的。先把今天过好，把手边这一件小事做好，等风来。很多翻盘，都是熬出来的。</p></div>
+  </div>
+  <div class="card">
+    <p>学《心经》学明白的人是什么样？不是满嘴之乎者也，不是只会上香磕头。是<strong>遇事不慌，说话有分寸，对人有体谅，做事有定力</strong>。事业照做，销售照做，日子照过，只是心里多了一根定海神针。</p>
+    <p class="muted">回到经典，就是回家。回到八千年文明的怀抱里，人就有根，心就不慌，精神就不在外面流浪。学了能用在自己身上、用在家里、用在事业上，这个学，才没白学。</p>
+  </div>
+</section>
+
+<!-- 三种管理 -->
+<section id="guanli">
+  <div class="act-label">收成日常 · 三种管理</div>
+  <div class="sec-top"><div class="bigchar">管</div><div><h2>落到每天：管好体力、精力、心力</h2><p>九个字不是听完就算，是变成每天的管理</p></div></div>
+  <div class="one-line">一句话翻译：<span>人过日子就靠三样东西：身体的电量、注意力的去向、心扛事的本事。体力、精力、心力，三样都管好，日子才稳。</span></div>
+  <div class="grid3">
+    <div class="mini"><h4>体力管理 · 身体的电量</h4><p>睡够、吃好、动一动，别长期透支。身体是底盘，底盘垮了，心再明白也使不上劲。这管的是五蕴里的“色”。</p></div>
+    <div class="mini"><h4>精力管理 · 注意力往哪儿放</h4><p>一天的注意力就这么多。刷手机、生闷气、一件小事反复想，都是在漏电。把精力留给正事和家人，就是把电用在刀刃上。</p></div>
+    <div class="mini"><h4>心力管理 · 心扛不扛得住事</h4><p>同一件事，有人垮了，有人稳住，差的就是心力。前面九个字——观、照、觉、空——练的全是心力。这也是五蕴里受、想、行、识四蕴的安顿。</p></div>
+  </div>
+  <div class="card">
+    <p>三样是一条链子：<strong>体力是底盘，精力是方向，心力是司机。</strong>底盘坏了走不动，方向错了白费油，司机慌了要出事。只补体力不管心，人还是慌；只谈心力不睡觉，道理再好也撑不住。</p>
+    <div class="example"><b>生活里看：</b>带店的人最有体会：连轴转半个月，先垮的往往不是业务，是人——睡不好（体力漏了），看谁都不顺眼（精力散了），一句话就炸（心力空了）。三样一起管，才叫会过日子。</div>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>睡前问自己三句：身体今天透支没有？精力都漏在哪儿了？心，今天稳不稳？问完，明天就知道先改哪一样。</p></div>
+</section>
+
+<!-- 五重次第：知道 见道 悟道 行道 证道 -->
+<section id="wudao">
+  <div class="act-label">这条路走多深 · 五重次第</div>
+  <div class="sec-top"><div class="bigchar">道</div><div><h2>知道、见道、悟道、行道、证道</h2><p>九个字是方法，这五个词是深度——同一个人学经典，一辈子就走这五重</p></div></div>
+  <div class="one-line">一句话翻译：<span>知道是耳朵听过，见道是眼睛见过，悟道是心里通了，行道是脚下在走，证道是整个人活成了。差一重，差很远。</span></div>
+
+  <div class="dao-ladder" role="img" aria-label="五重次第阶梯：知道、见道、悟道、行道、证道，一重比一重深">
+    <div class="dao-step s1" data-step="第一重"><h4>知道<small>在耳朵</small></h4><p>听过、看过、能说出来。道理存在脑子里。</p></div>
+    <div class="dao-step s2" data-step="第二重"><h4>见道<small>在眼睛</small></h4><p>在自己身上真看见了，不再只是听说。</p></div>
+    <div class="dao-step s3" data-step="第三重"><h4>悟道<small>在心里</small></h4><p>散的道理串成一条，心里一下子通了。</p></div>
+    <div class="dao-step" data-step="第四重"><h4>行道<small>在脚下</small></h4><p>悟到的拿去过日子，事上练，摔了再起。</p></div>
+    <div class="dao-step s5" data-step="第五重"><h4>证道<small>在整个人</small></h4><p>不用再提醒自己，自然就那么活着。</p></div>
+  </div>
+
+  <div class="dao-detail">
+    <div class="dao-row">
+      <div class="dao-name">知道<span>听来的</span></div>
+      <p>听课、看书、刷视频，道理都懂，也能讲给别人听。<strong>这一重的人最多，卡住的人也最多</strong>——“道理全懂，就是过不好这一生”，说的就是只停在知道。</p>
+      <p class="muted">怎么验：合上书，遇上事，还是原来的脾气、原来的反应。知道没进生活，就只是知识，多了还累。</p>
+    </div>
+    <div class="dao-row">
+      <div class="dao-name">见道<span>亲眼见的</span></div>
+      <p>不只是听人说，是<strong>在自己身上看见了</strong>：第一次发现，气不是别人给的，是自己抓着不放；苦不是事情给的，是心被境带走了。前面讲的观和照，练的就是这个“见”。</p>
+      <p class="muted">怎么验：能当场认出自己的情绪从哪儿来，能把事实和自己加的戏分开。见过一次，就再也骗不了自己。</p>
+    </div>
+    <div class="dao-row">
+      <div class="dao-name">悟道<span>自己通的</span></div>
+      <p>见得多了，散着的道理忽然串成一条：原来心、情、观、照、空、有是一回事。悟不是背下来的，是<strong>自己想通的</strong>，所以谁也拿不走，忘了也还能再想起来。</p>
+      <p class="muted">怎么验：不用翻书、不用想词，碰到没见过的事，也能顺着这条理找到下手的地方。这就是前面说的“觉”再往深走一步。</p>
+    </div>
+    <div class="dao-row">
+      <div class="dao-name">行道<span>做出来的</span></div>
+      <p>悟了不算完，回到家里、店里、事上去做：说话慢半拍，火上来停三秒，答应的事做到。<strong>这一重最长，也最实在</strong>——前面讲的“行”和功、德，落的全是这一重。行道里有反复，做不到、又重来，都算数。</p>
+      <p class="muted">怎么验：不看他说什么，看他遇事怎么做、做多久。一年、三年还在做，才叫行道；一时兴起，不算。</p>
+    </div>
+    <div class="dao-row">
+      <div class="dao-name">证道<span>活出来的</span></div>
+      <p>走到这一重，不用再刻意提醒自己，心自然是稳的，话自然有分寸，事自然做得正。<strong>他不用讲道理，他活成的样子，本身就是证明</strong>——家里人、身边人看他，就知道这条路是真的、走得通。</p>
+      <p class="muted">怎么验：不是看一时，是看一贯；不是看顺境，是看低谷和大事临头时，人还稳不稳、还正不正。</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <p>把五重连起来看，就明白多数人的问题出在哪儿了：<strong>停在知道，跳过行道，直接羡慕证道。</strong>听的时候热血沸腾，回去三天就凉了，不是悟性差，是中间那几重一步没走。见道靠观和照，悟道靠把道理和自己的事对上，行道靠每天那几个小动作——这页前面九个字，其实就是一级一级往上走的台阶。</p>
+    <div class="example"><b>生活里看：</b>学游泳也是这个理。知道，是听教练讲完动作；见道，是第一次看清自己为什么呛水；悟道，是忽然明白换气和划水是一件事；行道，是天天下水练；证道，是不用想动作，人已经在水里自在了。学心，学做事，学带人，都是这一条路。</div>
+  </div>
+  <div class="vs">
+    <div><h4>只停在知道的人</h4><p>收藏了很多课，笔记记了几大本，道理张口就来。一遇事，还是急、还是怨、还是原来的活法。知识越积越多，心一点没轻。</p></div>
+    <div><h4>走到行道、证道的人</h4><p>话不多，也不显摆。遇事不慌，对人有体谅，做事有定力，低谷里也稳得住。他的日子，就是他学到的东西的样子。</p></div>
+  </div>
+  <div class="practice"><div class="practice-icon">练</div><p><b>今天就能练</b>拿自己最近学到的一句道理，诚实问一句：我这是知道，还是已经在行道了？如果只是知道，今天就给它配一个最小动作，做出来——这一步迈出去，才算往第二重走。</p></div>
+</section>
+
+<!-- 收束 -->
+<div class="closing">
+  <h2>最后收成一句话：心无挂碍</h2>
+  <p>《心经》讲到最后，落在“心无挂碍，无有恐怖，远离颠倒梦想”。翻成人话：<strong>不是心里什么都不挂着，是挂着，但不被拴住。</strong>该担的责担起来，该放的事放下去。心安住在本心和正见上，烦恼那片云自己会飘走；智慧起用了，事自然一件一件做得下去。</p>
+  <p>焦虑，多半是心在抓过去和未来。过去抓不回，未来抓不住，能过的只有眼下这一天。把眼下这一天过好，就是这九个字全部的落点。也不必急着问自己到了哪一重——知道、见道、悟道、行道、证道，不是一步跨过去的，是把今天这一小步走实，一重一重自然就深了。</p>
+  <div class="nine-recap">
+    <span><b>心</b> 解烦恼</span><span><b>情</b> 是信号</span><span><b>观</b> 回头看</span><span><b>照</b> 照破色心</span><span><b>觉</b> 醒一下</span><span><b>空</b> 缘起性空</span><span><b>有</b> 真空妙有</span><span><b>行</b> 时刻在作用 · 事上磨心</span><span><b>用</b> 起用在事上</span><span><b>蕴</b> 色受想行识</span><span><b>本</b> 本心做主</span><span><b>镜</b> 净 · 静 · 镜</span><span><b>德</b> 有功有德</span><span><b>管</b> 体力 · 精力 · 心力</span><span><b>道</b> 知道 → 见道 → 悟道 → 行道 → 证道</span>
+  </div>
+  <details>
+    <summary>讲者备查：出处与讲法红线（听众版可不展开）</summary>
+    <ul>
+      <li>主本：玄奘译《般若波罗蜜多心经》T251。经题的“心”是般若心要之意（梵语 hṛdaya），与“自心”的双关讲法要标明是汉语双关。</li>
+      <li>“真空妙有、空生万有”： 《心经》原文无“妙有”二字，“妙有”是后世论疏术语（智顗《法华玄义》T33n1716）。台上讲“空生万有”，“生”要讲明是缘起而生——缘起性空、真空即妙有、空有不二，不是无中生有，也不是空在先、另生一个有。</li>
+      <li>本自具足与云：云（烦恼）不是磨掉的，云本来就是变化的，不用管云；讲法落在安住——时刻安住在本心、正见、觉照、太阳本身，云自然变化、飘走、甚至照破。台上不说“磨掉云、拨开云、云薄了”。</li>
+      <li>“过去心不可得”三心句出《金刚经》T235 鸠摩罗什译：“如来说诸心皆为非心，是名为心……过去心不可得，现在心不可得，未来心不可得。”落点是“应无所住而生其心”——生心照旧，无住而已。</li>
+      <li>观自在与观世音为同一位菩萨，译名之别：玄奘译观自在，鸠摩罗什译观世音。讲佛菩萨与经典须恭敬，故事可讲，分寸要在。</li>
+      <li>五蕴（色受想行识）出《心经》“五蕴皆空”；本心与色心、净静镜、觉照心、功与德、体力精力心力三种管理，是大众讲法层的归纳说法，不是经文原词，台上按生活义理讲，不冒充经文出处。</li>
+      <li>“知道、见道、悟道、行道、证道”五重次第，是按修学进深的大众讲法归纳：知道属闻、见道与悟道属思与见、行道属修、证道属证。台上按生活义理讲次第深浅，不冒充某一部经的原词原序。</li>
+      <li>本页为大众导读版。逐字深研（金刚破相、楞严七处征心、达摩诸论、三系会通）另有深研资料，不在本页展开，避免听众未入门先被术语挡住。</li>
+    </ul>
+  </details>
+</div>
+
+<footer>
+  中华文化经典 · 共读与精讲系列 · 第一讲《心经》大众导读<br>
+  本系列只做经典的研习与解读，回到经典本身，回到生活，回到本心，回到智慧的本源。
+</footer>
+
+</div>
+</body>
+</html>
