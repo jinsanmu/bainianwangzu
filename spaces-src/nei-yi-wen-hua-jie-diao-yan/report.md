@@ -1,229 +1,260 @@
-# Lingerie Culture Festival — Research Report
-
-**Mission:** Research how lingerie/underwear culture festivals, lingerie festivals and beauty-salon in-store lingerie events are done in China and worldwide, to plan a lingerie culture festival announced at a beauty-industry annual meeting in Shenyang on 28–29 Dec 2026, then run in beauty salons from January 2027. Products: professional light-shaping underwear (light luxury, daily wear, body shaping) and high-end private-custom body-shaping underwear, sold through beauty salons to female customers.
-
-**Research date:** 7 Dec 2026. **Status:** All findings below are from web-index sources read on 7 Dec 2026 (flagged `index`); no live in-browser verification of event pages was performed, and no sales/conversion figures for salon events were found in public sources — treat conversion claims as playbook convention, not measured results.
+# Year-round lingerie culture festival in small beauty salons in China — simple, light formats (from January 2027)
 
 ## Summary
 
-- China has **no established consumer-facing "lingerie culture festival" for salon customers**. The events actually called "内衣文化周/内衣文化节" are **B2B trade fairs** (SIUF Shenzhen; Chaoshan Expo; Hangzhou expo) — runway shows, design contests, forums and awards for buyers and brands. The transferable parts are their *formats* (trend show, themed show, contest, forum, awards, check-in), not their audience model.
-- The closest working models for a salon festival are **brand-led, small-format, service-led events**: Aimer's 2026 "内穿也时装" relaunch (1,200+ stores turned into themed fitting/styling spaces + member salons), Triumph's appointment-only 1-on-1 try-on service, and the standard Chinese salon "evening meeting" (老带新 + testimonial + mini-show + on-site deposit + 3-day in-store trainer follow-up).
-- The single biggest risk is **not taste — it is the "身材管理器" (body-manager) high-ticket scam pattern**: courts have ordered full refunds (e.g. ¥119,800) for exaggerated "reshape your body" claims, fake "custom-made" claims and ¥10,000–40,000+ packages. A January salon festival must be built to be visibly *the opposite* of that pattern: honest custom definitions, written prices, receipts/invoices, real return/alteration terms.
-- The compliant selling language is narrow and well documented (Douyin 2026 category report + Advertising Law): talk about **fit, comfort, fabric, wearing knowledge and visual line under clothes**; never promise body change, weight loss, medical benefit or "correction".
+**Answer in one paragraph:** A year-round festival that a small salon can actually run must be built from **one-to-one, walk-in, no-event** mechanics only: a free 5–15 minute fit-check, a 3 sqm display with a rotating monthly card, a bring-an-old-bra trade-in box, and a bring-a-friend / photo-share reward. Those four mechanics — all proven by named brands below — can be re-skinned every month for Spring Festival, Goddess Festival (8 Mar), Mother's Day (9 May 2027), 618, Qixi (8 Aug 2027), Double 11 and year-end, without the salon ever hosting a party, gala or class. The strongest single engine is **trade-in + fit-check together**: the old bra is the reason to come in, the measuring is the reason to try on, and the new size is the reason to buy.
+
+**Confidence:** Medium-high for the formats, trade-in mechanics and education content — they are documented on brand-primary pages (Victoria's Secret, Nordstrom, Harper Wilde, Soma, Subset). Medium for China-specific trade-in — only one verified Chinese case (Aimer, small scale) was found. Low for some Chinese sales figures — several Chinese-market sites found (notably cnlingeriehub.com) are inconsistent with each other and look AI-generated; those numbers are flagged, not relied on. All research is **index** (web search, 7 Dec 2026), not live-browser verified; no prices or live availability were checked in-store.
+
+**Constraint applied throughout:** No salon-run salons, no in-store evening parties or galas. The traditional Chinese beauty-salon 3.8 template found in research — an 18:30–21:00 evening gala with performances, awards, a lingerie show and on-the-spot deposits — is explicitly **excluded** as a model. It is cited only to show what to avoid.
 
 ---
 
-## 1. Named examples — lingerie culture festivals, exhibitions, brand events in China
+## Findings
 
-### 1.1 China Intimate Apparel Culture Week + SIUF China (Shenzhen) International Brand Underwear Fair — Shenzhen
-- **Who/when/where:** Organised by the Shenzhen Underwear Industry Association with Shengshi Jiuzhou, Informa Markets and the Guangdong Textile Association; held every March at the Shenzhen Convention & Exhibition Center (Futian). 19th edition opened **19 Apr 2024**; 20th edition **25–27 Mar 2025**; 21st edition **25–27 Mar 2026** (1,300+ exhibitors); 22nd edition scheduled **25–27 Mar 2027**. [index]
-- **Scale/format:** 2024: ~100,000 sqm, 9 themed halls, 1,500 upstream/downstream enterprises, 80+ lingerie shows, three finals (12th "Charm of Oriental" China International Underwear Creative Design Contest, 12th Original Homewear Design Contest, 11th SIUF International Supermodel Contest). 2025: 1,000+ brands, 18 industry clusters (Shenzhen, Shantou, Puning, Zhongshan, Yanbu, Dongyang, Jinjiang, Xiaolan, etc.), trend releases, forums, awards, exhibitions. [index]
-- **Themes (usable cultural angles):** 2024 theme "Rejuvenating Oriental Craftsmanship for New Fashion" (再创东方工艺新时尚); 2025 theme "凤启华彰" — explicitly framed as "culture as root, innovation as wings" and Chinese cultural confidence, with "technology empowerment, consumer awakening, service innovation" as the three drivers. [index]
-- **Consumer-participation innovation (2025):** the opening show was co-built with Douyin as a "春上新内衣趋势发布会" using a **"即播、即秀、即卖" (broadcast + show + sell instantly)** model — Victoria's Secret, Aimer (安莉芳), Maniform (曼妮芬), Bananain (蕉内), ubras, IMIS, HUXI and others on one runway, livestreamed so viewers could buy in real time. Also brand solo shows (e.g. 秋鹿, 猫人 "凉感科技", 圣迪亚丝 "禁忌狂欢"), the "Golden Dudou" (金肚兜) industry awards — billed as the "Oscars of China's lingerie industry" — and the U30 Global Lingerie Industry Summit. [index]
-- **Results reported:** scale/exhibitor counts and attendance described as record; **no public sales or conversion figures** were found. It is trade-only — a model for the *launch ceremony*, not for in-store retail.
-- Sources: https://www.efpp.com/archives/17732 ; https://www.szmeetups.com/events/siuf-2027 ; https://art-collection.nftcollectorshub.co.uk/press-release/2024-05-14/8326/underwear-industry-event-2024-china-intimate-apparel-culture-week-and-the-19th-china-international-brand-underwear-fair-opened-in-shenzhen
+### 1. Simple, low-burden in-store formats (one-on-one try-on, 3 sqm display, fitting corners, measuring, trade-in)
 
-### 1.2 Chaoshan International Textile & Garment Expo — Shantou (incl. "China Underwear Culture Festival")
-- **Who/when/where:** 4th edition **18–20 Mar 2025**, Shantou International Convention & Exhibition Center; 5th edition **18–20 Mar 2026**. [index]
-- **Format:** 4th edition: 130,000 sqm, 12 zones/16 halls, 1,000+ enterprises, 17 industry clusters, 20+ fashion shows, 50+ brand launch shows, 5 themed forums, 3 matchmaking meetings, plus the "红头船杯" design contest, Shantou International Intimate Apparel Fashion Week, China Home Fashion Culture Week and **中国内裤文化节 (China Underwear Culture Festival)**. 5th edition: 150,000 sqm, 1,200+ enterprises, 19 clusters, 50+ events including the same Culture Festival, an opening show, brand shows, a "new quality development" conference, young-entrepreneurs forum and industrial-belt study tours. [index]
-- **Note:** despite the name, this is again a B2B sourcing fair with a cultural-festival label attached — useful as proof that the phrase "内衣文化节" is already used in the industry, and as a naming/format precedent.
-- Sources: http://info.texnet.com.cn/detail-1022616.html ; https://chlngg.com/12927/ ; https://www.tradingview.com/news/reuters.com,2026-02-15:newsml_ACN105167:0-where-resources-meet-opportunities-ready-to-unleash-your-business-potential-join-us-at-the-5th-china-chaoshan-international-textile-and-garment-exhibition/
+The model that recurs across every brand is: **free, short, walk-in, measured over clothes, try-on only if the size changes.**
 
-### 1.3 Hangzhou International Brand Lingerie Exhibition
-- **Who/when/where:** 12th edition **9–11 Dec 2026**, Hangzhou (Xiaoshan), co-organised by the Zhejiang Knitting Industry Association and Zhejiang Sweater Association. [index]
-- **Format:** regional trade show built around Hangzhou's e-commerce/livestreaming strength: new-product launches, brand runway shows, livestreamed sales, business matchmaking. Standard 9 sqm booth listed at ¥15,800. [index]
-- Source: https://en.jufair.com/exhibition/hangzhou-brand-underwear/
-
-### 1.4 Aimer (爱慕) — "内穿也时装" brand relaunch + Goddess Festival tours (most directly transferable model)
-- **2026 relaunch:** For International Women's Day 2026, Aimer (33-year-old brand) launched the positioning **"内穿也时装" (lingerie is fashion too)** with the "封面文胸" (Cover Bra) line and spokesperson Wen Qi. Campaign ran **24 Feb–10 Mar 2026**: online seeding + offline scene penetration; outdoor-screen check-in points in 30+ cities (Beijing, Shanghai, Chengdu, Guangzhou…); **1,200+ stores set up "封面主题专区"** and upgraded fitting rooms into "fashion spaces" offering professional measuring and styling advice ("零售即秀场，逛街即体验" — retail as runway); member programme **"三八封面礼遇"** (early purchase, member discount, custom gifts); in-store **"封面穿搭沙龙"** (cover-styling salons) with styling bloggers, e.g. a "one-day store manager" salon at the Beijing China World store. Reported coverage >5.33 million reads. [index]
-- **Goddess Festival (女神节) touring shows:** Aimer runs official touring lingerie shows for Women's Day, e.g. at Zhongshan Shiqi Square (2025) and the 2023 Aimer Goddess Festival model show — mall-atrium runway, public audience, brand-led. [index]
-- Sources: https://news.tom.com/202603/4858009301.html ; https://www.bilibili.com/video/BV1iBew69E5j
-
-### 1.5 Triumph (黛安芬) — appointment-only 1-on-1 try-on service
-- **2022 "她 的旅行" campaign (15 Apr–15 May 2022):** customers booked a **1-on-1 try-on service** via the "e黛安芬中心" mini-program, checked in the new "零感无痕" (Invisible Inside-Out) line in store, received a 95%-off coupon after successful check-in, plus a weekly lucky draw. Framing was comfort/self-rediscovery ("找回属于自己的舒适自在"), not body change. [index]
-- **"Find the One" measuring service:** professional fitter spends ~1 hour measuring (bust spacing, asymmetry, upper/lower bust) in a concept store styled as an atelier; the service itself is the event. [index]
-- Sources: https://www.520730.com/ailehuo/lirong/704045.html ; https://brenda.tw/post-213424609/
-
-### 1.6 Zhenniya (珍妮雅) "珍珠港计划" (2003) — the original salon-channel playbook
-- Small brand that attacked the shapewear market by fusing shop retail with salon service: **"美体工作室" (body-beauty workshops)** as consultation + display + experience centres in one, with an in-house team of body-beauty supervisors, made-to-measure, one-on-one marketing; and **"美体发布会" (body-beauty launch events)** themed as fashion/technology/professional/knowledge/fun, where consumers were encouraged to try on in public and recommend the experience to friends. Context: 1990s–2000s market leaders were Taiwan's Yatzu, Hong Kong's Fibre slimming brands and Shenzhen Ourui (high-end, salon + top malls), then Tingmei took the mass market with TV-led consumer education. [index]
-- Source: https://doc.mbalib.com/view/0b4099b2c7d02ae0a0c38c5f13cf79a2.html
-
-### 1.7 Shenyang local precedent — Zhongxing Clothing Festival
-- **34th Zhongxing Clothing Festival, Shenyang, Sep 2023** (Zhongxing Commercial, Heping District): 700+ brands, 10,000+ new products, brand catwalks, **member salons, high-multiple points, flash sales, cross-industry promotions**; the opening ceremony closed with a Bosideng show and an **Aimer 30th-anniversary aesthetic lingerie show**, with actress Wang Luodan attending. Shows a Shenyang department-store festival already accepts a lingerie show as a closing act. [index]
-- Source: https://ln.cri.cn/n/20230916/efdebcc0-c968-b766-d754-a526873bcfc9.html
-
-### 1.8 Worldwide
-- **Salon International de la Lingerie, Paris** — since 1963, twice a year; next edition **16–18 Jan 2027**, Porte de Versailles, alongside Interfilière Paris; ~300 brands (lingerie, corsetry, loungewear, hosiery, swimwear, activewear); trade-only, trend presentations and networking. Organiser Comexposium (took over from Eurovet in 2021). [index]
-- **Curve New York** — North America's leading intimate-apparel trade show, **7–9 Feb 2027**, Javits Center; also Curve LA and Montréal; trend sessions and designer showcases. [index]
-- **Victoria's Secret Fashion Show** — cancelled 2019 after criticism; returned **Oct 2024, New York** (all-female performers Cher, Tyla, LISA; trans models Valentina Sampaio, Alex Consani; plus-size models), then 2025 and **18 Oct 2026, Los Angeles** (3.64m peak viewers reported for one edition). CEO Hillary Super (from Sep 2024) credits the **in-store bra-fitting service** as the key store advantage ("industry leading… in a personal space") and is investing in a "Store of the Future" format with upgraded fitting rooms. [index]
-- **Savage X Fenty (Rihanna)** — launched 2018; first show 2019 streamed on Amazon Prime as a **"fashion musical"**: concert + dance + theatrical staging instead of a catwalk, casting plus-size, disabled, transgender/nonbinary and pregnant performers, with a broad size range (bras to 40DDD, sleepwear to 3X). The format's lesson: **cast real customers / diverse bodies as performers, not only professional models** — directly adaptable to a salon "customer runway". [index]
-- Sources: https://xpo.su/the-2027-lingerie-fair-circuit-a-global-calendar-takes-shape/ ; https://www.eventseye.com/fairs-organizers/comexposium-1-1.html ; https://www.thestreet.com/retail/victorias-secret-store-closures ; https://magazine.laevolution.com/articles/victorias-secret-fantasy-diversity-and-the-runway-relaunch ; https://bodyinclusivity.com/2026/03/14/how-rihannas-savage-x-fenty-shows-rewrote-body-representation-in-lingerie/ ; https://www.bustle.com/fashion/rihannas-savage-x-fenty-2019-fashion-show-redefined-sexy-through-unapologetically-diverse-casting-18789869
-
----
-
-## 2. How beauty salons and lingerie / body-shaping brands run in-store events
-
-### 2.1 The standard salon "evening meeting" (终端会) — the dominant Chinese format
-Documented in widely circulated salon playbooks (26-plan and 25-plan compilations): [index]
-- **Invite:** each old customer brings **2+ friends** (老带新); invitations + phone follow-up days before; headcount confirmed in advance.
-- **Run of show (typically 18:30–21:00, rented hotel/OK-hall or in-store):** host opens → staff performance (e.g. "感恩的心") → owner thank-you speech → awards for the year's top-spending loyal customers (gifts ¥200–300) → **customer testimonial** (a friendly, talkative regular talks about service, product, the owner and the fun she has there) → **lingerie show** (staff or invited models) → an association president / expert "recommends" the product → promo announcement → **on-site deposit (¥300 in the example)** to lock the offer → dance finale.
-- **Follow-up:** the brand's trainer (美导) stays in the store **3 days** to help close sales and do one-on-one consultations.
-- **Gifts:** every attendee gets a small gift (¥5–10 value) collectable at the store within 3 days — a deliberate reason to return to the store.
-- **⚠️ Do NOT copy:** the same playbooks explicitly instruct planting fake buyers ("找托下定金") to create fake on-site buying. That is deceptive marketing and a legal/reputational risk (see §5).
-- Sources: https://www.mingyanjiaju.org:443/fanwen/cehuafangan/13133079.html ; https://www.mingyanjiaju.org:443/fanwen/huodongfangan/14190967.html
-
-### 2.2 Year-end / New Year salon formats (directly relevant to January)
-- **Year-end thank-you meeting (年终答谢会, January):** sign-in with signature board, tea service, background music, owner speech, staff talent performances, lucky draw, dinner — a loyalty event that doubles as a sales meeting. [index]
-- **New Year packages:** "新春心礼" gift sets for men to buy for mother/wife/girlfriend; gifts for customers who spent ¥5,000+ in the year or referred 5+ people (gifts listed include **shapewear underwear** alongside masks and serums); a year-end party with lucky-number draws and a top cash red envelope of ¥5,000. [index]
-- **January timing logic:** salons treat January as year-end gratitude + pre–Spring Festival gifting/hoarding season; "with a festival, celebrate it; without one, create one" is the stated operating rule, and activity choice is tied to the local payday cycle. [index]
-- Sources: https://www.mingyanjiaju.org:443/fanwen/huodongfangan/14190967.html ; https://www.mingyanjiaju.org:443/fanwen/huodongfangan/8684820.html
-
-### 2.3 Try-on parties / fitting experiences
-- **Appointment-only 1-on-1 fitting** (Triumph model): book via mini-program, private fitting, coupon on completion, lucky draw. The fitting itself — professional measurement, ~1 hour, chest/bust data — is the product experience. [index]
-- **Touring try-on events:** e.g. Rebecca Lingerie Consultation Center (Malaysia) touring try-on events, Bintulu **7–8 Dec 2026** and Brunei **9–10 Dec 2026**, marketed with professional measurement and before/after photos. Useful format (a travelling fitter visiting each salon in turn), but **before/after body photos are a compliance risk in mainland China** — see §5. [index]
-- **"美体工作室" experience centre** (Zhenniya): consultation + display + experience in one; one-on-one custom service as the differentiator versus mall counters that cannot personalise. [index]
-
-### 2.4 Member days, referrals, promotions, pricing and package formats
-- **Membership mechanics in common use:** monthly/quarterly/annual cards; gold/silver/VIP/integral cards; points redeemable for gifts; free trial (typically ~4 sessions) then conversion; discount promotions tied to festivals; buy-gift; lucky draws; "bring a friend" referral rewards. [index]
-- **Online price anchors (Douyin, Sep–Oct 2026 category data)** — the price world the salon customer also sees on her phone: bras mainstream deal ¥39.9, profitable band ¥59.9–119; shapewear ¥99–169.9 (main), ¥159–259 premium; above ¥259 a thin market. Common promo mechanics: "拍一发N" multi-packs, second item ¥0, clearance/odd-size pricing. [index]
-- **Salon custom price reality — the gap to manage:** salon "身材管理器" (body-manager) sets are typically **several thousand to ¥10,000+ per set**, sold as 3-piece sets (bra + waist clip + hip shaper) or 9-piece full-body sets, often bundled with free services (e.g. 10x fat-drainage, cell treatments). The documented sales pattern: a small deposit (hundreds to thousands of yuan) to book a "designer" measuring visit, then a package priced after sizing up the customer's budget (examples cited: ¥10,000–20,000, ¥30,000–40,000, even ¥70,000–80,000). **This is exactly the pattern now publicly attacked as a scam** — see §5. Any festival pricing must therefore be **printed, fixed and modest by comparison**, with the custom premium justified by named, verifiable service (real pattern-making, named fitter, alteration visits), not by a "designer visit" ritual.
-- **Documented package prices from a court case (Guangzhou Huadu, 2020):** 3 shaping pants ¥9,000; 3 long bras ¥6,000; waist clips + shaping pants ¥20,000 (¥17,000 after deductions); customer total ¥44,990 — while the same-style 3-piece set was found on Alibaba at ¥330. [index]
-- Sources: https://youcloud.com/report/s/R1s2qGx/ ; https://www.douyin.com/shipin/7419920734367156274 ; https://item.wusiku.top/A/fb/5b/22/vm.htm
-
----
-
-## 3. Activity formats that work for female salon customers
-
-| Format | How it runs (evidence) | Conversion logic |
+| Format | How a brand runs it (no event) | Burden on a small store |
 |---|---|---|
-| **1-on-1 professional fitting + body-data card** | Triumph 1-hour measuring; Aimer fitting rooms upgraded to measuring + styling spaces; salon "美体工作室" one-on-one custom | Private, expert, non-salesy entry point; the data card (bust/underbust/waist/hip, cup, size) creates a reason to return for the custom upgrade. Bookable by appointment = scarcity without pressure. |
-| **Try-on party / fitting salon (small group, 6–12 people)** | Triumph mini-program booking + check-in gift; Aimer "封面穿搭沙龙" with a styling blogger; salon evening meeting with lingerie show | Social proof in a safe group; try the light-shaping daily set first (low price, immediate comfort), then invite the most interested to a private custom consultation. |
-| **Customer runway / "real-body" show** | Savage X Fenty diverse casting; VS 2024 return with diverse bodies; Aimer "retail as runway" | Customers (not only models) walk in outerwear over the shaping set, or in loungewear — keeps it non-explicit and celebratory. Photograph outfits, not underwear. |
-| **Education micro-class (15–20 min)** | JD Health correct-wearing guide; Douyin's best-performing hooks are all "you've been wearing it wrong" corrections | "How to measure yourself in 2 minutes", "why your strap slips", "how to wash so it doesn't deform" — the top-performing content pattern online (see §4). Ends with a free measuring offer, not a pitch. |
-| **Photo / check-in** | Aimer 30+ city outdoor-screen check-in points; fitting-room-as-fashion-space; salon sign-in boards | Branded backdrop + "new year, new fit" frame; photos in outerwear/styled looks; a printed instant photo as the take-home gift. Never photograph customers in underwear without explicit written consent — and don't make it a condition of any gift. |
-| **Gifting ladder** | Salon playbooks: ¥5–10 gift for every attendee (collect in store), ¥200–300 for top customers; Triumph 95%-off coupon after check-in; Aimer member gifts | Low-cost return visit (collect gift in store) → free measuring → light-shaping set → custom consultation. Each step is a small yes. |
-| **Referral ("bring a girlfriend")** | Salon standard: old customer brings 2+ friends; year-end gifts for 5+ referrals | The festival ticket is "bring one girlfriend free"; the friend gets the measuring + a small gift, the inviter gets points/a gift when the friend attends. |
-| **Lucky draw / red envelope** | Year-end party lucky numbers, ¥5,000 top prize; weekly lucky draws (Triumph) | Draw for service prizes (free measuring, free alteration, styling session) rather than product discounts, to protect price integrity. |
-| **Livestream / "show + sell"** | SIUF 2025 × Douyin "即播、即秀、即卖"; Hangzhou expo livestreamed sales | Film the Shenyang launch show and the salon mini-shows for Douyin; sell only the light-shaping daily set online, keep custom strictly offline/consultation-only. |
+| **Free bra fitting, 2 measurements** | **Victoria's Secret / PINK (US):** free, no appointment necessary; associate measures band (under bust) and bust (fullest part) with a soft tape, over the customer's shirt, on the sales floor; a fitting room is available on request for privacy; optional try-on only if the measurement suggests a new size. | Tape measure + 5 min + a curtain / fitting room. No booking system needed. |
+| **Certified fitter, 30-min appointment (walk-ins welcome)** | **Nordstrom (US):** book online or walk in, wearing your favourite bra; a certified fitter analyses how that bra fits, takes measurements, curates a selection. Fittings are "free, simple and take 30 minutes or less". | Heavier version — for a salon, cut to 15 min and walk-in only. |
+| **Dedicated fitting corner inside the lingerie section** | **Marks & Spencer, Singapore:** a dedicated Lingerie Fitting Room "nestled within the lingerie section", professionally trained fitters, 15 minutes (up to 30). Sizes 30–46, cups A–H. Available at Wheelock Place flagship and selected outlets (Paragon, Plaza Singapura, VivoCity, Parkway Parade, Raffles City). | This is the direct precedent for a **3 sqm corner**: a marked area inside the existing display, not a separate room. |
+| **In-store 3D body-scan / CRM link** | **NEIWAI (内外), China:** ~80 stores linked to online via a membership system, with in-store 3D body-scan rooms feeding offline data to online CRM and WeChat Mini-Program shopping. | **Not** recommended for a small salon — capital-heavy. Listed to show the high end; the salon version is a tape measure + a paper/WeChat size card. |
+| **One-size / wireless bra to remove fitting friction** | **Ubras, China:** introduced the one-size wireless bra in 2018; it "removed fitting friction", doubled as underwear and sportswear. One-size bra sales passed RMB 100m at 618 and RMB 300m at Double 11 2020, making Ubras Tmall's #1 lingerie brand then. | For a salon with no fitter, stocking a one-size / free-size wireless style as the try-on hero removes size anxiety. |
+| **Trade-in box on the counter** | See §2 — **Soma, Aerie, Intimissimi, LaBome:** customer brings old bra(s) to the counter, staff put them in a bag/box, customer gets a voucher. No event, no stage. | A labelled box + a voucher pad. The lightest format in this report. |
 
-**Conversion ladder that fits the two product tiers:** free professional measuring (festival hook) → light-shaping daily set at a printed festival price (impulse, try-on in store) → body-data file + 2 follow-up "调拨" (adjustment/wear-check) visits → private-custom upgrade presented as a named service (real pattern, named fitter, fitting + alteration appointments, written delivery date and alteration terms). The upgrade conversation happens at the follow-up visit, not on festival day — this both converts better and avoids the high-pressure "designer visit" pattern documented in §5.
+**How to run the 3 sqm display in a salon, distilled from the above:**
+1. One rail / table + one mirror + one curtain or screen = the "fitting corner".
+2. One hero style per month (e.g. wireless in March, breathable mesh in June, thermal in December) — 3–5 sizes only, plus a one-size option.
+3. One A5 display card per month (see §3 for the card content — 5 fit checks, wash, replace).
+4. One tape measure, one size card the customer takes home (name, band, cup, date — "re-measure in 12 months / after ±5 kg").
+5. No appointment book required; a WeChat message "come for a free fit-check today" is enough.
+
+Sources:
+- Victoria's Secret free fitting: https://stores.victoriassecret.com/ and https://stores.victoriassecret.com/us/ca/sacramento/bra-fitting-1643.html
+- Nordstrom: https://www.nordstrom.com/browse/services/bra-fitting-services-and-guide
+- M&S Singapore fitting room: https://sgmagazine.com/lifestyle/wear-it-right-with-a-bra-fitting-service-at-marks-spencers-new-lingerie-fitting-room/
+- NEIWAI stores / 3D scan (via Totem): https://www.talktototem.com/insights/reports/neiwai-vs-ubras
+- Ubras one-size / Double 11 2020: https://beta.campaignasia.com/article/7-luxury-sectors-chinese-consumers-love-post-covid/468314
+
+### 2. Old underwear recycling and trade-in programmes (China and worldwide)
+
+**The pattern is the same everywhere:** bring old item(s) → staff collect in a bag/box → customer gets a small voucher/credit → old items are either (a) donated if wearable, or (b) broken down into insulation, rags, yarn or furniture filling if not. Worn underwear is almost never resold as underwear; only **new/gently-used bras** are donated for re-wear.
+
+| Programme | Who / where | How it works | What the customer gets | What happens to old items | Reported results |
+|---|---|---|---|---|---|
+| **Recycle, Bra** | **Harper Wilde, US** (brand) | Buy a Recycling Kit online; put up to 6 bras + 12 pairs of underwear in the bag; request a pre-paid label with order number + email; drop at USPS. Any brand, any style. Non-customers pay their own shipping; customers get a free label. | 100 rewards points per kit = **$10 off** a future purchase. | Broken down by partners: some become textiles for new clothes, others rugs, cleaning textiles, building insulation. | **Over 120,000 bras recycled to date** (brand's own current page; older press said 30,000 — use the 120k figure). |
+| **Second Life by Parade** | **Parade + TerraCycle, US** (brand + recycler) | Request a free shipping kit on the website (biodegradable bag + pre-paid label); send freshly washed underwear, as many pairs as fit. Any brand. | **20% Parade credit** on anything. | Turned into furniture, bedding and insulation. | Launched as part of a carbon-positive-by-2025 commitment; Parade was first underwear company in the Science Based Targets initiative. |
+| **World's first underwear recycling programme** | **Subset (formerly Knickey), US** (brand, via Texaid / SuperCircle / Trashie) | Buy a Trashie Take Back Bag, fill with clean clothing in any condition, scan QR, ship free. | **20% off** next order (earlier version: $15 off / a free pair of cotton panties in the next order). | Upcycled as secondary textiles — insulation, mattress batting, rags. | **Nearly 2 million items recycled** since 2018; earlier count was "more than 100,000 items". |
+| **Bra trade-in → insulation** | **Intimissimi, Italy (2010) + UK (2013)** (brand) | 2010: bring any old bra into a store during a 6-week campaign. 2013 UK: with recycling firm I:CO, selected stores to 31 July, accept bras, briefs and tops from any brand. | 2010: **€3 towards a new bra**. 2013 UK: voucher usable for 6 months. 2025 Italy (Humana): €5 voucher for 5 used items (excluding bras/panties), min. spend €50. | Fibres from bra padding turned into **insulation and soundproof panels** for construction; I:CO also used textiles for cushioning, filling, soft toys, insoles, bags. | **30–40% of all sales involved the bra-recycling bonus** in the weeks after the 18 Oct 2010 launch — the strongest conversion figure found for any trade-in. |
+| **Bra Donation** | **Soma, US** (retailer, since 2010) | Bring new or gently-used bras to any Soma boutique; no appointment. | **Up to $10 off per month** (two $5 coupons). | Wearable bras donated via **I Support the Girls** to women experiencing homelessness, domestic violence, breast cancer; unwearable bras recycled via **The Bra Recyclers**. | **Over 2 million bras collected in 13+ years** (Soma's own page; another report says 1.5m since 2010 — use "over 2 million" from Soma). |
+| **Bra donation / trade-in** | **Aerie, US** (retailer) | Bring gently-used bras, bralettes, sports bras to any Aerie store. Partner reported as I Support the Girls (also reported as Free the Girls in other sources — partner has changed over time). | **$5 off** next bra purchase; another current listing says **15% off** next Aerie bra. In Aug 2026 a "BRA Trade in event" offered: bring any brand, buy a new one for **$20**. | Distributed to women and girls in need. | Aerie gave I Support the Girls a $50,000 grant in 2023 for a distribution vehicle. |
+| **The Bra Recyclers** | **The Bra Recyclers, US/Canada/Puerto Rico** (social enterprise, since 2008) | Wash bras → fill out online form → box them → drop at one of hundreds of drop-off locations or mail them (customer pays postage). Accepts new, gently-used and worn bras, sports bras; new panties/boxers/briefs. | Discount code from partner retailers (e.g. 20% off at Frances Boutique) after delivery is confirmed. | Sorted: wearable bras donated to 100+ nonprofits; unwearable bras dismantled/recycled. Also runs a Bra Recycling Ambassador programme (locations host bra drives). | **Over 4 million bras donated to 130+ nonprofits** (some sources say 100+ nonprofits / 140 shelters). |
+| **I Support the Girls** | **I Support the Girls, US + 7 countries** (charity) | Drop-off boxes / local affiliates; collects new and gently-used bras, new underwear with tags, menstrual products, toiletries. | None — pure donation. | Distributed to women/girls experiencing homelessness via local partners. | Note: Green Matters (updated 2023) reported the charity was **on sabbatical as of Oct 2023** — verify current status before naming it as a China partner. |
+| **Old Underwear Recycling Activity** | **LaBome (拉波米), Taiwan** (brand, via Facebook, Aug 2026) | Bring **2 women's undergarments, any brand, clean**, to the store. | Branded eco-shopping bag + **coupon up to $300 off** (currency not stated in the post summary — almost certainly TWD). | Collected in large bags in-store (photo in post). | **100+ people, 400+ items collected**; event extended after positive reviews. |
+| **以旧换新 (trade-in) environmental plan** | **Aimer / 爱慕股份, China** (brand, listed company) | Reported in Aimer's **2024 Sustainability Report**: "以旧换新" (trade-in for new) environmental plan, forming an "environment – discount – re-sharing" loop through an old-clothing circular-economy chain. No in-store mechanics are described in the report excerpt. | Discount / benefit (amount not stated in the report). | Donated via the old-clothing circular chain — 2,833 items donated in total. | **294 people took part in 2024; 2,833 idle garments donated.** Small scale — this is a pilot, not a national programme. It is the only verified mainland-China lingerie trade-in found. |
+
+**What this means for a small salon in China:**
+- The salon does **not** need a recycling partner on day one. The lightest workable version is the **Soma/Aerie model**: a labelled collection box, a simple voucher (e.g. ¥20–¥50 off a new bra, or a free pair of panties with a bra), and a monthly clear-out where the brand (not the salon) collects the box. Hygiene rule to print on the box: **clean, washed items only; underwear is not re-sold, it is donated if wearable or broken down if not**.
+- Do **not** promise "recycling into new underwear" — no programme found does that for worn underwear. Promise donation + material recovery (insulation/rags), as Harper Wilde / Intimissimi do.
+- The Intimissimi 30–40% figure is the best evidence that trade-in drives purchase, not just footfall — but it is from a 2010 six-week campaign, not a permanent programme.
+
+Sources:
+- Harper Wilde: https://harperwilde.com/pages/recycle and https://harperwilde.gorgias.help/en-US/how-do-i-recycle-my-bras-andor-underwear-355017
+- Parade/TerraCycle: https://www.terracycle.com/en-US/about-terracycle/news/74938
+- Subset: https://wearsubset.com/pages/recycle?sv1=affiliate&sv_campaign_id=1203224&sscid=86665_1795694446_cbf0433c031ce5cdef78f2f3fd01382a&awc=86665_1795694446_cbf0433c031ce5cdef78f2f3fd01382a
+- Intimissimi 2010: https://www.italymagazine.com/featured-story/italian-lingerie-goes-green ; 2013 I:CO: https://www.drapersonline.com/companies/multiples-and-etailers/intimissimi-launches-underwear-recycling-scheme
+- Soma: https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma
+- Aerie/Soma roundup: https://www.tmj4.com/how-to-recycle-or-donate-your-gently-used-bras
+- Bra Recyclers / I Support the Girls: https://www.greenmatters.com/p/donate-bras and https://www.gilbertaz.gov/Home/Components/News/News/6244/352?npage=3
+- LaBome: https://www.facebook.com/labomebra/posts/pfbid031HNYoxH2sBE2oniv8ENt4UhcQKWniHy8oR2JsoSFbfQHjYntdq4HTeWDBf9ZSB7il
+- Aimer 2024 Sustainability Report (PDF): http://static.cninfo.com.cn/finalpage/2025-04-25/1223280216.PDF
+
+### 3. Lingerie culture education one-on-one / on a display card (not a class)
+
+Everything below can be printed on **one A5 card** and taught in the 5 minutes of a fit-check. No class, no lecture, no stage.
+
+**A. How to wear a bra correctly — the 4-step "scoop" method (Chinese fitting teaching)**
+Chinese sources teach the same sequence as Western fitters, with the distinctive terms **拨胸 / 拨拢归位** (scoop the breast tissue into the cup and settle it in place):
+1. **倾一倾 (Lean):** lean forward ~45°, let the breasts fall into the cups, fasten the band on the **loosest hook** (bands stretch; tighter hooks are for later).
+2. **拨一拨 (Scoop):** with the opposite hand, sweep tissue from the back / underarm into the cup — "from the back to the armpit, push the fat into the cup".
+3. **调一调 (Adjust):** adjust straps **last** (straps steady the cups; the band does most of the lifting — about 80–90% of support, per fitter guides), centre the nipple in the cup.
+4. **查一查 (Check):** swing arms / move around; the breast should stay put, the centre piece (鸡心 / gore) should lie flat on the sternum, the band level all round, not riding up at the back.
+Western version of the same steps (ShopScoopStudio, a fitter's guide): loosen straps first → loosest hook → lean forward → scoop each breast from the side/underneath → stand, check centre flat and underwire sitting on the ribcage, not on breast tissue → adjust straps last. Mirror check: band level, **two fingers** fit under the back band, no spillage, no gaping, straps stay up without digging.
+
+**B. Bra / underwear pattern and fit — what "fits" looks like (card checklist)**
+- Band: firm, level, two-finger test; if it rides up, the band is too big (or straps too tight).
+- Cup: fully contains the breast, no "quad-boob" spillage over the top/sides, no wrinkling/gaping (cup too big), underwire encircles the breast on the ribcage.
+- Centre gore: flat against the chest (for wired bras); floating = cups too small or band too large.
+- Straps: one finger fits under a strap; digging = band is not doing its job; slipping = band stretched.
+- Sister sizing: 34D and 36C hold the same cup volume with different band tightness — useful when a customer is between sizes.
+- **>80% of women wear the wrong bra size** (Dillard's / National Breast Cancer Foundation Bra Fit Guide) — the standard opening line for a fit-check. Treat as a widely quoted industry figure, not a measured fact.
+
+**C. Why body shape changes / fat shifts with age and wrong fit**
+- **Weight change:** "When a woman gains or loses 10 pounds or more, it's time to be fitted for a new bra" (NBCC/Dillard's guide); weight "shifts" also change size without a scale change.
+- **Annual re-fit:** an annual fitting is recommended because the body changes over a year (same guide).
+- **Age / life stage:** pregnancy, breastfeeding, menopause and ageing change breast tissue, elasticity and under-bust measurement — the reason brands teach re-measuring, not just re-buying the same size.
+- **Wrong fit → visible "shift":** Chinese fitting material explains that a too-small cup / too-loose band lets tissue sit under the arm, at the back or below the cup, and that a correctly fitted, scooped bra holds tissue in the cup. **Caution — state this carefully:** the idea that fat can be permanently "moved back" or "repositioned" by a bra (脂肪游移 / 归位) is **brand and fitting lore, not a medical claim** verified in the sources found. The defensible card wording is: "a wrong size lets tissue spill where it is not supported; the right size + scooping keeps it in the cup while you wear it". Do not print a promise of permanent body reshaping.
+- Structure vocabulary for the card (from Chinese lingerie knowledge material): hook-and-eye (勾扣, 3 positions), underwire (钢圈, supports and shapes), lower band / under-bust (下捆, fixes position), side wing (后比, should sit level below the shoulder blade), centre (鸡心).
+
+**D. Washing and care (card, 5 lines)**
+- Wash every **2–3 wears**; hand wash when possible, otherwise a lingerie bag on a cold delicate cycle, mild detergent, **no bleach**, hook fasteners closed before washing.
+- **Never tumble dry** — heat is "the single most damaging thing" for elastic (Conturve); air-dry flat or hang gently, reshape cups while damp.
+- Rotate **3–5 bras**; do not wear the same bra two days running — elastic needs a day to recover.
+- Store cup-inside-cup, nested, not folded inside-out, not crushed under heavy clothing.
+
+**E. When to replace (card, 5 signs)**
+- Replace every **6–12 months** with regular wear (daily-wear bras 6–9 months; sports bras 6 months or sooner; occasion bras 9–12+ months). Adore Me and Rose & Thorne agree on 6–12 months; Woman & Home's experts say ~1 year if hand-washed and never tumble-dried, up to 18 months for rarely-worn styles.
+- Replace immediately, regardless of age, if: band is loose even on the **tightest hook** / rides up; straps slip even at the shortest setting; cups wrinkle, gape or spill; underwire warps or pokes; fabric thins, pills or feels scratchy.
+- A quick test for the card: fasten on the loosest hook — if you can pull the band more than ~5 cm from your back, the elastic has gone.
+
+Sources:
+- How to wear: https://www.shopscoopstudio.com/blogs/real-talk/how-to-wear-a-bra ; Chinese 4 steps: http://health.ce.cn/news/201707/04/t20170704_5395992.shtml ; structure + scoop: https://www.360doc.cn/article/4153217_583898300.html
+- Fit guide (PDF): https://www.nationalbreastcancer.org/wp-content/uploads/Bra-Fit-Guide.pdf
+- Replace/care: https://www.adoreme.com/how-often-to-replace-bras ; https://conturve.com/blogs/news/how-to-care-for-your-bras-washing-drying-storage ; https://www.womanandhome.com/fashion/how-often-should-you-change-your-bra/
+
+### 4. Customer-as-ambassador / customer spokesperson programmes
+
+Two distinct models exist. **Model A (mass, low-cost)** fits a salon network; **Model B (celebrity/role-model)** does not, but its mechanics can be copied at small scale.
+
+**Model A — mass customer ambassadors (the model to copy)**
+- **Lively (US lingerie):** customers apply to be an "evangelist"/ambassador. Grew from **1,000 people in 2017 to over 100,000**. Ambassadors get: **early access to new products, freebies for referring new customers, invites to events**. In exchange they give feedback (DMs, emails, polls) that decided real product choices — e.g. the five colours of the Go Nude collection and an inclusive sizing option — and they are **featured in marketing materials**. No exact posting quota, but any post must be disclosed as an ad. Founder: "the ambassador program is a two-way street". Glossy notes it is cheaper than paying influencers. Ambassadors also led panel discussions at store events.
+- **The Little Bra Company — "A-Team" (US):** "No minimum following required. Micro-creators and first-timers are welcome." Perks: free products + early access, personalised discount code, affiliate commission, community giveaways, chance to be featured on website/emails/social. Members share styles they genuinely wear.
+- **Feelingirl (US shapewear):** three tiers on one page: (1) **Give $20, Get $30** referral — share a link, friend gets $20 off, you get $30 off; (2) **Brand Ambassador** — plus-size or influencer with 10k+ followers, discount code, commission, a free garment, send high-quality photos/videos, content may be reposted or used in an ad; (3) affiliate 10–15% commission. Also: "Show off your Feelingirl — email us a photo of you wearing [it] and you may be featured on our Instagram and website."
+- **Savage X Fenty (US):** in June 2020 Rihanna picked **fans** (not only celebrities) as ambassadors for the summer collection via a casting search — four chosen (Brenda Senyana, Kortney Russell, Gerlind Anagho, Sariena Luy). Note: source is a secondary legal-blog summary; treat the casting as confirmed, the details as secondary.
+
+**Model B — role models / real-women campaigns (copy the mechanic, not the celebrity)**
+- **Aerie #AerieREAL (US, since 2014):** first major brand to use **unretouched photos of real people** of different sizes, shapes and abilities; customers are encouraged to share their own photos/stories with **#AerieREAL** (reported: $1 donated to the National Eating Disorders Association per post — secondary source, verify before repeating). **#AerieREAL Role Models** (from 2016, Iskra Lawrence first): real conversations about body confidence in stores, unretouched images/videos in stores, online and social. 2019 expansion added Busy Philipps, Samira Wiley, Jameela Jamil, Brenna Huckaby, Molly Burke; 2021 **#AerieREAL Voices** added Aly Raisman, Antonia Gentry, Kelsea Ballerini, the NaeNae Twins, the Rollettes wheelchair dance team.
+- **NEIWAI 内外 — "No Body Is Nobody" / 没有一种身材是微不足道的 (China, 2020, repeated 2021/2022):** a 14-minute mini-documentary + photo series for International Women's Day, directed by photographer Luo Yang, featuring **six real NEIWAI wearers recruited from social media** who had shared their stories with the brand — nicknamed "Muffin Top", "Scars", "Big Boobs with No Brains", "Mom", "The Aged" (58-year-old "Sister Ma": "I've loved this body for 58 years, and still do"), "Flat boobs" (Naiping: "less is more"). Results: **262,000 views on Weibo, ~100,000 WeChat reads in the first 48 hours** (2020); the 2021 hashtag peaked at **16.5 million views** (RADII) / 6.93 million views ahead of 8 Mar (Dao Insights — figures differ by source/date, both are reported). NEIWAI's earlier community work: #myinsideandoutside (2018), "I am _____, I'm also myself" (2019), and a women's forum "HVF 她说" (Her Voice Forum) since 2012. This is the closest Chinese precedent for a **customer-story ambassador** programme — and it was built from social-media recruitment, not from a casting agency.
+- **Victoria's Secret rebrand (2021):** replaced Angels with spokeswomen including Priyanka Chopra, Megan Rapinoe, Eileen Gu (谷爱凌), Paloma Elsesser, Valentina Sampaio — celebrity spokeswomen to "create revolutionary product collections, compelling content, new associate programs". Not a customer programme; listed only to show the term "spokesperson" in lingerie now means a values representative, not a model.
+
+**Salon-scale translation (what to actually do):**
+1. **"Wear it, show it" wall (3 sqm):** one photo frame / card on the display: a real customer (with written consent, clothed, bra shown on a hanger or over a top — never a fitting-room photo) + one sentence in her words ("I wore the wrong size for 10 years") + her size before/after. Rotate monthly. This is NEIWAI/Aerie at salon scale.
+2. **Ambassador = 10 customers per salon:** invite the 10 happiest fit-check customers; give them early access to the monthly hero style + a personal code (e.g. their name + 10% for a friend); they bring a friend for a free fit-check (see §6). No posting quota; ask only for one photo/story a month, with consent, and disclose it as a brand post.
+3. **Reward in product, not cash:** early access + free panties / a free bra after 3 successful referrals (Lively model), not a salary.
+
+Sources:
+- Lively: https://staging.glossy.co/fashion/how-livelys-100000-member-customer-ambassador-program-has-fueled-its-growth/
+- Little Bra Company: https://www.thelittlebracompany.com/pages/ambassador-program
+- Feelingirl: https://feelingirl.com/pages/11
+- Aerie Role Models 2019: https://investors.ae.com/press-releases/news-details/2019/Aerie-Continues-to-Accelerate-Growth-Expands-AerieREAL-Role-Model-Family/default.aspx ; Voices 2021: https://investors.ae.com/press-releases/news-details/2021/Aerie-Unveils-AerieREAL-Voices-Campaign-With-Aly-Raisman-Antonia-Gentry-Kelsea-Ballerini-Naenae-Twins-and-the-Rollettes-Taking-Center-Stage-to-Share-Their-Real-Selves/default.aspx
+- NEIWAI: https://radii.co/article/brandstorm-neiwai ; https://jingdaily.com/posts/lingerie-neiwai-chinese-women-body-diversity ; https://www.ebrun.com/20230311/513466.shtml
+- Savage X Fenty casting (secondary): https://artlawnetwork.org/tyco-fast/savage-x-fenty-ambassador-program
+
+### 5. Full-year festival calendar for lingerie in China (2027)
+
+**Verified 2027 dates used:** Spring Festival **Sat 6 Feb 2027** (Eve Fri 5 Feb; official holiday 5–13 Feb; Lantern Festival Sat 20 Feb; Year of the Fire Goat/Sheep); Valentine's Day **Sun 14 Feb** (note: 14 Feb 2027 is a state make-up working day, so run Valentine activity 12–13 Feb); Goddess Festival **Mon 8 Mar**; Mother's Day **Sun 9 May** (second Sunday in May); 618 **18 Jun** (festival runs late May–18 Jun); Qixi **Sun 8 Aug** (majority of sources; a few Alibaba pages give other August dates — use 8 Aug and confirm on a lunar calendar before printing); Double 11 **11 Nov**; Double 12 **12 Dec**. Weekdays for Nov/Dec festivals are not stated here because they were not verified.
+
+**Quarterly logic:** Q1 = renewal + red + gifting; Q2 = light/comfort + Goddess/Mother's + 618; Q3 = breathable/cool + Qixi romance + back-to-structure; Q4 = trade-in peak + Double 11 + thermal/warmth + year-end gift sets. Seasonal product angles are drawn from the seasonal guides and China market reporting cited; the cnlingeriehub sales figures in that reporting are **not** relied on (see "Could not verify").
+
+| Quarter / date | Seasonal product angle | Simple in-store activity (salon can run in one day, no event) | Named example |
+|---|---|---|---|
+| **Q1 — Jan: New Year refresh** | New-year drawer refresh; red sets; "start the year in the right size". | **January fit-check month:** free re-measure for every customer; size card dated Jan 2027; trade-in box opens for the year. Display: red + nude, 3 sqm. | VS/Nordstrom fit-check model (§1); Aimer trade-in (§2). |
+| **5–6 Feb: Spring Festival** (Year of the Goat) | **Red / benmingnian (本命年):** red underwear for good luck, especially for Goat-born customers in their zodiac year. Brands sell explicit "Red Plan" sets. | Red display + "red for luck" gift set (bra + panty + red socks); bring-an-old-bra = ¥ off a red set. No party — a red ribbon on the 3 sqm display is the whole decoration. | **Bananain (蕉内) "Red Plan"** — e.g. 511S / 303A red sets, "本命马年" (2026 Horse year) on JD; **Triumph** red New Year sets; **Ubras** red styles. JD red-bra listings: https://www.jd.com/brand/13151bc3bdfacb88c1f8.html |
+| **12–14 Feb: Valentine's Day** | Lace / matching sets, gift-boxed; self-purchase as well as couple gifting. | Gift-card + gift-box on the display; "buy a set, get a gift wrap + a card". Fit-check for the buyer herself. | Seasonal peak reported by Alibaba/Tmall insights (Valentine's, Qixi, Spring Festival are the three lingerie spikes). |
+| **20 Feb: Lantern Festival** | End of New Year; light colours return. | Close the red display; swap to spring pastels; last day of the Spring Festival trade-in bonus. | — |
+| **1–8 Mar: Goddess Festival (女神节, 8 Mar)** — *not called Women's Day in customer-facing copy* | **Spring: light, pastel, wireless, breathable; "No Body Is Nobody" body-confidence angle.** NEIWAI's campaign was released for 8 Mar. | **Hero week of the year:** free fit-check + ambassador story card (one real customer, §4) + trade-in. "Bring a friend, both get a fit-check" (see §6). This is the one week to push hardest — it is also when the old salon template ran its gala; replace the gala with the fit-check week. | **NEIWAI "No Body Is Nobody"** (8 Mar 2020/2021): https://radii.co/article/brandstorm-neiwai ; old salon gala template (what NOT to do): https://www.ybwyl.com/shiyongwen/huodongfangan/48218.html |
+| **Q2 — Apr: Spring changeover** | Thin / seamless under light spring clothing; "big chest looks small" / smooth-line styles. | "Spring drawer check": 5-sign replace card (§3E) — customer brings her oldest bra, staff check band stretch together. | Adore Me / Conturve replace signs (§3). |
+| **9 May: Mother's Day** | Comfort-first, wireless, soft-cup, larger sizes; **gift for mother** (not sexy sets). JD listings explicitly tag styles "母亲节礼物" (Mother's Day gift). | "Buy for Mum" — daughter brings mother (or her size) for a free fit-check; gift set + card; bring-a-friend counts as mother + daughter. | JD Mother's Day lingerie listings (e.g. SecretWorld "母亲节礼物"): https://www.jd.com/brand/13151bc3bdfacb88c1f8.html |
+| **20 May: 520 (我爱你) internet Valentine's** | Small gift sets, couple sets. | One-day display swap + a small gift with a set (e.g. a pair of panties). No event. | — (520 is a widely used retail date in China; no lingerie-specific source found — treat as a display-swap day, not a campaign). |
+| **Late May–18 Jun: 618 Mid-Year Festival** | **Summer prep: lightweight, breathable, modal, seamless, sports bras.** The biggest mid-year online festival; offline salon should mirror it, not compete with it. | "618 in-store price = online price" for the hero style + free fit-check; pre-order by WeChat, collect in salon (fitting is the salon's advantage over online). | **Ubras** led a new free-size knit-bra standard from 1 Jul 2026; **Bananain 1st, Ubras 2nd, Victoria's Secret 3rd on Tmall Double 11 2025** (Fashion China Agency, citing 36Kr): https://fashionchinaagency.com/understanding-the-chinese-lingerie-market/ |
+| **Q3 — Jul: Summer cool** | Mesh, cotton-lawn, moisture-wicking, seamless under light dresses; light colours (blush, white, dove grey). | "Cool check": breathable hero style on the display; sports-bra try-on for active customers. | Seasonal guides: https://marelia.co/blogs/the-boudoir/lingerie-for-every-season-summer-to-winter?_pos=36&_sid=a9b5e99e4&_ss=r ; https://cougarmetropolis.com/journal/seasonal-lingerie-guide |
+| **8 Aug: Qixi (七夕, Chinese Valentine's Day)** | Romantic lace sets, matching sets, gift boxes; red/pink returns. | Qixi gift set on the display + photo check-in (couple / self, clothed, at the display — see §6). | Alibaba/Tmall insights list Qixi (August) as one of three annual lingerie spikes. |
+| **Sep: Autumn changeover** | Transitional layering: longer-line bodysuits, stretch lace in burgundy/forest/deep plum, light satin. | "Autumn layering" card: which bra disappears under a blazer / knit; trade-in box re-opens for the autumn clear-out. | Seasonal guides above. |
+| **1 Oct: National Day / Golden Week** | Travel / comfort sets; gift sets for visiting family. | Keep the display simple — Golden Week footfall is travel, not salon visits; use it as a restock week, not a push week. | — |
+| **Late Oct–11 Nov: Double 11** | **Biggest lingerie sales peak of the year.** Comfort-first, wireless, one-size styles dominate online. | Salon version: pre-sale list (WeChat) in late Oct, in-store collection + free fit-check on 11 Nov itself; trade-in voucher stacks with the Double 11 price. Do not try to run a live-stream or a sale event in the salon. | **Ubras Double 11 2020:** RMB 300m one-size bra, Tmall #1; broke RMB 100m in 1h45: https://beta.campaignasia.com/article/7-luxury-sectors-chinese-consumers-love-post-covid/468314 ; **Double 11 2025 Tmall:** Bananain 1st, Ubras 2nd, VS 3rd: https://fashionchinaagency.com/understanding-the-chinese-lingerie-market/ |
+| **Q4 — Dec: Winter warmth + year-end** | **Thermal / warm underwear (保暖内衣), silk sets, sleepwear/robes;** seamless warm-yet-sleek styles spike in December. | "Warmth check": thermal hero style; gift sets for Christmas / New Year; year-end trade-in count ("this year our salons collected X bras") + ambassador thank-you. | Aimer's 2024 focus included warm clothing (暖衣) testing: http://static.cninfo.com.cn/finalpage/2025-04-25/1223280216.PDF |
+| **12 Dec: Double 12** | Clearance of autumn styles; small gifts. | One-day "member day" (see §6) — no new display, just the member price on the hero style. | — |
+
+**Dates sources:** Spring Festival: https://www.trip.com/blog/chinese-new-year-calendar/ ; Mother's Day: https://en.wikipedia.org/wiki/Mother's_Day_(United_States) ; Qixi: https://en.wikipedia.org/wiki/Qi_Xi and https://proxy-www.chinahighlights.com/festivals/double-seventh-festival.htm
+
+### 6. Other simple ways to attract customers into the store (no event hosting)
+
+Only formats that fit **one day, one staff member, no stage, no catering, no performance** are listed. Each is tied to a named example.
+
+| Format | How it works (salon scale) | Named example |
+|---|---|---|
+| **Free fit-check / measuring day** | One day a month (e.g. first Saturday): "Free fit-check today — 5 minutes, no purchase needed." Tape + size card. The highest-trust footfall driver in this report. | Victoria's Secret (free, no appointment): https://stores.victoriassecret.com/us/ca/sacramento/bra-fitting-1643.html ; Nordstrom (30 min, walk-ins): https://www.nordstrom.com/browse/services/bra-fitting-services-and-guide |
+| **Bring-a-friend (double-sided reward)** | Existing customer brings a new friend; **both** get something small (e.g. ¥20 off / a free pair of panties / a loyalty punch). Friend must be new to the salon. | **Confetti & Cloth Boutique:** "Bring-a-Friend Friday" — bring a friend new to the store, both get a **$10 gift card**: https://www.threads.com/@confettiandclothboutique/post/DcBOkb0G4sK ; **Grail Bra Specialists:** refer-a-friend loyalty — new client gets **2 extra loyalty punches**, referrer gets **4 punches**: https://www.instagram.com/p/DYNZYJ5iclc/ ; **Feelingirl Give $20, Get $30**: https://feelingirl.com/pages/11 ; general double-sided model: https://rafflepress.com/refer-a-friend-promotion-ideas/ |
+| **Small gift with purchase / gift with fit-check** | A low-cost, useful gift (laundry bag for bras, a pair of cotton panties, a small sachet) — not a discount. Protects price and teaches care (a laundry bag is also a §3 teaching tool). | **LaBome:** eco-shopping bag as the trade-in gift: https://www.facebook.com/labomebra/posts/pfbid031HNYoxH2sBE2oniv8ENt4UhcQKWniHy8oR2JsoSFbfQHjYntdq4HTeWDBf9ZSB7il ; general "free gift on first order" referral mechanic: https://www.webtoffee.com/blog/referral-program-ideas/ |
+| **Photo check-in (clothed, at the display)** | Customer takes a photo **at the 3 sqm display** (not in the fitting room) and posts it to Xiaohongshu/WeChat Moments with the salon's tag, or emails it to the salon; gets a small gift or a lucky-draw entry. Salon reposts with consent. | **Aerie #AerieREAL:** customers share their own photos/stories with the hashtag: https://investors.ae.com/press-releases/news-details/2021/Aerie-Unveils-AerieREAL-Voices-Campaign-With-Aly-Raisman-Antonia-Gentry-Kelsea-Ballerini-Naenae-Twins-and-the-Rollettes-Taking-Center-Stage-to-Share-Their-Real-Selves/default.aspx ; **Feelingirl:** "Email us a photo of you wearing [it] and you may be featured": https://feelingirl.com/pages/11 ; **NEIWAI:** customers sharing stories on social media were recruited as campaign faces: https://radii.co/article/brandstorm-neiwai |
+| **Member day (one day a month)** | Members (WeChat group) get the hero style at member price + a free fit-check that day only. No event — a price + a service, announced in the group the day before. | **Soma Love Soma Rewards:** points per purchase, $5 rewards: https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma ; **Harper Wilde rewards:** 100 points = $10 off: https://harperwilde.com/pages/recycle |
+| **Trade-in day (monthly or quarterly)** | One Saturday a quarter: "Bring your oldest bra today" — the box, the voucher, the 5-sign check (§3E) done together at the counter. This is §2 run as a day, not a campaign. | **Aerie Bra Trade-In event (Aug 2026):** bring any brand, buy a new bra for $20: https://www.instagram.com/reel/DbycdI4NSWt/ (Instagram reel summary — secondary) ; **Soma** any-day donation: https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma |
+| **"Oldest bra" / replace-check** | Customer brings her oldest bra; staff do the band-pull test together (pull band >5 cm = replace). No purchase required. Turns §3E into a reason to visit. | Adore Me replace guide: https://www.adoreme.com/how-often-to-replace-bras |
+
+**What was deliberately left out:** evening galas, lingerie shows, on-stage customer testimonials, group classes, live-stream sales in the salon, and any format needing more than one staff member or an outside venue. All of those appear in the old Chinese salon templates and in brand flagship events (e.g. Lively ambassadors leading panels at store events) — they do not fit a small salon.
 
 ---
 
-## 4. Cultural / educational angles brands actually use
+## Ranked list — simplest formats that fit the constraints
 
-- **Oriental aesthetics / cultural confidence:** SIUF 2024 "Rejuvenating Oriental Craftsmanship for New Fashion"; SIUF 2025 "凤启华彰"; the Golden Dudou (肚兜) award name itself revives the traditional dudou. Angle for the festival: "东方美学" — the dudou as the origin of Chinese intimate apparel, craftsmanship, embroidery, silk — a museum-style display wall in the salon (garments on mannequins, fabric swatches, no body photos needed). [index]
-- **Lingerie as fashion / self-expression:** Aimer 2026 "内穿也时装" (lingerie is fashion too) — "封面文胸" as a magazine-cover moment; Triumph 2022 "她 的旅行" — comfort and rediscovering oneself. Angle: styling — how a well-fitting bra changes how a shirt, knit or jacket sits; "穿衣线条更顺" (smoother lines under clothes). [index]
-- **Wearing knowledge (the highest-performing education angle):** JD Health's correct-wearing guide: know your body type/cup, choose breathable fabric, put cups on first then straps then back clasp, lean forward 45° so the bust settles into the cup, scoop side/back tissue into the cups, adjust straps, check by raising arms; replace bras when the band loosens. 99 Health Net's six points add: clasp at the back (not front-then-twist), align the cup apex, pull the back band down, retire bras when elastic fails. Douyin's top hooks are all corrections of this kind ("穿错十年内衣", "后背挤出三层肉？不是胖，是底围选大了", "内衣尺码总买错？两分钟教会你自己量"). [index]
-- **Health, framed as comfort knowledge — not medical claims:** correct fit "can help prevent breast problems / improve posture and confidence" is how popular-health sources phrase it; brands must NOT turn this into disease claims (see §5). Safe framing: "透气干爽、久坐也不容易闷", "肩带宽一点，穿T恤反而不显壮", "穿一天不闷不勒". Breast-health talks should be general knowledge (regular check-ups, replace every 3–6 months) and, if a doctor is involved, clearly a guest talk, not a product claim. [index]
-- **Etiquette /仪态:** popular-health sources treat wearing a well-fitting bra as basic etiquette under fitted clothing; posture and仪态 classes pair naturally with a fitting event (stand, walk, sit) without any body-shaming language. [index]
-- **Confidence / female value / body diversity:** Savage X Fenty's inclusivity-as-creative-direction; Victoria's Secret's 2024 reboot casting diverse ages, sizes and trans models; Triumph's "找回属于自己的舒适自在". The usable angle is **"舒服才是自己的"** (comfort belongs to you) and "选对杯型比硬挤更重要" — explicitly anti-anxiety, anti-shame. This is also the compliant alternative to the industry's old anxiety marketing. [index]
-- **Festival/ritual angle for January:** New Year renewal ("新年新气象"), year-end gratitude to loyal customers, "new fit for the new year" — the salon year-end thank-you meeting is already a January ritual; the lingerie festival can be its themed edition. [index]
+Ranked by **(a) lowest burden on the salon, (b) proven by a named brand, (c) brings a new customer or a purchase, not just attention.**
 
----
+| Rank | Format | Why it ranks here | One-line run-book |
+|---|---|---|---|
+| 1 | **Free 5-minute fit-check (walk-in, over clothes)** | Proven by VS, Nordstrom, M&S; needs only a tape measure; it is the only format that *must* end in a try-on. | Tape + size card; "no appointment, 5 minutes". |
+| 2 | **Trade-in box (bring an old bra → voucher)** | Proven by Soma, Aerie, Intimissimi, LaBome; Intimissimi 30–40% of sales used the bonus; a box + voucher pad is the whole setup. | Labelled box, washed items only, voucher ¥20–50 off a new bra, brand collects monthly. |
+| 3 | **3 sqm monthly display + one A5 education card** | Rotates the story (red → pastel → breathable → thermal) with zero labour after setup; the card does the teaching. | One hero style, one mirror, one card (5 fit checks + wash + replace). |
+| 4 | **Bring-a-friend, both rewarded** | Proven by Confetti & Cloth ($10+$10), Grail Bra (loyalty punches), Feelingirl ($20/$30); brings a *new* customer, not just a repeat visit. | "Bring a friend new to us — you both get [small gift / ¥20 off]". |
+| 5 | **Monthly member day (WeChat group only)** | One price + one service, announced the day before; no footfall cost. | First Saturday: member price on hero style + free fit-check. |
+| 6 | **"Oldest bra" replace-check day (quarterly)** | Same mechanics as #2, but the check itself is the draw; teaches §3E in 2 minutes. | Band-pull test at the counter; replace if >5 cm pull on loosest hook. |
+| 7 | **Photo check-in at the display** | Free content + social proof (Aerie/NEIWAI model); cost is one small gift. Must be clothed, at the display, with written consent. | Photo at display + tag → small gift; repost with consent. |
+| 8 | **Customer ambassador — 10 per salon** | Lively/Little Bra Company model at salon scale; early access + personal code + product reward. Needs light management, so it ranks below the walk-in formats. | Invite 10 happy fit-check customers; early access + code; one story a month. |
+| 9 | **Small gift with a set (laundry bag / panties)** | Protects price, teaches care; but a gift alone does not bring anyone in — it only converts a visit. | Gift only with a bra + fit-check, not for walk-ins. |
+| 10 | **Seasonal gift-set display (Valentine's / Qixi / Mother's Day)** | The display swap is cheap, but on its own it is passive; it works only when paired with #1–#4. | Gift-box + card on the 3 sqm display for 7 days around the date. |
 
-## 5. Risks and red lines — wording, claims, pricing promises, images (China)
-
-### 5.1 Advertising Law (primary legal frame)
-- **Art. 9 — absolute terms banned:** "国家级、最高级、最佳" and equivalents: 第一、最、顶级、永久、100%、绝对、唯一, "全网销量第一" (unless with verifiable third-party source + period). [index]
-- **Art. 17 — no disease-treatment or medical language in non-medical ads:** lingerie is ordinary apparel; it may not claim disease treatment or use medical terms or terms easily confused with drugs/medical devices. [index]
-- **Art. 28 — false advertising:** includes product/service information that does not match reality, fabricated research/statistics, and **fabricated user effects** (fake before/after, fake testimonials). [index]
-- **Art. 55 — penalties:** 3–5× advertising fees, or ¥200,000–1,000,000 if fees cannot be calculated; repeat/serious cases 5–10× or ¥1,000,000–2,000,000, possible business-licence revocation. [index]
-- Sources: https://wjorg.com/glossary/guanggao-fa ; https://www.wipo.int/wipolex/en/legislation/details/6549
-
-### 5.2 Banned wording — Douyin women's-underwear category report (Sep–Oct 2026), the most specific public checklist found
-Do not use (each mapped to Ad Law Art. 9/17/28 or platform rules): [index]
-
-| Banned claim | Safe substitute (from the same report) |
-|---|---|
-| 丰胸、增大、升杯、"小胸穿出C杯"、二次发育 | "上身承托更稳，穿修身衣服线条更顺，视觉上更饱满，脱下就是自然状态" |
-| 矫正胸型、纠正下垂、聚拢定型不反弹、永久不跑杯、穿出事业线 | "日常穿有稳定承托，抬手弯腰不容易跑杯，靠的是版型和肩带结构" |
-| 抗菌、抑菌、杀菌、除螨、"99%抑菌" (without test reports) | "面料透气干爽，久坐也不容易闷" |
-| 消炎、缓解乳腺增生、治疗妇科炎症、改善宫寒痛经、预防乳腺结节 | "经期前后换洗更安心，纯棉底裆亲肤透气" |
-| 减肥、燃脂、暴汗瘦身、躺瘦、穿出小蛮腰、瘦肚子、"显瘦20斤"、"21天换一个人" | "外穿内搭都能收一收线条，穿紧身裙更平整；脱下就恢复" |
-| 医用级、械字号、医院同款、医生推荐、术后专用、临床验证 | "软支撑、无钢圈，日常穿不压胸；术后或敏感期建议先咨询医生再选款" |
-| 零甲醛、零刺激、零风险、A类母婴级 | State the actual GB 18401 safety class (e.g. B类, direct skin contact) and show the test report |
-| 低俗擦边: "老公受不了""夜里别穿""脱了给你看" | "居家穿舒服，出门穿也体面" |
-| 身材羞辱/焦虑: "飞机场没人要""副乳太丢人""胸小不配穿吊带""女人不穿塑身衣是没有气质的" | "胸小也能穿得自在，选对杯型比硬挤更重要，舒服才是自己的" |
-
-Note the report's own finding: ~60% of sampled ads used "防下垂/防外扩/收副乳/矫正" language and ~15% used weight-loss hints — i.e. the violations are common, not safe. [index]
-- Source: https://youcloud.com/report/s/R1s2qGx/
-
-### 5.3 Image / video red lines (same report)
-- Real try-on/undressing footage (unclasping, changing, camera following from behind); chest/buttock close-ups, squeezing/shaking in slow motion; jump/rope tests with "怎么跳都不晃" claims; see-through fabric or "透点" shots; underage-looking models, school/dorm settings, "高中生也能穿"; retouched before/after contrasts that amplify "defects" (red marks, sagging) with "告别副乳/改善下垂" captions. Compliant alternative: clothed demos, flat-lay and mannequin displays, fabric/structure close-ups, full-body eye-level shots, single shot ≤2 seconds, models visibly adult (25+ styling, workplace/home settings). [index]
-
-### 5.4 The "身材管理器" trap — the reputational risk that matters most
-- **Court case 1 (Hubei Zaoyang):** a salon spent **¥119,800 on 24 sets** of "body manager" underwear claiming "重塑身形"; customers reported results "far from the promise"; the court ordered the seller to take back the stock and **refund the full ¥119,800**, ruling exaggerated promotion a breach of contract. [index]
-- **Court case 2 (Guangzhou Huadu, (2020)粤0114民初2828号):** customer paid **¥44,990** for "high-tech custom" shapewear; the product was standard sizes with size labels (82, 76…), the same style was on Alibaba at **¥330/set**; the salon's licence covered beauty services only (no shapewear sales), it quoted plastic-surgery prices beyond its scope, refused invoices (even issuing a restaurant invoice), and used "no return, no exchange" receipts. [index]
-- **Social-media exposés:** ¥31,840 spent in Anyang with no receipt and refund blocked; ¥40,000+ "high-tech body manager" with no S-curve and physical discomfort; court: unproven high-tech claims = suspected false promotion. The recurring sales script exposed in these reports: show before/after photos, take a deposit (hundreds–thousands) for a "designer measuring visit", then price the package by the customer's perceived wealth. [index]
-- **"Custom" honesty:** exposés document that most "量身定制" is actually **"量身配码"** (measure, then match a standard size) with a 3–7 day wait staged as made-to-order. If the festival's custom tier is size-matching, say so; if it is true made-to-measure, name the pattern-maker, show the pattern, and give a written delivery/alteration promise. [index]
-- Sources: https://www.163.com/dy/article/KOAUEI8J053469LG.html ; https://item.wusiku.top/A/fb/5b/22/vm.htm ; https://www.douyin.com/shipin/7419920734367156274
-
-### 5.5 Pricing, prepayment and refund rules
-- **Prepaid cards:** a single named stored-value card may not exceed **¥5,000** (unnamed: ¥1,000) under the Single-Purpose Commercial Prepaid Card Measures Art. 18; violations can draw ¥10,000–30,000 fines. **"概不退款" / "final interpretation belongs to the store" clauses are invalid** (Civil Code Art. 497). Consumers have a **7-day cooling-off** on prepaid payments (Supreme People's Court interpretation on prepaid consumption disputes, Art. 14); after 7 days, refunds are still available where the business fails to deliver as agreed. [index]
-- **Custom-made goods and returns:** Consumer Protection Law **Art. 25** excludes **consumer-made-to-order goods (消费者定作的)** from the 7-day no-reason return for remote sales — but quality defects are still returnable/replaceable under Art. 24, and any "unsuitable for return" claim needs the consumer's confirmation at purchase. Practical rule: get a **signed order form** for custom pieces stating measurements, price, delivery date, alteration terms and the agreed return position — before taking full payment. [index]
-- **Receipts/invoices:** always issue proper receipts/invoices; the Guangzhou case shows refusal to invoice is itself evidence of fraud in consumers' eyes and in court.
-- **Deceptive tactics to ban internally:** planted fake buyers, fake deposits, fake sales figures ("月销×万"), fake testimonials, "托" at the launch, and any "today only" price that is not real. Each is a false-advertising exposure under Art. 28.
-- Sources: https://www.maxlaw.cn/n/20261014/11851223559039.shtml ; https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html
-
-### 5.6 Privacy, consent and taste
-- Fitting is intimate: private rooms, female fitters, no photography in fitting rooms, written consent before any photo is posted, and no gift or discount conditioned on posting a photo. Check-in photos should show outerwear/styled looks, flat-lays or the themed backdrop — not customers in underwear.
-- Avoid sexualised presentation of the festival (Art. 9(8): content violating good social morals / obscene content), and avoid any minor's image anywhere near lingerie.
+**Recommended starter kit for January 2027 (first month):** #1 + #2 + #3 only. Add #4 in March (Goddess Festival week) and #8 in May (Mother's Day, when you have three months of happy fit-check customers to invite).
 
 ---
 
-## 6. Formats most suitable for a January in-store festival in beauty salons
+## Could not verify / open questions
 
-Shortlist (ranked by fit to a January salon setting, low cost, and compliance safety):
-
-1. **"新年新尺码" free professional measuring week** — the festival hook in every salon: 15-minute appointment, body-data card to take home, no purchase required. (Triumph/Aimer model; the single most transferable format.)
-2. **New Year thank-you salon evening (年终答谢会 theme edition)** — the proven salon format (18:30–21:00, bring-a-girlfriend, awards for loyal customers, customer story, mini-show, lucky draw, dinner/tea), with the lingerie festival as the theme and the light-shaping set as the hero product.
-3. **"封面穿搭沙龙" styling salon (small group, 6–12)** — a stylist shows how fit changes a shirt/knit/jacket; customers try the light-shaping daily set under outerwear; Aimer's 1,200-store model proves it scales.
-4. **Customer runway ("real-body show")** — customers walk in styled outerwear/loungewear over the shaping set; photographed as outfits, not underwear. (Savage X Fenty / VS-diversity lesson, salon-sized.)
-5. **15-minute "穿对内衣" micro-class + wash/care clinic** — the best-performing education content online; ends with a measuring booking, not a pitch. Include a "bring your old bra" fit-check and a trade-in/refresh offer for the daily set.
-6. **Oriental-aesthetics display corner** — dudou heritage, silk/fabric swatches, craft story (SIUF's "东方美学" angle); a photo backdrop for check-in that needs no body imagery.
-7. **Tiered festival offer, printed and fixed:** light-shaping daily set at a published festival price (with a second-piece/gift mechanic, not a fake "today only" cut) → custom upgrade by appointment only, with a written order form (measurements, delivery date, alteration terms, price). Follow-up "wear-check" visits at 2 and 4 weeks are the upgrade moment.
-8. **Shenyang launch (28–29 Dec) as the template:** a short trend show (outerwear styling, not an underwear parade), a measuring masterclass, and a "festival kit" hand-out for salons (backdrop, body-data cards, price list, compliant wording card, photo frame) so every salon runs the same January programme.
-
-**What NOT to do in January:** no "身材管理器"-style designer-visit deposits, no before/after body photos, no weight-loss or "reshape" promises, no planted buyers, no single prepaid card over ¥5,000, no "no refund" receipts.
-
----
-
-## Could not verify
-- **No public conversion/sales data** for any salon lingerie event or for SIUF/Chaoshan as retail events — reported "results" are scale, exhibitor counts and media reads only. Conversion assumptions in §3 are playbook convention, not measured.
-- **No named consumer-facing "内衣文化节" run inside beauty salons** was found; the phrase is used by B2B fairs. The salon festival concept therefore has no direct precedent to copy — it must be assembled from the brand/salon formats above.
-- The Shenyang 28–29 Dec 2026 annual meeting itself was not researched (no name/organiser was given in the mission); the launch format in §6 is a recommendation, not a verified event listing.
-- Douyin report figures (price bands, violation rates) are the report's own estimates from ad-material sampling (Sep–Oct 2026), not platform-official data; the report says so itself.
+1. **Mainland-China lingerie trade-in at scale:** only Aimer (294 people, 2,833 items, 2024) was verified from a primary source. No verified mainland programme from NEIWAI, Ubras, Bananain, Embry Form, Gujin or Maniform was found in search. A salon should **not** claim a national recycling partner exists — run the Soma/Aerie donation-box model and let the brand arrange the downstream partner.
+2. **Chinese sales figures:** cnlingeriehub.com pages give conflicting figures for the same events (e.g. Double 11 lingerie at ¥2.8bn in 24h vs ¥4.8bn vs ¥9.2bn for the Nov 11 blitz; Q4 at 42% vs 22% of annual sales). The site looks AI-generated and is **not** treated as a reliable source; only its directional seasonality (Valentine's / Qixi / Spring Festival peaks; summer breathable; winter thermal) is used, and that is corroborated by JD listings and the seasonal guides.
+3. **Qixi 2027 date:** Wikipedia, China Highlights, TravelChinaGuide and several others say **Sun 8 Aug 2027**; a few Alibaba party pages say 3, 7, 9, 10, 11 or 12 Aug, and one says 26 Aug (which is the 2028 date). Use 8 Aug and confirm on a current lunar calendar before printing.
+4. **I Support the Girls status:** reported "on sabbatical as of Oct 2023" by Green Matters. Do not name it as a live partner without checking.
+5. **Aerie bra-donation partner and reward:** sources differ (I Support the Girls vs Free the Girls; $5 off vs 15% off; $20 trade-in event in Aug 2026). The mechanic is confirmed; the current amount is not.
+6. **520 (20 May) as a lingerie date:** widely used in Chinese retail, but no lingerie-specific source was found — treat as a display-swap day only.
+7. **Mid-Autumn Festival 2027 date and National Day holiday arrangement:** not verified in this research — omitted from the calendar rather than guessed.
+8. **No live verification:** all findings are from web-search index results read 7 Dec 2026. No salon, brand store or trade-in box was checked in a live browser; no current prices, voucher amounts in RMB, or programme availability in a specific Chinese city were confirmed. The RMB voucher suggestions (¥20–50) are proposals, not sourced prices.
+9. **"Fat shift / repositioning" claims:** the permanent-reshaping promise common in Chinese adjusting-bra (调整型) marketing was **not** verified as a medical fact. The report uses only the defensible wording in §3C.
+10. **Old salon gala template:** the 3.8 plan found (https://www.ybwyl.com/shiyongwen/huodongfangan/48218.html) is undated and template-like; it is cited as an example of the format to avoid, not as a current brand programme.
 
 ## Sources
-- https://www.efpp.com/archives/17732 — 20th SIUF / China Intimate Apparel Culture Week, 25 Mar 2025 (index)
-- https://www.szmeetups.com/events/siuf-2027 — SIUF 2026/2027 dates, exhibitors (index)
-- https://art-collection.nftcollectorshub.co.uk/press-release/2024-05-14/8326/underwear-industry-event-2024-china-intimate-apparel-culture-week-and-the-19th-china-international-brand-underwear-fair-opened-in-shenzhen — 19th SIUF, Apr 2024 (index)
-- http://info.texnet.com.cn/detail-1022616.html — 4th Chaoshan Expo, Mar 2025 (index)
-- https://chlngg.com/12927/ — 5th Chaoshan Expo press conference, Nov 2025 (index)
-- https://www.tradingview.com/news/reuters.com,2026-02-15:newsml_ACN105167:0-where-resources-meet-opportunities-ready-to-unleash-your-business-potential-join-us-at-the-5th-china-chaoshan-international-textile-and-garment-exhibition/ — 5th Chaoshan Expo preview (index)
-- https://en.jufair.com/exhibition/hangzhou-brand-underwear/ — 12th Hangzhou Lingerie Exhibition, Dec 2026 (index)
-- https://news.tom.com/202603/4858009301.html — Aimer "内穿也时装" relaunch, Mar 2026 (index)
-- https://www.bilibili.com/video/BV1iBew69E5j — Aimer Goddess Festival show (index)
-- https://www.520730.com/ailehuo/lirong/704045.html — Triumph 1-on-1 try-on, Apr–May 2022 (index)
-- https://brenda.tw/post-213424609/ — Triumph Find the One measuring service (index)
-- https://doc.mbalib.com/view/0b4099b2c7d02ae0a0c38c5f13cf79a2.html — Zhenniya "珍珠港计划" case, 2003 (index)
-- https://ln.cri.cn/n/20230916/efdebcc0-c968-b766-d754-a526873bcfc9.html — 34th Zhongxing Clothing Festival, Shenyang, Sep 2023 (index)
-- https://xpo.su/the-2027-lingerie-fair-circuit-a-global-calendar-takes-shape/ — 2027 global lingerie fair calendar (index)
-- https://www.eventseye.com/fairs-organizers/comexposium-1-1.html — Salon International de la Lingerie dates (index)
-- https://www.thestreet.com/retail/victorias-secret-store-closures — VS bra-fitting / Store of the Future (index)
-- https://magazine.laevolution.com/articles/victorias-secret-fantasy-diversity-and-the-runway-relaunch — VS Fashion Show return (index)
-- https://bodyinclusivity.com/2026/03/14/how-rihannas-savage-x-fenty-shows-rewrote-body-representation-in-lingerie/ — Savage X Fenty (index)
-- https://www.bustle.com/fashion/rihannas-savage-x-fenty-2019-fashion-show-redefined-sexy-through-unapologetically-diverse-casting-18789869 — Savage X Fenty 2019 show (index)
-- https://www.mingyanjiaju.org:443/fanwen/cehuafangan/13133079.html — salon event plans, incl. evening meeting with lingerie show (index)
-- https://www.mingyanjiaju.org:443/fanwen/huodongfangan/14190967.html — salon plans, incl. year-end thank-you meeting / New Year (index)
-- https://www.mingyanjiaju.org:443/fanwen/huodongfangan/8684820.html — 2026 festival salon plans (index)
-- https://youcloud.com/report/s/R1s2qGx/ — Douyin women's underwear report, Sep–Oct 2026: price bands, banned words, image red lines (index; read in full)
-- https://wjorg.com/glossary/guanggao-fa — Advertising Law Arts. 9/17/28/55 explainer (index)
-- https://www.163.com/dy/article/KOAUEI8J053469LG.html — Zaoyang court, ¥119,800 refund (index)
-- https://item.wusiku.top/A/fb/5b/22/vm.htm — Guangzhou Huadu (2020)粤0114民初2828号 shapewear case (index)
-- https://www.douyin.com/shipin/7419920734367156274 — "身材管理器" exposés and pricing (index)
-- https://www.maxlaw.cn/n/20261014/11851223559039.shtml — beauty-salon prepaid card refund rules (index)
-- https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html — Consumer Protection Law, Art. 25 (index)
-- https://cont.jd.com/content/604965?hy_entry=SEO_HypOtherContent — JD Health correct bra-wearing guide (index)
-- http://nv.99.com.cn/rfbj/733806.htm — six bra-wearing points (index)
+
+- Victoria's Secret stores / free bra fitting: https://stores.victoriassecret.com/ ; https://stores.victoriassecret.com/us/ca/sacramento/bra-fitting-1643.html
+- Nordstrom bra fitting: https://www.nordstrom.com/browse/services/bra-fitting-services-and-guide
+- M&S Singapore Lingerie Fitting Room: https://sgmagazine.com/lifestyle/wear-it-right-with-a-bra-fitting-service-at-marks-spencers-new-lingerie-fitting-room/
+- NEIWAI vs Ubras (Totem): https://www.talktototem.com/insights/reports/neiwai-vs-ubras
+- China lingerie market / Double 11 2025 (Fashion China Agency): https://fashionchinaagency.com/understanding-the-chinese-lingerie-market/
+- Ubras Double 11 2020 (Campaign Asia): https://beta.campaignasia.com/article/7-luxury-sectors-chinese-consumers-love-post-covid/468314
+- Harper Wilde Recycle, Bra: https://harperwilde.com/pages/recycle ; https://harperwilde.gorgias.help/en-US/how-do-i-recycle-my-bras-andor-underwear-355017
+- Parade / TerraCycle Second Life: https://www.terracycle.com/en-US/about-terracycle/news/74938
+- Subset recycling: https://wearsubset.com/pages/recycle?sv1=affiliate&sv_campaign_id=1203224&sscid=86665_1795694446_cbf0433c031ce5cdef78f2f3fd01382a&awc=86665_1795694446_cbf0433c031ce5cdef78f2f3fd01382a
+- Intimissimi 2010: https://www.italymagazine.com/featured-story/italian-lingerie-goes-green ; 2013 I:CO: https://www.drapersonline.com/companies/multiples-and-etailers/intimissimi-launches-underwear-recycling-scheme
+- Soma bra donation: https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma
+- Aerie / Soma roundup: https://www.tmj4.com/how-to-recycle-or-donate-your-gently-used-bras
+- Bra Recyclers / I Support the Girls: https://www.greenmatters.com/p/donate-bras ; https://www.gilbertaz.gov/Home/Components/News/News/6244/352?npage=3
+- LaBome Taiwan trade-in (Facebook): https://www.facebook.com/labomebra/posts/pfbid031HNYoxH2sBE2oniv8ENt4UhcQKWniHy8oR2JsoSFbfQHjYntdq4HTeWDBf9ZSB7il
+- Aimer 2024 Sustainability Report (PDF): http://static.cninfo.com.cn/finalpage/2025-04-25/1223280216.PDF
+- Bra Fit Guide (NBCC / Dillard's, PDF): https://www.nationalbreastcancer.org/wp-content/uploads/Bra-Fit-Guide.pdf
+- How to wear a bra: https://www.shopscoopstudio.com/blogs/real-talk/how-to-wear-a-bra
+- Chinese fitting steps: http://health.ce.cn/news/201707/04/t20170704_5395992.shtml ; https://www.360doc.cn/article/4153217_583898300.html
+- Replace / care: https://www.adoreme.com/how-often-to-replace-bras ; https://conturve.com/blogs/news/how-to-care-for-your-bras-washing-drying-storage ; https://www.womanandhome.com/fashion/how-often-should-you-change-your-bra/
+- Lively ambassador programme: https://staging.glossy.co/fashion/how-livelys-100000-member-customer-ambassador-program-has-fueled-its-growth/
+- Little Bra Company A-Team: https://www.thelittlebracompany.com/pages/ambassador-program
+- Feelingirl ambassador / referral: https://feelingirl.com/pages/11
+- Aerie Role Models 2019: https://investors.ae.com/press-releases/news-details/2019/Aerie-Continues-to-Accelerate-Growth-Expands-AerieREAL-Role-Model-Family/default.aspx
+- AerieREAL Voices 2021: https://investors.ae.com/press-releases/news-details/2021/Aerie-Unveils-AerieREAL-Voices-Campaign-With-Aly-Raisman-Antonia-Gentry-Kelsea-Ballerini-Naenae-Twins-and-the-Rollettes-Taking-Center-Stage-to-Share-Their-Real-Selves/default.aspx
+- NEIWAI No Body Is Nobody: https://radii.co/article/brandstorm-neiwai ; https://jingdaily.com/posts/lingerie-neiwai-chinese-women-body-diversity ; https://www.ebrun.com/20230311/513466.shtml
+- Savage X Fenty casting (secondary): https://artlawnetwork.org/tyco-fast/savage-x-fenty-ambassador-program
+- Spring Festival 2027: https://www.trip.com/blog/chinese-new-year-calendar/
+- Mother's Day 2027: https://en.wikipedia.org/wiki/Mother's_Day_(United_States)
+- Qixi 2027: https://en.wikipedia.org/wiki/Qi_Xi ; https://proxy-www.chinahighlights.com/festivals/double-seventh-festival.htm
+- JD red / Mother's Day lingerie listings: https://www.jd.com/brand/13151bc3bdfacb88c1f8.html
+- Seasonal guides: https://marelia.co/blogs/the-boudoir/lingerie-for-every-season-summer-to-winter?_pos=36&_sid=a9b5e99e4&_ss=r ; https://cougarmetropolis.com/journal/seasonal-lingerie-guide
+- Old salon 3.8 gala template (format to avoid): https://www.ybwyl.com/shiyongwen/huodongfangan/48218.html
+- Bring-a-friend: https://www.threads.com/@confettiandclothboutique/post/DcBOkb0G4sK ; https://www.instagram.com/p/DYNZYJ5iclc/ ; https://rafflepress.com/refer-a-friend-promotion-ideas/ ; https://www.webtoffee.com/blog/referral-program-ideas/
+- Aerie Bra Trade-In event (Instagram reel, Aug 2026): https://www.instagram.com/reel/DbycdI4NSWt/
