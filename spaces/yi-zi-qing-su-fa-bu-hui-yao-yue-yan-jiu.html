@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>依姿轻塑发布会邀约研究</title>
+<style>
+:root{
+--bg:#fdfbf7; --surface:#ffffff; --surface2:#f7f1e6; --ink:#211c15; --muted:#6f6659; --line:#e7ddcc;
+--red:#8f2727; --red-soft:#fdf0ec; --gold:#a9853d; --gold-soft:#fbf3df; --teal:#2a5d4f;
+--radius:16px;
+}
+@media (prefers-color-scheme: dark){
+:root{ --bg:#131110; --surface:#1e1a17; --surface2:#26201b; --ink:#f3ede3; --muted:#b8ab99; --line:#3a332a; --red:#e99a8a; --red-soft:#2e1f1c; --gold:#d9b56a; --gold-soft:#2b2417; --teal:#7ec8b3;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+button{min-height:40px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 56px}
+.hero{padding:28px 0 8px}
+.eyebrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted);letter-spacing:.04em}
+.pill{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:13px}
+.pill strong{color:var(--red)}
+h1{font-family:"Noto Serif SC","Songti SC",serif;font-size:clamp(30px,6vw,52px);line-height:1.05;margin:14px 0 8px;font-weight:800;letter-spacing:.01em}
+h1 span{color:var(--red)}
+.lead{font-size:17px;color:var(--muted);max-width:720px;margin:0}
+.hero-grid{display:grid;grid-template-columns:1.15fr.85fr;gap:16px;margin-top:20px}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.card h3{margin:0 0 10px;font-size:15px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fact{border-top:2px solid var(--gold);padding-top:8px}
+.fact b{display:block;font-size:13px;color:var(--muted);font-weight:600}
+.fact span{font-size:15px;font-weight:700}
+.note{font-size:13px;color:var(--muted);background:var(--gold-soft);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin:18px -18px 0;padding:10px 18px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--surface);padding:9px 14px;border-radius:999px;font-size:14px;min-height:38px;display:inline-flex;align-items:center}
+section{padding:28px 0 6px}
+h2{font-family:"Noto Serif SC","Songti SC",serif;font-size:26px;margin:0 0 6px;line-height:1.2}
+.sub{color:var(--muted);margin:0 0 16px;max-width:760px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+.step{display:flex;gap:12px}
+.num{width:36px;height:36px;flex:0 0 36px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-weight:800}
+.step h4{margin:2px 0 4px}
+.step p{margin:0;color:var(--muted);font-size:14px}
+.pain{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.pain li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.pain li b{color:var(--red)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 16px;cursor:pointer;font-size:14px;font-weight:600}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.draft{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.draft pre{white-space:pre-wrap;font-family:inherit;font-size:15px;line-height:1.8;margin:0}
+.copyrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;padding:10px 18px;cursor:pointer;font-weight:700}
+.btn.ghost{background:transparent;color:var(--ink)}
+.copied{font-size:13px;color:var(--teal);font-weight:700}
+.poster-wrap{display:grid;grid-template-columns:320px 1fr;gap:18px;align-items:start}
+@media(max-width:760px){.poster-wrap{grid-template-columns:1fr}}
+.poster{aspect-ratio:1242/1900;max-width:320px;margin:0 auto;width:100%;border-radius:18px;background:linear-gradient(168deg,#7d1f1f 0%,#9e2b23 42%,#c49a4a 130%);color:#fff;padding:22px 18px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.poster small{letter-spacing:.18em;opacity:.85}
+.poster.pt{font-family:"Noto Serif SC",serif;font-size:30px;line-height:1.15;font-weight:800;margin:10px 0}
+.poster.pl{border-top:1px solid rgba(255,255,255,.45);padding-top:10px;font-size:13px;line-height:1.7}
+.qr{width:64px;height:64px;background:#fff;border-radius:8px;display:grid;place-items:center;color:#222;font-size:11px;text-align:center;line-height:1.2;padding:6px}
+.layers{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.layers li{display:flex;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
+.layers b{color:var(--gold);white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--muted)}
+@media(max-width:760px){
+.table-stack thead{display:none}
+.table-stack tr{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:6px 10px}
+.table-stack td{display:block;border:none;padding:6px 2px}
+.table-stack td::before{content:attr(data-l);display:block;font-size:12px;color:var(--muted);font-weight:700}
+}
+.formula{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:14px}
+.formula b{display:block;margin-bottom:4px}
+.formula p{margin:0;color:var(--muted);font-size:14px}
+.warn{background:var(--red-soft);border:1px solid color-mix(in srgb, var(--red) 25%, var(--line));border-radius:var(--radius);padding:16px}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.check li{padding:10px 12px 10px 36px;position:relative;background:var(--surface);border:1px solid var(--line);border-radius:10px;font-size:14px}
+.check li::before{content:"—";position:absolute;left:14px;color:var(--red);font-weight:800}
+.timeline{display:grid;gap:0}
+.tl{display:flex;gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.tl:last-child{border:none}
+.tl b{min-width:92px;color:var(--red)}
+.sources{font-size:13px;color:var(--muted)}
+.sources li{margin-bottom:6px;word-break:break-all}
+footer{margin-top:28px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:13px}
+.tag{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:2px 8px;color:var(--muted);margin-left:6px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<div class="eyebrow"><span class="pill">研究整理 · 2026-11-29</span><span class="pill">对象：<strong>美容院老板（B端）</strong></span><span class="pill">不是顾客答谢会文案</span></div>
+<h1>依姿轻塑 <span>发布会邀约</span><br>招商文案与海报研究</h1>
+<p class="lead">为 12 月 28–29 日沈阳依洛缇年会上的依姿发布做准备：全网招商套路、邀约范文结构、海报文案层级和合规避坑，整理成待确认的工作草稿。所有未定的政策、场地、席位、试穿安排和权益都留了显式占位，确认后替换才能对外发出，不编数字。</p>
+<div class="hero-grid">
+<div class="card">
+<h3>这场会，先把四件事说清</h3>
+<div class="facts">
+<div class="fact"><b>时间</b><span>2026 年 12 月 28–29 日 · 两天</span></div>
+<div class="fact"><b>地点</b><span>沈阳 · 酒店及厅名</span></div>
+<div class="fact"><b>场合</b><span>依洛缇年度盛典内发布</span></div>
+<div class="fact"><b>主角</b><span>YIZI 依姿轻塑 · 专业轻塑内衣 · 配码产品</span></div>
+</div>
+<p style="margin:12px 0 0;color:var(--muted);font-size:14px">定位口径（沿用已定稿）：轻轻地塑，塑而不束。配码即穿，不做私人定制量体；体验与升级路径通往依洛缇高端私人定制体雕。两天议程须分开写清——哪天是年会、哪天是发布与合作沟通，避免店主只来一天。</p>
+</div>
+<div class="note">
+<strong style="color:var(--ink)">先说清边界</strong><br>
+公开渠道未检索到「依姿轻塑」「依洛缇」的可核实品牌页、官网或加盟信息，品牌关系、产品与年会细节均以任务给定为准（研究原文核实声明）。本页出现的他人品牌政策、数字与处罚案例均标了出处；凡写处，须以品牌方最终确认信息替换后才能对外发出。
+</div>
+</div>
+<nav class="nav" aria-label="本页目录">
+<a href="#taolu">招商套路</a><a href="#tongdian">店主痛点</a><a href="#yaoyue">邀约三件套</a><a href="#haibao">海报参考</a><a href="#jushi">句式库</a><a href="#bikeng">避坑清单</a><a href="#daiqueren">待确认与节奏</a>
+</nav>
+</header>
+
+<section id="taolu">
+<h2>一、招商文案套路：先验证，再行动</h2>
+<p class="sub">2025 年招商文案 5 步法的核心，是从「说服逻辑」转向「验证逻辑」——不空谈赛道，给店主可验证的案例、数据和低门槛台阶。来源：网易号「招商大脑袋」《2025 年品牌招商文案怎么写》（文中百分比与倍数为作者自述，未独立核实）。</p>
+<div class="grid2">
+<div class="card"><div class="step"><div class="num">1</div><div><h4>精准痛点镜像</h4><p>不用空泛的市场前景开场，用店主自己的处境开场。原文例：「83% 的县城创业者最焦虑选址难题」——数字须换成依姿自己的真实调研。</p></div></div></div>
+<div class="card"><div class="step"><div class="num">2</div><div><h4>动态数据支撑</h4><p>不用「年增长 20%」这类模糊话，改用过程数据，如「单店季度复购率从 38% 提升至 53%」（方法论示例，非依姿数据）。</p></div></div></div>
+<div class="card"><div class="step"><div class="num">3</div><div><h4>利益可视化 · 给店主算账</h4><p>把利益做成能看见的东西。对依姿的映射：现有顾客里有多少人有塑形需求 → 配码产品无需量体、上手快 → 到店试穿、当场沟通。</p></div></div></div>
+<div class="card"><div class="step"><div class="num">4</div><div><h4>信任链闭环</h4><p>三要素缺一不可：可验证的成功案例（带门店定位）、能联系上的人、第三方检测报告（如 SGS）。没有的，不写。</p></div></div></div>
+<div class="card" style="grid-column:1/-1"><div class="step"><div class="num">5</div><div><h4>行动台阶：别一上来就「立即加盟」</h4><p>拆成三步：先算账 → 再锁区域→ 先来现场看产品、试穿。邀约稿的落点同样如此：<strong>先来沈阳看产品，再谈合作。</strong>另需前置「全网品牌基建」：官网、百科、问答、抖音/视频号矩阵，让店主搜得到、查得着。</p></div></div></div>
+</div>
+<div class="card" style="margin-top:14px">
+<h3>同类品牌加盟页的骨架（可对照，不可照搬措辞）</h3>
+<p style="margin:0 0 8px;font-size:14px"><strong>黛妮芳（塑身美体）</strong>加盟页结构最完整：条件 6 条（认同理念、20㎡以上铺面等）→ 优势 8 条（风险 / 产品 / 品牌 / 差异化 / 渠道 / 人才 / 文化 / 服务）→ 流程 6 步（申请 → 审核 → 签约付款 → 定开业时间 → 培训筹备 → 驻店实战）→ 政策 6 条（开业物料、道具支持、首批拿货 100% 等值调换货、广告、培训、每年八大节日活动支持），合作费用「面议」。其功效句属高风险表述，不可照搬。来源：<a href="https://www.efef.com.cn/brand-3038/" target="_blank" rel="noopener">efef.com.cn/brand-3038</a>（页面自声明内容为转载/品牌商提供）</p>
+<p style="margin:0;font-size:14px"><strong>马克宝迪</strong>把门槛写得很具体（店面 200㎡以上、员工 7 人以上、固定客源 100 人以上、经营 1 年以上、月均营业额 5 万元以上）——可作依姿筛选合作店的参考口径，数字须按依姿实际政策重定。来源：<a href="https://www.fzxq.com/corp/jiameng-livyk8737.html" target="_blank" rel="noopener">fzxq.com 加盟细则</a>。<strong>婷美</strong>的「600 万人体数据库、专利与认证」写法可学结构（第三方认证 + 可查荣誉），其「第一品牌」等措辞今日不可再用。</p>
+</div>
+</section>
+
+<section id="tongdian">
+<h2>二、美容院老板的真实痛点</h2>
+<p class="sub">邀约开头不要讲产品，先讲店主正在头疼的事。以下来自美容院会员营销实战资料（GODEX AI 行业 PDF），可直接派生标题与开场。</p>
+<ul class="pain">
+<li><b>沉睡会员唤醒率不足 5%</b> —— 系统里几千会员，每月活跃到店不到 200 人。</li>
+<li><b>群发广告转化不到 1%</b> —— 「店庆五折」式同质化触达，还加速流失；行业已从流量红利转向「留量博弈」，办卡打折模式失效。</li>
+<li><b>员工离职带走核心客户</b> —— 客户加在个人微信上，店里没有客户资产沉淀。</li>
+<li><b>库存与消耗脱节</b> —— 顾客到店做项目，核心产品却缺货，引发客诉。</li>
+<li><b>会员画像模糊</b> —— 盲目推销、推荐不匹配，成交率低、顾客反感硬推销。</li>
+</ul>
+<div class="note" style="margin-top:12px">由痛点派生的标题（研究改编，非原文）：「店里有几千个沉睡会员，你缺的不是拓客，是一个让她们回来的理由」「美容师一走，客户就走：你的店，到底是谁的店？」「不靠打折、不靠办卡：一个让老客主动加单的品类」。</div>
+</section>
+
+<section id="yaoyue">
+<h2>三、邀约三件套（待确认草稿） <span class="tag">改编草稿 · 审改后使用</span></h2>
+<p class="sub">公开渠道几乎没有「面向美容院老板」的塑身内衣发布会邀约范文——现有范文多是面向终端顾客的答谢会（礼品、大奖、联谊），老板不为礼品而来，为「能赚钱的新品类 + 可落地的扶持 + 区域先机」而来。以下三稿按已验证套路改编，内为待确认占位，<strong>不可直接发出</strong>。规律：第一句放利益点，最后一句放行动指令；每稿只讲一个主利益。邀约话术另有实战标准：3 分钟内、最好 5 句内讲完，首尾句用重音放利益点，全员书面演练（讲师网·刘畅）。</p>
+<div class="tabs" role="tablist" aria-label="邀约稿版本">
+<button class="tab" role="tab" aria-selected="true" data-t="a">A · 正式邀请函（H5主文案）</button>
+<button class="tab" role="tab" aria-selected="false" data-t="b">B · 朋友圈 / 微信群短邀约</button>
+<button class="tab" role="tab" aria-selected="false" data-t="c">C · 一对一话术（5句内）</button>
+</div>
+<div class="draft">
+<pre id="draftText"></pre>
+<div class="copyrow"><button class="btn" id="copyBtn">复制这稿</button><span class="copied" id="copyOk" hidden>已复制，去替换后再发</span></div>
+</div>
+<div class="card" style="margin-top:14px">
+<h3>邀请函必填信息（2026 年会季指南）</h3>
+<p style="margin:0;font-size:14px">核心结论：「信息准确 + 能统计 + 领导好过目」，视觉其次。必须写全：活动全称、起止时间、地点到厅、议程（含签到时间）、着装、<strong>报名截止</strong>、联系人电话。报名截止是隐藏的效率开关——写明截止，回复率明显提高。报名表单别超过 5 项，最少「姓名 + 是否出席」。对外客户版与对内员工版分开写。来源：<a href="https://www.cnblogs.com/GrowthUME/p/23545459" target="_blank" rel="noopener">cnblogs · 2026 年会邀请函指南</a>（2026-11-04）</p>
+</div>
+</section>
+
+<section id="haibao">
+<h2>四、海报设计参考</h2>
+<p class="sub">最稳妥的方向：红金风全屏竖版，与稿定美业发布会邀请函主流模板一致，保住「年会盛典」的识别度；「轻盈感」差异放在朋友圈次级海报（米白 + 香槟金 + 柔粉）。手机海报推荐 1242 × 2688 px，信息量不足可用 1242 × 2208 px，多留白，层级只认三要素：主题、时间、地点。</p>
+<div class="poster-wrap">
+<div class="poster" aria-label="海报文案层级示意（版式示意，非定稿设计）">
+<div><small>YILUOTI ANNUAL MEETING · SHENYANG</small><div class="pt">依姿轻塑<br>品牌发布会</div><div style="font-size:14px;opacity:.92">轻轻地塑，塑而不束<br>专业轻塑内衣 · 配码即穿</div></div>
+<div class="pl">2026 年 12 月 28–29 日<br>沈阳 · <br>新品首发 / 【试穿安排待确认】 / <div style="display:flex;gap:12px;align-items:center;margin-top:12px"><div class="qr">扫码<br>报名</div><div>扫码报名 · 【席位安排待确认】<br>报名截止</div></div></div>
+</div>
+<div>
+<h3 style="margin-top:0">文案层级（从大到小，亮点不超过 3 行）</h3>
+<ul class="layers">
+<li><b>第 1 层</b><span>主标题：依姿轻塑 · 品牌发布会（或：依洛缇 2026 年度盛典）</span></li>
+<li><b>第 2 层</b><span>12 月 28–29 日 · 沈阳</span></li>
+<li><b>第 3 层</b><span>三个亮点：新品首发 / 【试穿安排待确认】 / </span></li>
+<li><b>第 4 层</b><span>扫码报名 · 【席位安排待确认】 · 报名截止——二维码旁必须写清「扫码报名」，不能只放码</span></li>
+<li><b>第 5 层</b><span>主办方 / 联系人电话 / 二维码（最小字号）</span></li>
+</ul>
+<p style="font-size:14px;color:var(--muted)">版式：标题大字粗体、副标题细体；时间地点用色块或金线分隔。招商海报必备元素：品牌 LOGO、联系方式、活动亮点、优惠信息（美图设计室专题）。主模板参考：稿定 No.202013872「展厅启幕 诚邀莅临」红金风全屏竖版，<a href="https://sdkv2.open.gaoding.com/template/202013872" target="_blank" rel="noopener">打开模板页</a>；同类招商全屏海报 <a href="https://sdkv2.open.gaoding.com/template/200105794" target="_blank" rel="noopener">No.200105794</a>。</p>
+</div>
+</div>
+<div class="card" style="margin-top:16px">
+<h3>去哪找模板与灵感</h3>
+<table class="table-stack">
+<thead><tr><th>平台</th><th>用途</th><th>注意</th></tr></thead>
+<tbody>
+<tr><td data-l="平台"><a href="https://sdkv2.open.gaoding.com/template/202013872" target="_blank" rel="noopener">稿定设计</a></td><td data-l="用途">美业邀请函 / 招商海报，红金风为主，在线改字换图；站内搜「美容院招商加盟」「新品发布会邀请函」</td><td data-l="注意">免费范围与商用授权以页面标注为准</td></tr>
+<tr><td data-l="平台"><a href="https://www.designkit.cn/topic/beauty-investment-promotion" target="_blank" rel="noopener">美图设计室</a></td><td data-l="用途">美容招商模板，手机端体验好，适合朋友圈海报快速出图</td><td data-l="注意">同上，看授权标注</td></tr>
+<tr><td data-l="平台">千图网</td><td data-l="用途">正版商用设计素材库，海报 / PPT / 图片模板</td><td data-l="注意">官网地址未在检索结果中给出完整 URL，请站内搜索进入；版权以素材协议为准</td></tr>
+<tr><td data-l="平台">Canva 可画</td><td data-l="用途">活动海报、团队协作、AI 一键生成，中文模板多</td><td data-l="注意">热门模板易撞图；高清商用素材多需会员</td></tr>
+<tr><td data-l="平台">易企秀</td><td data-l="用途">H5 邀请函，商务模板与动效足</td><td data-l="注意">对外年会、客户在场、要品牌感时首选</td></tr>
+<tr><td data-l="平台"><a href="http://huaban.com" target="_blank" rel="noopener">花瓣网</a> / 小红书 / 微信公众号</td><td data-l="用途">只作灵感：看真实爆款的标题与封面结构、同行年会推文的议程写法</td><td data-l="注意">花瓣素材版权归原作者，不可直接商用下载图；小红书只学结构，不搬图搬文案</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="jushi">
+<h2>五、可直接借鉴的句式与结构</h2>
+<p class="sub">标题公式按招商 5 步法与店主痛点派生，内数据须替换为真实信息；六段结构来自招商文案「六步法」（标题 → 开头 → 评价 → 价值 → 承诺 → 行动）。</p>
+<div class="grid3">
+<div class="formula"><b>痛点 + 反问</b><p>「店里躺着几千个沉睡会员，你缺的不是拓客，是一个让她们回来的理由」</p></div>
+<div class="formula"><b>数字 + 对比</b><p>「从 38% 到 53%：一家美容院单店季度复购率的变化」（数字为方法论示例，非依姿数据）</p></div>
+<div class="formula"><b>新品类 + 低门槛</b><p>「不用量体、不用等定制：配码即穿的轻塑内衣，第一次进店就能卖」</p></div>
+<div class="formula"><b>升级路径</b><p>「从轻塑入门，到私人定制体雕：一个顾客的两段生意」</p></div>
+<div class="formula"><b>稀缺 + 时间地点</b><p>「12 月 28–29 日沈阳：依姿轻塑第一次公开亮相，只讲产品与政策」——「首发 / 独家」类词须待政策确认并经合规审查后保留</p></div>
+<div class="formula"><b>身份确认</b><p>「写给还在为『加什么新项目』纠结的美容院老板」</p></div>
+</div>
+<div class="card" style="margin-top:14px">
+<h3>招商长文六段填充法</h3>
+<p style="margin:0;font-size:14px;line-height:1.9">① <strong>标题</strong>：痛点或新品类一句话。② <strong>开头</strong>：店主处境镜像（沉睡会员、员工带走客户、打折失效——每点须有真实依据，不编本品牌调研数据）。③ <strong>评价</strong>：为什么是现在、为什么是轻塑——落在「配码 / 现货 / 试穿」等可验证事实上。④ <strong>价值</strong>：产品（全线配码、试穿体验）+ 模式（B2B 加盟、区域保护）+ 升级（通往依洛缇私人定制）。⑤ <strong>承诺</strong>：扶持清单逐项以依姿实际政策替换（可对照黛妮芳骨架：培训、驻店、物料、换货、活动支持），<strong>无政策不写</strong>。⑥ <strong>行动</strong>：先来沈阳看产品 → 再谈合作，带报名截止与扫码。</p>
+<p style="margin:10px 0 0;font-size:14px"><strong>信任状只用合规版：</strong>真实持有的第三方检测报告、面料/工艺认证（如 Oeko-Tex Standard 100）、带门店定位与店主授权的真实案例、真实专利号。不可用：无法查证的「第一 / 最 / 首家 / 顶级」、无出处销量、无授权的明星与央视背书。</p>
+</div>
+</section>
+
+<section id="bikeng">
+<h2>六、避坑清单：这个品类，罚单都是真的</h2>
+<p class="sub">塑身 / 体雕是虚假宣传重灾区。下面每条都有出处，文案和现场话术过稿前逐条对照。</p>
+<div class="warn">
+<strong>绝对化用语不要用：</strong>最、最佳、第一、中国第一、全网第一、销量第一、唯一、首个、首选、首家、顶级、极致、国家级、世界级、全球首发、独一无二、万能、100%、永久、特效。《广告法》第五十七条口径：处 20 万元以上 100 万元以下罚款，情节严重可吊销营业执照（据 2019 年禁用词汇总帖，正式发布前以现行《广告法》复核）。所以「中国美体修形第一品牌」「顶级轻塑」「唯一配码体系」这类标题不可直接用。
+</div>
+<div class="grid2" style="margin-top:14px">
+<div class="card"><h3>功效词不要出现在海报与文案里</h3><p style="margin:0;font-size:14px">减肥、瘦身、溶脂、吸脂、燃烧脂肪、燃脂、排毒、促进新陈代谢、改善内分泌、平衡荷尔蒙、调理身体、扶正脊椎、改善血液循环、XX 天见效、速效、特效、丰胸。刺激消费词同样不用：秒杀、抢爆、再不抢就没了、万人疯抢、仅此一次（无具体时限时）。时限必须写具体：「12 月 XX 日 18:00 前报名」可以，「限时优惠、随时结束」不可以。</p></div>
+<div class="card"><h3>安全替代表述（落在可验证事实上）</h3><p style="margin:0;font-size:14px">不说「燃脂瘦身」，说「版型收拢视觉线条、穿着贴合舒适」；不说「调理身体 / 促进代谢」，说「面料成分、透气亲肤、配码试穿」；不说「XX 天见效」，说「现场试穿、即刻感受版型与舒适度」；「能量石 / 远红外」类说法除非有检测报告且只表述材料事实——九极案中此类解释并未免除虚假广告责任。「脂肪流动 / 调拨 / 重整」叙事行业常见，但已被处罚案例点名，依姿的「轻塑」应落在版型、面料、穿着体验与配码适配上。</p></div>
+</div>
+<div class="card" style="margin-top:14px">
+<h3>真实处罚案例</h3>
+<table class="table-stack">
+<thead><tr><th>案例</th><th>宣称</th><th>结果</th></tr></thead>
+<tbody>
+<tr><td data-l="案例">九极真美（九极生物，2024-05-22）</td><td data-l="宣称">塑形内衣含「能量石」，能调理身体、促进新陈代谢；单套近万元</td><td data-l="结果">广州市黄埔区市监局责令停止发布违法广告、消除影响，罚款 25 万元。<a href="https://c.m.163.com/news/a/KDMUSJ08053469LG.html" target="_blank" rel="noopener">极目新闻</a></td></tr>
+<tr><td data-l="案例">十堰某服装店 3 款塑身内衣（2023）</td><td data-l="宣称">「减肥燃脂、瘦身收腹、排毒塑型、亲肤抑菌、减少妇科疾病的发生、重整脂肪、强力瘦身」，无依据、无检验报告</td><td data-l="结果">构成虚假宣传，被房县市监局依法处罚。<a href="http://sywb.10yan.com/uploadfiles/sywb/20231207/20231207A06.pdf" target="_blank" rel="noopener">十堰晚报案例 PDF</a></td></tr>
+<tr><td data-l="案例">宁德甩脂机案（2025-01）</td><td data-l="宣称">「瘦肚子、瘦腿、甩脂、快速燃脂减脂塑形」，无法提供真实性证明；另涉「CCTV 联展品牌」无授权使用</td><td data-l="结果">违反《广告法》第四条、第二十八条，罚款 6600 元。<a href="https://finance.sina.cn/2025-11-05/detail-infwismz2965912.d.html" target="_blank" rel="noopener">新浪财经</a></td></tr>
+<tr><td data-l="案例">台湾金薇塑身衣案（公平会，2024 · 仅作参照）</td><td data-l="宣称">「收腹 燃脂 收腰 塑型」「躺着也能瘦」，无医学依据</td><td data-l="结果">罚 10 万新台币</td></tr>
+</tbody>
+</table>
+</div>
+<div class="grid2" style="margin-top:14px">
+<div class="card"><h3>加盟模式：九极案的反向清单</h3><ul class="check">
+<li>高价套装 + 功效只当面谈、价格不透明 —— 反向：明码标价，或写清「面议」的沟通流程</li>
+<li>加盟费分档 + 推荐新人奖励、各级提成 —— 不用「拉人头奖励」作卖点</li>
+<li>无正规合同发票、走私人账号收款 —— 反向：正规合同、发票、对公收款</li>
+<li>靠情绪价值与频繁聚餐拉拢 —— 扶持政策书面化，不承诺收益，不写「稳赚」「低投入高回报」</li>
+</ul></div>
+<div class="card"><h3>审美与流程上的坑</h3><ul class="check">
+<li>「携手共赢、共创辉煌、璀璨盛典」单独用等于没说，必须配具体信息（时间、产品、政策）</li>
+<li>「参加就有礼品、大奖等您来拿」对顾客有效、对店主无效，还拉低 B2B 专业感；对店主讲「能带走什么」</li>
+<li>贩卖焦虑 / 羞辱式文案不用；他人海报图与文案不搬运，只学结构</li>
+<li>只发一张海报不够：三级邀约（群发海报 → 一对一跟进 → 重点店主亲自邀约、预留 VIP 席）</li>
+<li>邀请函不放收款码 / 收费入口；如需收费走单独确认流程并开凭证</li>
+<li>两天会议程不要写成一天；正式印刷前打样核对色彩与二维码落点</li>
+</ul></div>
+</div>
+</section>
+
+<section id="daiqueren">
+<h2>七、待确认清单与邀约节奏</h2>
+<p class="sub">以下全部未在公开渠道核实，定下来才能替换邀约稿与海报里的占位符。在此之前，邀约稿不可直接发出。</p>
+<div class="grid2">
+<div class="card"><h3>待确认（开放问题）</h3><ul class="check">
+<li>沈阳场地：酒店名、厅名、地址、签到时间、着装要求</li>
+<li>两天议程分工：28 日与 29 日各自内容（年会 / 发布 / 合作沟通）</li>
+<li>报名截止日期、席位数量、报名表单字段（不超过 5 项）</li>
+<li>现场权益：首批合作政策、区域保护、试穿安排、培训与标杆门店分享——有政策才写进文案</li>
+<li>主办方全称、联系人、电话（邀请函落款）</li>
+<li>依姿价格与加盟费用：本研究未给出任何数字；同类品牌平台标价（如婷美「5 万以下」、黛妮芳「面议」）只是 listing 口径，不可作定价依据</li>
+<li>正式发布前，以现行《广告法》《反不正当竞争法》及市监最新口径做一次合规审查（本页不构成法律意见）</li>
+</ul></div>
+<div class="card"><h3>邀约节奏（综合年会指南与会议营销实战）</h3><div class="timeline">
+<div class="tl"><b>12 月初</b><span>首轮：提前约 3 周发正式 H5 邀请函 + 红金主海报（宣传期可更早，约 30 天）</span></div>
+<div class="tl"><b>一周后</b><span>二轮：一对一电话 / 微信跟进意向店主，话术 5 句内，首尾放利益点；黄金客户由负责人亲自邀约、预留 VIP 席</span></div>
+<div class="tl"><b>截止前 1 天</b><span>最后提醒：「报名今晚截止，明日按名单预留席位与资料」；每天统计邀约进展，欠量次日补上</span></div>
+<div class="tl"><b>会后 48 小时</b><span>未到场意向客户回访，发送现场回顾与政策摘要</span></div>
+</div>
+<p style="font-size:13px;color:var(--muted);margin:10px 0 0">防爽约参考：讲师网实战提到邀约函可收取小额费用（如 20 元/张）避免「免费没人珍惜」——是否采用由品牌方定，且须走正规凭证流程，不放在邀请函上收款。</p></div>
+</div>
+</section>
+
+<footer>
+<h3 style="color:var(--ink);margin:0 0 8px">主要来源</h3>
+<ul class="sources">
+<li>招商 5 步法：<a href="https://www.163.com/dy/article/JUJ2CIM5053808C5.html" target="_blank" rel="noopener">163.com/dy/article/JUJ2CIM5053808C5</a>（已打开；文中数据为作者自述）</li>
+<li>店主痛点：<a href="https://www.godexai.com/pdfs/industry-beauty-salon-member.pdf" target="_blank" rel="noopener">godexai.com 美容院会员营销 PDF</a></li>
+<li>黛妮芳加盟页：<a href="https://www.efef.com.cn/brand-3038/" target="_blank" rel="noopener">efef.com.cn/brand-3038</a>；马克宝迪：<a href="https://www.fzxq.com/corp/jiameng-livyk8737.html" target="_blank" rel="noopener">fzxq.com</a>；招商六步法：<a href="http://www.jzd365.com/guanggaozhaoshangwenan/" target="_blank" rel="noopener">jzd365.com</a></li>
+<li>年会邀请函指南：<a href="https://www.cnblogs.com/GrowthUME/p/23545459" target="_blank" rel="noopener">cnblogs.com/GrowthUME/p/23545459</a>；会议营销邀约实战：<a href="http://xm.jiangshi.org/520871/blog_884923.html" target="_blank" rel="noopener">jiangshi.org</a></li>
+<li>海报模板与规范：<a href="https://sdkv2.open.gaoding.com/template/202013872" target="_blank" rel="noopener">稿定 No.202013872</a>、<a href="https://gdce.yuque.com/gksiz6/drcay5/pgetbg15y66696ia?language=en-us" target="_blank" rel="noopener">稿定邀请函创作要点（语雀）</a>、<a href="https://www.designkit.cn/topic/beauty-investment-promotion" target="_blank" rel="noopener">美图设计室美容招商专题</a></li>
+<li>合规：<a href="https://cj.sina.com.cn/articles/view/2683912785/9ff9425101900gv59" target="_blank" rel="noopener">新浪财经 · 广告法禁用词汇总（2019）</a>、<a href="https://c.m.163.com/news/a/KDMUSJ08053469LG.html" target="_blank" rel="noopener">极目新闻 · 九极真美案</a></li>
+</ul>
+<p>研究整理时间：2026-11-29。美容院邀请函范文库（科龙、布袋范文网、92read）多为多年前通用范文，措辞已过时，本页只取其结构。小红书 / 公众号的实时爆款未逐条抓取，建议站内以「美业招商」「美容院加盟」「年会邀请函」实时检索，只作结构参考。</p>
+</footer>
+</div>
+<script>
+var drafts={
+a:"尊敬的负责人：\n\n您好！\n\n依洛缇 2026 年度盛典暨依姿轻塑品牌发布会，谨定于 2026 年 12 月 28–29 日在沈阳举行，诚邀您拨冗莅临。\n\n两天时间，您将看到：① 依姿轻塑全线配码产品亮相与【试穿安排待确认】——无需量体定制，到店即可配码、即刻上项；② 现场发布；③ ，以及从轻塑到高端私人定制体雕的升级路径。\n\n【席位安排待确认】，请于前扫码报名，以便我们为您预留席位与资料。\n\n敬邀",
+b:"沈阳，12 月 28–29 日，两天。\n\n依洛缇年会上，一个新品牌要发布了——依姿轻塑，专业轻塑内衣，配码即穿，不用等定制周期。老客想塑形、想加单的店，这次可以来现场看产品、试穿、算账。\n\n。【席位安排待确认】，前扫码报名，我帮你留位。\n\n#依姿轻塑 #依洛缇年会 #沈阳",
+c:"1.「X 姐，12 月 28–29 日沈阳依洛缇年会，我们要发布一个新品牌依姿轻塑，轻塑内衣，配码就能上，不要定制周期。」\n2.「现场能看全线产品【试穿安排待确认】，还能直接算你店里老客加单的账。」\n3.「只在现场发布。」\n4.「我帮你留个位，前确认就行，你看 28 号能到吗？」\n5.（若犹豫）「没关系，先来看看产品再决定，不合适就当来年会学习交流。」"
+};
+var pre=document.getElementById('draftText'), ok=document.getElementById('copyOk'), cur='a';
+function show(k){cur=k;pre.textContent=drafts[k];ok.hidden=true;var tabs=document.querySelectorAll('.tab');for(var i=0;i<tabs.length;i++){tabs[i].setAttribute('aria-selected',tabs[i].getAttribute('data-t')===k?'true':'false');}}
+var tabs=document.querySelectorAll('.tab');
+for(var i=0;i<tabs.length;i++){tabs[i].addEventListener('click',function(){show(this.getAttribute('data-t'));});}
+show('a');
+document.getElementById('copyBtn').addEventListener('click',function(){
+var t=drafts[cur];
+function done(){ok.hidden=false;}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done,function(){fallback();});}else{fallback();}
+function fallback(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');}catch(e){}document.body.removeChild(ta);done();}
+});
+</script>
+</body>
+</html>
