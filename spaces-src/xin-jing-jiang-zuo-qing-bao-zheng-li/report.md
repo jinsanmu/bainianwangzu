@@ -1,507 +1,503 @@
-# 《心经》讲稿情报报告 —— 2026年12月1日依洛缇商学院领导人会议第一讲
+# Heart Sutra Teaching Methods — for a One-Session Lecture for Business Leaders
+**Date / use:** One session on 2026-12-01, 3 days of preparation, simple venue setup, Chinese-speaking / business-leader audience, non-Buddhist-friendly, healing / mindfulness framing — not doctrinal history.
+**Research date:** 2026-11-27. All sources below were read via web search / text fetch on that date (`index` / text-fetch verification, not a live in-room check). No prices, availability or venue booking were live-verified.
+**Core text used everywhere:** 玄奘译《般若波罗蜜多心经》, 260字, 《大正藏》T08n0251 — the通行本 in almost all the sources below.
 
-- 讲座：2026年12月1日（周二），依洛缇商学院领导人会议，第一讲《心经》晚课
-- 用途：先掌握信息再做讲稿。本报告只给情报、原文、金句、案例、出处和核实状态，不写讲稿正文。讲稿由主聊后续再做。
-- 搜集时间：2026-11-30；方法：5路并行检索，共约45次 browser.search（中文＋英文），只写搜索结果实际看到的内容。
-- 讲师风格（用户自述）：出类拔萃、能举一反三、能把经典转化成生活中的实际案例。课程要像设计电影大片一样设计：先做架构——时间轴（2小时内）、顺序、情绪轴／起承转合，开场什么感觉，什么时候心情什么状态，什么时候理解什么、明白什么。
-- 已定口径（勿违）：本期只主讲《心经》，讲深讲透，不要走马观花地讲其他23本经典；系列总海报上列23本只是系列总览，不是本期课堂要逐本讲的内容。23本逐本讲稿已作废。本系列只做经典的研习与解读，不涉及宗教与信仰的探讨，只回到经典本身，回到生活，回到本心，回到智慧的本源。
+## Summary — the answer in one page
 
-## 核实分级（全报告通用）
+**Recommended format for 2026-12-01: a 90-minute talk + 20–30-minute optional copying, or a self-contained 120-minute session (see §8). Do NOT attempt a full sutra commentary.** The sources converge on the same replicable spine:
 
-- ✅ 已核实：多来源一致，或权威原始出处可查
-- ⚠️ 单来源说法：仅一处来源，讲课时注明出处、谨慎使用
-- ❌ 未核实／查无实据／误传：本次检索未找到可靠依据，讲课时不要当事实讲
-- 用户观点：用户口述的价值判断，只记为用户观点，不当事实
+1. **Hook with a lived problem (5 min)** — anxiety / control / fear of loss — not with etymology.
+2. **Listen / read the whole sutra once together (3–5 min)** — 260字, one recitation takes under 1 minute when read aloud, so 1–3 slow readings fit easily.
+3. **Teach only 3–4 phrases, each with one everyday + one leadership example (35–45 min)** — 照见五蕴皆空 / 色即是空 空即是色 / 心无挂碍 无挂碍故 无有恐怖 / 远离颠倒梦想. Skip the long “无…” list (十八界、十二因缘、四谛) except as a one-line sweep.
+4. **One short embodied practice (5–10 min)** — 3-minute breathing / body scan framed as “观照”, not as formal meditation.
+5. **One interactive segment (15–30 min)** — either guided copying (抄经,描红) OR small-group sharing + Q&A. Do not do both at full length in 90 minutes.
+6. **Close with a one-line takeaway + one recitation + a simple dedication (回向) in plain language (5 min)** — no 三皈依, no kneeling, no incense in a conference room.
 
-## 总览：五个最要紧的纠正
+**Why this works for leaders:** the only existing corporate course found does exactly this mapping — it turns each sutra section into a communication / decision problem, uses film clips, group discussion and classroom exercises, and ends with学员总结 / 老师点评. The best modern teachers (星云, 圣严, 索达吉, 济群) all warn against the same trap: treating 空 as “nothing exists / nothing matters”.
 
-1. **《好课像大片》没有“时间轴／情绪轴”这套术语。** 夏晋宇的方法论是定位（找钉子）→框架→开场→中场→收场，外加全场共情（真、爱、趣、梦）与全场悬疑两条线。时间轴、情绪轴、起承转合是老大自己的架构要求，可以用这套语言设计课，但不要说“这是夏晋宇书里的术语”。
-2. **法月译本序分和黄念祖补出的藏译本序分是两个文本，不能拼成一段。** 王德峰第01讲念的是法月本。玄奘删序分的原因，按黄念祖的解释是“简化、突出重点”，不是学界定论。“没有好学生、没有好问题就不会有好经典”这句，搜不到王德峰或其他讲者的原话，只能算老大自己的概括。
-3. **“因《心经》开悟”的人物名单要大删。** 六祖闻《金刚经》开悟、永嘉依《维摩诘经》、王阳明龙场悟道是心学、曾国藩与《心经》无记载、憨山无记载——这些都不可讲。最稳的是玄奘（《法师传》原文）＋雍正禅宗功夫（《御选语录》）＋毛泽东谈《六祖坛经》主观能动性（须换角度，不硬扯《心经》）。
-4. **“文脉断层三代人”没有学者出处。** 可用的支撑是教材“文化断层、人才断层、科技断层”＋高考中断十年＋“失落的一代”研究，三代划分只能表述为老大本人的概括。“被西方思想奴化导致焦虑抑郁”没有实证依据，焦虑抑郁数据只能证明问题普遍，不能证明因果。
-5. **中外对比里最常引的几句都是误传。** “每四个德国家庭一本《道德经》”“UNESCO 2016年统计《道德经》销量超《圣经》”“德国最畅销书是《道德经》”“乔布斯每天禅定”“日本抢注《伤寒论》专利、汉方占全球90%”“韩国申遗中医成功”——全部查无实据或已证伪，不要用。能用的硬货是：太极拳2020年UNESCO申遗、针灸2010年申遗、美国针灸使用率1.0%→2.2%、美国冥想使用率7.5%→17.3%、乔布斯师从乙川弘文（Isaacson传记）、韩国申遗的是《东医宝鉴》这本书和江陵端午祭。
+**3-day prep is realistic if you:** print A4 sutra sheets (original + pinyin + one-line plain gloss), print/copy 描红抄经纸, buy 0.5mm black gel pens, prepare one 3-minute chant audio, one slide deck of ≤12 slides, and rehearse the opening story + closing line. Do not order Buddha statues, incense burners, custom backdrops or毛笔/墨汁 for a first session.
 
 ---
 
-## 一、课程架构情报：《好课像大片》夏晋宇
+## 1. How do teachers structure a Heart Sutra talk? Typical flow, segments, timing, opening and closing
 
-详见 notes/source-01-hao-ke-xiang-da-pian.md
+### 1.1 The scholarly / temple spine (too long — use as a map, not a script)
 
-### 作者与书
+The long-form lectures all follow the same skeleton, just at very different depths:
 
-- 夏晋宇，商业课程打造专家，黑鲨磨课学院创始人，“大片课”开创者和实践者，原上海行动教育教研副总裁。曾著畅销书《大师是怎样炼成的》；《好课像大片》是其后一力作。长期服务一亿中流、大商之道、中旭股份、汇成医美、经邦国际、远航定位等头部商学机构。✅ 多来源一致。
-  - 出处：https://pickbuy.tongji.edu.cn/Baseinfo/Product?ID=14165723 ；https://e.dangdang.com/list-QTLKS-newest-0-6.html
-- 书名全称《好课像大片——一门课，一个亿》。当当云阅读电子版标价￥27.60。
-- 出版社、出版年份、ISBN、版次、纸质定价、全书总页数——均未找到。京东标题碎片“电子工业”疑似电子工业出版社，但无完整句子写明，不能定论。
-- 作者自序的重要限定（✅）：作者承认“尽管我在书中使用了‘大脑’‘大片’这样的字眼，但我必须承认，我没有深入系统地研究过与大脑相关的科学，也没有对电影专业进行过深刻系统的研究。”——书中“脑”“大片”是比喻，不是脑科学或电影学论证；借鉴时取课程设计逻辑，不宜当作科学／电影理论引用。
-
-### 核心方法论：讲不同、讲深刻、讲一招
-
-✅ 同济页＋当当页措辞一致：
-> 好课像大片，能给人带来强烈的震撼和深刻的启示。要制作这样的好课，必须精心策划、准备、讲解与销售，确保每个环节都出色。
-
-- 讲不同：发掘课程中独特的价值，让学员学到别人未曾提及的内容
-- 讲深刻：深入研究课程，透彻讲解，让学员真正受益
-- 讲一招：用最简单的方法，让学员迅速掌握课程的核心
-- 上层目标：以“脑”为核心，以“换脑”为目标；另一句核心观点：课程应当被设计成大片，而非纪录片。
-
-⚠️ 单来源、需谨慎：“说清→说服→说动→说销”四部曲只见于售卖课程音频的聚合页，非图书官方简介，是否出自书中原文未核实。出处：https://www.quan520.com/tags-150.html
-
-### 目录结构（✅ 以同济页目录转载为准）
-
-- 第1章 好课定位：核心是找“钉子”——课程要解决的那个问题，能用一句话说清；“解决问题才是课程钉子”“课程没有钉子绝不讲课”。
-- 第2章 好课框架：好框架“会说话”、传递信任，“一个好框架=100个销售员”；反对罗列干货，“罗列干货不能传递信任，而在制造复杂”。
-- 第3章 好课开场：好开场是成功一半；“决心改命才能收心”“大共鸣才会决心改命”“开场切勿塑造自己和教训学员”“塑造挑战才能让学员决心改命”。
-- 第4章 好课中场：重新定义中场；“沿着旧地图，找不到新大陆”“挑战现状往往比挖掘痛苦更有说服力”“冲突对立才能挑战现状”。
-- 第5章 好课收场：促使行动才能兑现承诺；“促使行动的两大标准：有绝招、有承诺”“99%的教学模式无法促使学员落地”。
-- 第6章 全场共情：共情是课程的最高境界；四大标准：真、爱、趣、梦；“全场传递事实数据很难共情”“传递感受才能和学员共情”。
-- 第7章 全场悬疑：制造悬疑就是制造注意力／思考力／说服力；“切勿成功学式互动”“悬疑式互动实现轻松掌控全场”。
-
-### 时间轴／情绪轴／起承转合——查无此术语
-
-❌ 用“时间轴”“情绪轴”“起承转合”直接检索，未返回任何与本书有关的有效结果；没有逐分钟时间分配、没有情绪曲线图、没有起承转合四段的操作方法。书中与之最接近的只有：时间顺序定位→框架→开场→中场→收场；情绪线索仅为章节小标题原话（开场“决心改命才能收心”、中场“挑战现状”、收场“促使行动”、全场“共情是最高境界”“制造悬疑就是制造注意力”）。**不要把“时间轴／情绪轴”当作书中原有术语引用。** 若需细节，需取得纸质书／电子书正文或“夏晋宇大片课”线下讲义后核对。
-
-### 可借鉴到2小时《心经》课的框架（推导建议，非书中原文，需老大确认）
-
-1. 定位（课前定钉子）：先用一句话定住本期《心经》课要解决的问题（例如现代人的焦虑／心无力），再定框架。
-2. 框架（开场即亮框架）：先给全场一个能记住、能传递信任的框架（如：痛点—经典—方法—行动），不要一上来罗列23本经典或逐句讲经文。
-3. 开场（收心）：用大共鸣＋大挑战让听众决心听下去；开场讲现代人痛点与时代之痛，而非先自我介绍或先训诫。
-4. 中场（挑战现状）：用冲突对立挑战听众旧认知，而非只挖掘痛苦；可用于“空不是无”“心经不是宗教”等旧认知的翻转点，具体翻转点按心经备课定稿定。
-5. 收场（促使行动）：结尾给“一招”＋一个可兑现的承诺／行动；收场留一个当晚／当周能做的极简行动（如抄经、持一句），不要只以总结收尾。
-6. 全场两条线：共情线（真、爱、趣、梦，传递感受而非堆事实数据）；悬疑线（全程留悬念，如开场留“舍利子是谁、心经为何没有‘如是我闻’”之问，中场再解；悬念点按心经备课定稿选）。
-7. 不能从本书直接借鉴的：2小时内每段的具体分钟数、情绪在哪个时间点达到高峰／回落、心经各段应放在哪个时间点——搜索结果中均无。
-
----
-
-## 二、王德峰《心经》讲读：序言、舍利子、须菩提
-
-详见 notes/source-02-wang-defeng.md
-
-### 最重要的纠正：两个序分不要拼成一段
-
-✅ 多来源一致：黄念祖补出的是藏译本序分；法月译本序分是另一套；王德峰第01讲《心经》的缘起念的是法月译本序分，并明确说“刚才所念的那段序分文字，是由摩羯提国三藏沙门法月法师所翻译的”。王德峰笔记中对舍利子请求的表述是转述概括，不是法月原文逐字。**讲座用哪一段，必须二选一、注明译本。**
-
-### 玄奘译本为什么没有“如是我闻”
-
-- 玄奘译本（大正藏 T.251）与鸠摩罗什译本都没有序分、流通分，只保留正宗分约260字；到清季共七种古译，其他多种古译及藏文《心经》则有首尾。✅
-- 黄念祖《心经略说》“一、心经两种形式”原文：
-> “在我国广泛流传家喻户晓的《心经》，是唐代大德玄奘法师的译本。它的格式不同于其它经典，它前面没有如是我闻这一段证信的序分，结尾也没有大家欢喜，信受奉行，作礼而去之类的流通分。秦代罗什大师所译也与此相同，但其它多种古译（到清季共有七种）以及在西藏的藏文心经，则仍和其它经典一样，包括了首尾这两部份，玄奘、罗什两大师译本的不同，乃由于他们的简化，心经正宗分（即常见的心经）只二百多字，首尾两部份所占的百分比数过大，为了重点突出，故删除未译。”
-  - 出处：https://bookgb.bfnn.org/books/0095.htm ；https://daxuanprint.github.io/text/fxbd/2042.html
-- ⚠️ 另有“梵文蓝本不同”说，以及韩廷杰、吕澂等人关于广本是否后人增添的争论。黄念祖“简化、突出重点”只是其一解释，讲座上只宜讲这一说并注明是黄念祖的解释，不要当作学界定论。
-- 王德峰说法（⚠️ 单来源·网友整理的B站课程笔记，非王德峰本人出版物）：“玄奘大师在翻译时，将经文开头的序分和结尾的流通分都省略了，仅保留了核心内容，也就是我们今天所熟悉的260个字。”“玄奘法师一生译经无数，而他本人最为自得、自信且引以为傲的翻译成果，正是这部短短260字的《心经》。”——“玄奘最自得《心经》翻译”一说未找到第二出处，引用须标“据王德峰讲读笔记”。出处：https://www.modevol.com/episode/bx04bve2mfjwun2ufg3qshtp
-
-### 序分原文（三本对照，用哪本注明哪本）
-
-**A. 黄念祖补出的藏译本序分（✅）：**
-> “如是我闻。一时婆伽梵在王舍城灵鹫山与大比丘众及大菩萨众俱，尔时婆伽梵入深明法门三昧，是时复有圣观自在菩萨摩诃萨观照般若波罗蜜多深妙之行，照见五蕴皆自性空，尔时寿命具足舍利子承佛威力自圣观自在菩萨摩诃萨言”
-黄念祖解说（非经文原文）：“这时舍利子（即舍利弗）依仗佛的加持，乘此威力敬问观自在菩萨说：善男子，若欲修般若波罗蜜多深妙行者作何修习？舍利弗代我们大众而问，所说非常切要。”
-注意：末句“承佛威力自圣观自在菩萨摩诃萨言”中的“自”字，在两个全文源中均如此，疑为“问”字脱漏／转录问题，不要自行改字；建议只引到“承佛威力”处为止，或改引C本完整问句。
-
-**B. 法月译本序分原文（✅ 多来源一致）：**
-> “如是我闻，一时佛在王舍大城灵鹫山中，与大比丘众满百千人，菩萨摩诃萨七万七千人俱，其名曰观世音菩萨、文殊师利菩萨、弥勒菩萨等，以为上首，皆得三昧总持，住不思议解脱。尔时观自在菩萨摩诃萨，在彼敷座，于其众中，即从座起，诣世尊所，面向合掌，曲躬恭敬，瞻仰尊颜，而白佛言：‘世尊！我欲于此会中，说诸菩萨普遍智藏般若波罗蜜多心，唯世尊听我所说，为诸菩萨宣秘法要。’尔时世尊以妙梵音告观自在菩萨摩诃萨言：‘善哉！善哉！具大悲者，听汝所说，与诸众生作大光明。’于是观自在菩萨摩诃萨蒙佛听许，佛所护念，入于慧光三昧正受。入此定已，以三昧力行深般若波罗蜜多时，照见五蕴自性皆空。彼了知五蕴自性皆空，从彼三昧安祥而起，即告慧命舍利弗言：‘善男子！菩萨有般若波罗蜜多心，名普遍智藏，汝今谛听！善思念之，吾当为汝分别解说。’作是语已，慧命舍利弗白观自在菩萨摩诃萨言：‘唯大净者愿为说之。今正是时。’”
-出处：韩廷杰《〈心经〉不同版本论》https://www.xianmi.co/p02/b/1893/78163/ ；七种版本对照页 https://www.suchaoren.net/wei-word-70715.doc
-
-**C. 般若共利言译本序分（✅，最接近“舍利子承佛威力问法”完整句式）：**
-> “如是我闻。一时佛在王舍城耆阇崛山中。与大比丘众及菩萨众俱。时佛世尊即入三昧。名广大甚深。尔时众中有菩萨摩诃萨。名观自在。行深般若波罗蜜多时。照见五蕴皆空。离诸苦厄。即时舍利弗承佛威力。合掌恭敬白观自在菩萨摩诃萨言。善男子。若有欲学甚深般若波罗蜜多行者。云何修行。如是问已”
-若讲座要引一句完整的“舍利子承佛威力问法”，应注明出自般若共利言等译本（T.253），不要挂在法月或黄念祖名下。
-
-### 流通分原文
-
-- 玄奘译本到“菩提萨婆诃”即止，无流通分。玄奘译本结尾：“故说般若波罗蜜多咒，即说咒曰：揭谛揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。”
-- 法月译本流通分（✅）：“佛说是经已。诸比丘及菩萨众。一切世间天人阿修罗乾闼婆等。闻佛所说皆大欢喜。信受奉行”
-- 般若共利言译本流通分（✅）：“如是舍利弗。诸菩萨摩诃萨于甚深般若波罗蜜多行。应如是行。如是说已。即时世尊从广大甚深三摩地起。赞观自在菩萨摩诃萨言。善哉善哉。善男子。如是如是。如汝所说。甚深般若波罗蜜多行。应如是行。如是行时一切如来皆悉随喜。尔时世尊说是语已。具寿舍利弗大喜充遍。观自在菩萨摩诃萨亦大欢喜。时彼众会天人阿修罗乾闼婆等。闻佛所说皆大欢喜。信受奉行”
-- 黄念祖补出的流通分多为解说、非逐字经文，不要当作一段完整经文逐字引用；完整逐字流通分应以法月本或般若共利言本为准，并注明译本。
-
-### 舍利子（舍利弗）是谁、智慧第一
-
-✅ 多来源一致：
-- 舍利弗（梵 Śāriputra），玄奘在《心经》中译为“舍利子”；父名优婆底沙，母名舍利，因母眼美如鶖鷺鸟得名，故“舍利弗”意为“舍利之子／鶖鹭子”。
-- 佛陀十大弟子中“智慧第一”；生于摩揭陀国、近王舍城的婆罗门家庭；先拜六师删阇耶为师，后听马胜比丘说因缘所生法偈而开悟，与目犍连及弟子一同皈依佛陀；佛常命其代为说法；提婆达多破僧时，与目犍连将青年比丘带回；先于佛涅槃；《法华经》授记将来成佛，佛号华光。
-- “智慧第一”出处引《增壹阿含经》卷36〈42八难品〉：“我弟子之中智慧第一，不出舍利弗智慧之上。”（CBETA T02, no.125, p.750；已核实到引文层面，未独立核对CBETA原文，引用时宜写“据《增壹阿含经》卷36”）
-- 出处：维基百科“舍利弗” https://zh.wikipedia.org/wiki/%E8%88%8D%E5%88%A9%E5%BC%97 ；佛光大辞典“舍利弗” http://m.fodizi.tw/f05/71518.html
-
-⚠️ 王德峰讲法（非经文）：“他的修行境界本已达到小乘的最高果位——阿罗汉境界，但他并未满足于此，而是渴望进一步进入大乘境界……恳请观世音菩萨开示菩萨的修行法门。”——在法月／黄念祖序分原文中并无这几句，引用须标明是王德峰的解读，不要当经文。
-
-### 须菩提是谁、《金刚经》问答结构对比
-
-✅ 已核实：
-- 须菩提（善现），佛陀十大弟子之一，尊称“解空第一”；古印度拘撒罗国舍卫城人，鸠罗长者之子；传说诞生时家中财宝忽然皆空，故名“空生／善吉”。
-- 《金刚经》第一分·法会因由分（序分）：“如是我闻：一时，佛在舍卫国祇树给孤独园，与大比丘众千二百五十人俱。尔时，世尊食时，著衣持鉢，入舍卫大城乞食。於其城中，次第乞已，还至本處。飯食訖，收衣鉢，洗足已，敷座而坐。”——佛未开口，先有日常行止，日常即是发起。
-- 《金刚经》第二分·善现启请分：“时，长老须菩提在大众中，即从座起，偏袒右肩，右膝着地，合掌恭敬而白佛言：‘希有，世尊！如来善护念诸菩萨，善付嘱诸菩萨。世尊，善男子、善女人，发阿耨多罗三藐三菩提心，应云何住？云何降伏其心？’佛言：‘善哉！善哉！须菩提，如汝所说，如来善护念诸菩萨，善付嘱诸菩萨。汝今谛听，当为汝说。善男子、善女人发阿耨多罗三藐三菩提心，应如是住，如是降伏其心。’‘唯然，世尊。愿乐欲闻。’”
-
-对比（据经文原文所作的结构归纳，非引文）：
-| | 《金刚经》 | 《心经》（广本） |
+| Stage | What it is | Long-form example |
 |---|---|---|
-| 提问者 | 须菩提（解空第一） | 舍利子／舍利弗（智慧第一），或法月本中由观自在主动请示 |
-| 回答者 | 佛陀本人直接回答 | 观自在菩萨回答舍利子；佛陀入定、于流通分出定印可“善哉！善哉！如是如是” |
-| 核心问题 | “应云何住？云何降伏其心？” | “若欲修般若波罗蜜多深妙行者，作何修习？”／“云何修行” |
-| 序分 | 法会因由分：佛乞食、洗足、敷座，日常即是发起 | 王舍城灵鹫山法会、佛入三昧、观自在入慧光三昧 |
-| 结构位置 | 问答在正宗分开端，全经基本是佛答须菩提的一问一答展开 | 问答是正宗分的缘起，正文是观自在对舍利子的开示，佛最后印可 |
+| 题解 / 经名 | 般若 = 智慧 (not ordinary cleverness), 波罗蜜多 = 到彼岸 / 度, 心 = 精华/核心 | 星云大师《心经》五讲 is explicitly “五次《心经》讲座的整理, 对《心经》的通俗解读”; a 3-hour+ YouTube complete reading is chaptered 00:00 缘起, 20:29 般若, 32:44 波罗蜜多, 01:41:58 主题, 02:03:04 序文, 02:20:24 六义说空相, 02:30:09 六遣, 03:23:24 究竟涅槃, 03:36:03 三世诸佛, 03:41:33 揭谛真言 |
+| 总纲 | 观自在菩萨, 行深般若波罗蜜多时, 照见五蕴皆空, 度一切苦厄 | 索达吉堪布 2006.1.24–2.4, 10 lectures, opens with顶礼 + 开经偈 “无上甚深微妙法…” + 发菩提心, then “今天开始宣讲《心经》” |
+| 正宗 / 破执 | 色即是空… / 是诸法空相… / 是故空中无… (五蕴、十二处、十八界、十二缘起、四谛、智得, one by one “无”掉) | Same YouTube lecture calls this “六遣”; 索达吉 structures it as 基般若 / 道般若 / 果般若 |
+| 得益 / 果 | 以无所得故…心无挂碍…远离颠倒梦想…究竟涅槃; 三世诸佛得阿耨多罗三藐三菩提 | 济群法师's essay is built entirely on this final paragraph |
+| 流通 / 咒 | 故知般若波罗蜜多是大神咒…揭谛揭谛…菩提萨婆诃 | Treated as encouragement / “去吧, 到彼岸去”, not as a magic spell to analyse |
 
-注意：“佛入定、观自在答、佛出定印可”的三段式，在般若共利言译本中最完整，在法月本中佛的印可只在流通分以“闻佛所说皆大欢喜”简略带过，不要把般若共利言本的流通分安到法月本头上。
+Sources:
+- 3-hour complete reading, chapter timestamps: https://www.youtube.com/watch?v=dHqIjyWwaQc&list=PLQ7-idr7VIu5lXkUGUknU76Yt6qu6Y2ol&index=1
+- 索达吉堪布《心经讲解01》, 2006, opening liturgy and structure: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解01
+- 星云大师《心经》五讲 as five-lecture整理 / 通俗解读: https://ireader.com.cn/index.php?ca=booksort.index&pca=Sns_Topic.comment&pid=92&cid=180&order=score&status=4&page=3 (search-result listing; also https://e.dangdang.com/list-ZJ2-dd_sale-0-1.html )
 
-### “没有好学生、没有好问题就不会有好经典”——❌ 未搜到出处
+**Implication for a 1-session talk:** teach the map in 2 minutes (“总纲 → 破执 → 得益 → 出发”), spend the time on 总纲 + 得益, and name the middle “无…” list without walking it line by line. Beginners cannot absorb 18界 / 12因缘 in one sitting, and 索达吉 explicitly warns about this (see §7).
 
-精确检索无一命中该句，未找到王德峰说过这句话的任何出处，也未找到其他讲者说过此句的出处。最接近的可核实表述只有：黄念祖《心经略说》“舍利弗代我们大众而问，所说非常切要”；《金刚经》第二分佛赞须菩提“善哉！善哉！须菩提，如汝所说……”；王德峰笔记第01讲只说序分“类似《金刚经》的开篇‘法会因由分’”。**此句只能作为老大口述的讲课逻辑／提炼，不可标注为“王德峰原话”，讲座上若用，须说明是讲者自己的概括。**
+### 1.2 The corporate / leadership spine (the closest model to copy)
 
-### 王德峰讲《心经》在哪里可看／可听
+The only full corporate syllabus found is 曹育恺《心经与沟通智慧》for 企业中高层管理者、总裁班、MBA班:
 
-✅ 已核实：
-- B站公开课（付费课）：《心经》讲读，主讲王德峰教授，B站UP主“王德峰”发布。链接：https://www.bilibili.com/cheese/play/ss63429?csource=common_myclass_purchasedlecture_null&spm_id_from=333.874.selfDef.mine_paid_list 。总集数未核实，不要写具体集数。
-- YouTube 完整讲读（超3小时单集）：“超3小时持续治愈，一口气读懂史上最短佛经｜《心经》完整讲读”，频道 @wangdefeng2023。时间轴：00:00《心经》的缘起，20:29题解：般若，32:44题解：波罗蜜多，01:41:58《心经》主题，02:03:04经文：序文，02:20:24经文：以“六义”说空相，02:30:09经文：说“六遣”，03:23:24经文：释“究竟涅槃”，03:36:03经文：三世诸佛的佛力之源，03:41:33经文：“揭谛真言”之为颂咒。链接：https://www.youtube.com/watch?v=dHqIjyWwaQc&list=PLQ7-idr7VIu5lXkUGUknU76Yt6qu6Y2ol&index=1 。“经文：序文”在02:03:04，是核对王德峰序分讲法的关键时间点。
-- 文字笔记：Modevol 第01讲《心经》的缘起 https://www.modevol.com/episode/bx04bve2mfjwun2ufg3qshtp ；雪球笔记《王德峰讲心经笔记》https://www.xueqiu.com/3782539725/172947408
-- ❌ 喜马拉雅：未找到王德峰《心经》专辑页，不可写“喜马拉雅可听《心经》”。
+> 破冰: 精彩视频《革命之路》片段 → 引言: 沟通实验 → 小组讨论并分享: 对本课程的期望是什么? / 沟通的目的是什么? / 沟通的障碍有哪些? → 认识《心经》: 梵音欣赏, 何为“心”? 何为“经”? 《心经》讲什么? → 一、观自在菩萨 (沟通的前提: 观 — 内观我 / 中观人性 / 外观人; 沟通的目的: 自在; 境界: 菩萨) → 二、照见五蕴皆空 (沟通的途径: 行; 工具: 般若; 反馈: 照; 结果: 度一切苦厄; 课堂练习: 八种提问方式, 六种语言表达形式) → 三、色即是空 (沟通的障碍: 色受想行识; 视频《眼见为实》; 案例《红烧肉与小白兔》) → 四、诸法空相 → 五、无色声香味触法 (仪表、声音情绪、环境、内容品位、身体接触、世界观; 小组演练: 仅用声音表达喜怒哀乐) → 六、心无挂碍… (人生就是不断的选择; 做出正确决策的秘诀; 两招克服沟通中的恐惧) → 七、揭谛揭谛 (七天成为高效沟通者的法门; 案例《小鹰与天使》) → 学员总结, 老师点评.
 
+Source: https://www.mingketang.com/nxk/02494.html — read 2026-11-27.
+Teacher profile on same page: 曹育恺, 行动学习专家 / 领导力训练导师, 中山大学、暨南大学EMBA特聘讲师, 富士康集团、道来企业家协会常年特聘讲师, 曾任旺旺集团营销总监、格兰仕培训总监, 培训场次超500场, 参训学员达10000人次. Course特色: “上午学, 下午用, 招招实用; 传统文化是体, 现代管理为用. 思想顿悟, 方法落地.”
+
+A second leadership model, 赵少宾《领导力蜕变》, is structured differently but with the same opening move — de-religionise first, then practise:
+
+> 基础篇: 心灵能量 — “与宗教无关”, “破除‘宗教’带来的误解”, 西方精英 / 乔布斯 / 稻盛和夫 as bridge; 内省、禅、瑜伽、冥想; 【活动】冥想2: 净化; 分享 → 如何获得清静的心: 禅定状态, 杂念从何而来, 【活动】净心、静心练习; 分享; 《心经》解读; 分享; 【活动】格物致知: 观花; 分享 → 静坐练习 (身态/神态要领, 禅定体验) → 领导者的正行: 【活动】研讨, 【活动】圆桌汇谈: 工作情境中的正念、正行、正果.
+Source: https://www.consulting-china.cn/traning/76699.html — read 2026-11-27. Audience: 企业家、企业高层管理者. Goal stated as: 升华心灵境界格局, 强大内心, 从容面对工作压力与生活矛盾.
+
+### 1.3 The retreat / 一日禅 spine (for timing of experiential blocks)
+
+A corporate Zen day at 灵山胜境 (无锡) shows the standard experiential rhythm, useful for calibrating how long each block feels:
+
+> 9:00–9:30 团队集结与静心导入, 说明主题与“止语”规则, 发放禅修垫 → 9:30–10:30 静默攀登 / 瞻仰大佛 → 10:30–11:45 梵宫文化沉浸, 静坐/慢行观想 → 12:00–13:30 禅意素斋 → 13:30–15:00 禅意手作工作坊: 抄经 / 拓印 / 空鼓 (成品可作团队纪念品) → 15:00–16:00 团队冥想约30分钟 → 16:00–16:30 分享与回响圈: 围坐一圈, 不评判, 只倾听.
+Source: https://3g.k.sohu.com/t/n954107588?serialId=9f84e76d247e668b4c4712b26b0718d6&showType=
+
+A hotel 一日禅 at 禅泉 (广东新兴, 六祖故里) is similar but shorter: 第一堂课 佛门礼仪 + 大师1小时分享 → 下午 禅堂冥想打坐 (导师引领, 随音乐节奏引导放松) → 抄经室抄一本《心经》 (抄前净手、擦拭、熏香, 禁语, 动作放轻放缓; 书桌提供秀丽笔和毛笔) → 晚上 传心灯.
+Source: https://www.ly.com/travels/1127698.html
+
+A traditional Zen all-day sit (for contrast — do NOT copy its length): 7:00 拜 / 诵经, 7:45 禅坐 3×25–30分钟, 9:25 经行, 11:00 开示 (teisho), 12:10  silent lunch, 13:30 经行, 13:50 禅坐, 15:40 茶歇, 16:00 诵经, 16:30 禅坐, 17:30 分享圈, 18:00 闭会 chant / 茶. Source: https://boundlessinmotion.org/all-day-sit-zazenkai/
+
+### 1.4 Opening and closing — what teachers actually do
+
+**Opening (choose one, 3–5 min):**
+- **Story hook (most replicable for leaders):** 玄奘取经. 索达吉 tells it as: 玄奘出发时随从众多, 快到印度时只剩一人; 路遇病僧 (麻风, 全身糜烂), 留下治病, 病愈后得赠一部梵文《心经》; 此后一路读诵, 每遇违缘读经即转危为安; 恒河边被婆罗门绑去祭河神, 求念完经再行刑, 念三遍《心经》后电闪雷鸣, 众人害怕放人. Source: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解01 — “每次遇到违缘和困难的时候, 只要一读《心经》, 就马上转危为安了.”
+- **Music hook:** 曹育恺 opens with 梵音欣赏 before any explanation. Source: https://www.mingketang.com/nxk/02494.html
+- **Question hook:** 曹育恺: 小组讨论 “对本课程的期望是什么? 沟通的目的是什么? 沟通的障碍有哪些?” Same source.
+- **Liturgical opening (temple only, do NOT copy for leaders):** 顶礼本师释迦牟尼佛 / 顶礼文殊 / 顶礼传承上师 + 开经偈 + 发菩提心 (“为度化一切众生, 请大家发无上殊胜的菩提心”). Source: 索达吉 01, same URL above. For a leadership room, replace with: 1 minute of silence + “请把手机调静音, 接下来90分钟, 我们只做一件事: 看清自己的心.”
+
+**Closing (5 min, keep it secular and actionable):**
+- **学员总结 + 老师点评** — 曹育恺's close. Source: https://www.mingketang.com/nxk/02494.html
+- **Simple 回向 in plain language** — the beginner version given by SutraMoments: “愿以此抄写心经的功德, 回向给一切众生. 愿众生皆能照见五蕴皆空, 度一切苦厄.” For leaders, rephrase without 功德 jargon: “愿我们把今天这份清明, 带回工作和家庭 — 对自己少一点苛责, 对他人多一点空间.” The formal temple version is longer: 称念南无本师释迦牟尼佛三遍 → 开经偈 → 读诵心经一至三遍 → 回向; full version adds 香赞 / 持咒21遍 / 三皈依. Source: https://sutramoments.com/zh-CN/blog/heart-sutra-guide
+- **Final chant:** 揭谛揭谛… as a send-off (“去吧, 到彼岸去吧, 大家一起到彼岸去吧, 觉悟圆满” — plain gloss, same source). One slow group recitation is enough; do not do 21遍 in a leadership session.
+- **One-line takeaway to take home:** e.g. 星云's line — 有了般若, 会找到解脱、自在、安心, 会找到自己的生命; 对有、无, 好、不好, 甚至生、死, 都会看得很平淡, 会增加对人生的希望, 增加欢喜, 增加快乐. Source: https://ireader.com.cn/index.php?ca=booksort.index&pca=Sns_Topic.comment&pid=92&cid=180&order=score&status=4&page=3
 
 ---
 
-## 三、古今中外因《心经》开窍、开悟、得力量的人物案例
+## 2. Core phrases in plain, modern language for non-Buddhists
 
-详见 notes/source-03-ren-wu-an-li.md
+**Ground rule from the sources:** 空 is NOT “什么都没有”. Repeat this sentence verbatim at least twice.
 
-### 最稳的一组：玄奘
+> “‘空’不是‘什么都没有’, 而是‘没有独立不变的本质’.” / “空是指一切事物都是因缘和合而成, 没有独立、永恒的本质.” Source: https://sutramoments.com/zh-CN/blog/heart-sutra-guide
+> “初学者容易将‘空’误读为‘没有’, 但‘空’在佛教是指‘空于自性’, 非否定现象.” / “空不是虚无, 而是缘起.” Source: https://bodhi.lawtw.com/zhs/news/20251002162526165d58
+> Waken's plain reading: “空, 原来不是叫你否定这个世界, 是叫你看破压在它上头那层‘实有’的幻觉 — 世界仍在, 而心已自在.” Source: https://waken.org/translations/han/prajna/xinjing/00_xu/
 
-✅ 已核实（《大慈恩寺三藏法师传》卷一原文，转引自程毅中《〈心经〉与“心猿”》，北京大学东方文学研究中心）：
-- 玄奘西行前在蜀地遇一身疮臭秽的病人，施以衣食后，病人授他《般若心经》，他“因常诵习”。后行至莫贺延碛（八百余里沙河），“逢诸恶鬼，奇状异类，绕人前后，虽念观音，不得全去。即诵此经，发声皆散。在危获济，实所凭焉。”
-- 出处：http://www.eastlit.pku.edu.cn/yjdt/1201821eastlit1204613.htm
-- ⚠️ “病僧即观音化身、遇难持诵四十九遍”只见于窥基序这一单来源（净慧法师讲述，新浪佛学2015-01-27），且为信仰叙事；讲座可用，但应表述为“据窥基法师所记”而非客观史实。
-- 传说流变（✅ 文献流变，非史实本身）：《独异志》罽宾国老僧授《多心经》；《大唐三藏取经诗话》定光佛化身少年僧人授《心经》；《西游记》第十九回乌巢禅师授唐僧《多心经》“五十四句，共计二百七十字”，但第三十二、四十三回写唐僧并不解其精义，反由孙行者讲解“心无挂碍”。《西游记》授经是小说情节，不可当玄奘史实讲；可用作“传说如何演变”的趣味对照。
+Use the two standard everyday metaphors — both are sourced, both land with non-Buddhists:
+- **水:** “就像水可以是冰、是蒸气、是云, 形态不断变化 — ‘水’没有一个固定不变的样子, 但你不能说水不存在.” Source: SutraMoments, same URL.
+- **花:** “一朵花需要种子、土壤、水、阳光才能开放. 花不是独立存在的, 它依赖无数条件. 这些条件改变了, 花也就改变了.” Same source.
+- **茶 (for 空 = 缘起):** “一杯茶的存在依赖茶树、雨水、阳光与工人; 它是存在的, 但不具独立不变的自性.” Source: https://bodhi.lawtw.com/zhs/news/20251002162526165d58
+- **硬币两面:** “色即是空 / 空即是色 就像硬币的两面 — 你不能把正面和反面分开, 它们是同一枚硬币.” Source: SutraMoments.
 
-### 必须删掉的预设（全部查无依据，讲了就是硬伤）
+### 2.1 照见五蕴皆空
 
-| 说法 | 核查结果 |
+**Plain gloss to say aloud:** “观自在菩萨在深入修行般若智慧的时候, 清楚地看见构成身心的五个元素 (色、受、想、行、识) 本质上都是空的, 因此超越了一切痛苦.” / “‘五蕴’就是我们的身体 (色) 和心理活动 (受、想、行、识). 看见它们‘皆空’, 不是说它们不存在, 而是看见它们没有永恒不变的本质.” Source: https://sutramoments.com/zh-CN/blog/heart-sutra-guide
+
+**Break it down as a 5-step “anxiety audit” (the most usable leadership tool in the research):**
+
+| 蕴 | Plain word | Leadership / anxiety example |
+|---|---|---|
+| 色 | 身体 | 肩膀紧、胃痉挛、呼吸浅; 开会前手心出汗、睡不着 |
+| 受 | 感受 | 苦 / 乐 / 不苦不乐 — “这件事让我难受” |
+| 想 | 贴标签 | 把感受贴上标签: 焦虑、羞愧、自责、“我没准备好”、“我不行” |
+| 行 | 冲动 / 反应 | 被标签驱动: 翻身拿手机、立刻回讯息、抢话、拖延、发火 |
+| 识 | 知道者 | 那个能照见上面四蕴的觉知 — “我知道自己在焦虑” |
+
+This table is a close paraphrase of a sourced walk-through: “色蕴: 你此刻感受到的身体张力 (肩膀紧、胃痉挛、呼吸浅). 受蕴: 与之相连的苦、乐、不苦不乐的‘感受’. 想蕴: 把这份感受贴上标签 (焦虑、羞愧、自责). 行蕴: 被标签驱动的冲动 (翻身、拿手机、回讯息). 识蕴: 能照见上述四蕴的那个‘知道者’.” And its conclusion: “你以为你握住的‘焦虑’, 其实是这五个东西临时凑成的一团云. ‘照见’就是看清楚它是凑出来的, 不是铁板一块. 这便是‘度一切苦厄’的具体路径.” Source: https://fo.spiritual-oasis.net/zh/concepts/prajnaparamita-sutra
+
+**Other everyday examples to use:**
+- **早上醒来被内心戏绑架:** 睁开眼还没下床, 脑中已跑 “今天开会要讲的东西我还没准备好 / 昨天我说错一句话, 对方是不是还在生气 / 我是不是应该更早起来做瑜伽”. Same source.
+- **工作中被点名批评, 陷入自我怀疑:** 过去心不可得 — 昨天被称赞的“我”是昨天表现 + 主管心情 + 场景凑出来的; 现在心不可得 — 此刻的羞愧是正在变化的过程, 注意力放回呼吸三次, 它会松动; 未来心不可得 — “下周我会被边缘化 / 我这辈子完了”是现在情绪编出来的剧本, 不是命运的剧本. Same source.
+- **圣严法师's structural version (if the room is more intellectual):** 从空间分析, 生命 = 六根 (眼耳鼻舌身意, 生理) + 六尘 (色声香味触法, 环境) + 六识 (生理与情境联结后的心理) 三组十八界配合运作; “十八个零件一样一样拆开来, 你说, ‘我’在何处?” 从时间分析, 生命 = 十二因缘流转. “《心经》是日常生活中皆可应用的…解释‘人’是怎么产生的? 究竟是怎样一种东西? 为什么受苦? 又如何可以不受苦?” Source: https://mantra.ddm.org.tw/about.php?id=32 — 摘自《圣严法师教观音法门》.
+- **Leadership line to land it:** “照见” ≠ “认知”. 索达吉 / 俊泽讲座: 我们平时是认知世界, 观照是从认知进入观照, “在佛陀的护念之下, 从认知进入观照.” For leaders: 认知 = 贴标签、做判断、下结论; 照见 = 先看清 “这是身体紧 + 一个想法 + 一个冲动凑成的”, 再决定. Source: https://weiswift.github.io/2026/05/13/liam/%E5%BF%83%E7%BB%8F/ (transcript of a 《心经》讲座, 2026-05-13).
+
+### 2.2 色即是空 空即是色
+
+**Plain gloss:** “物质现象和空性没有差别…物质现象就是空性, 空性就是物质现象. 感受、思想、意志、意识, 也都是这样.” Source: SutraMoments.
+**Waken plain reading:** “我们看得见摸得着的形色, 与那空, 并不是两回事 — 形色不在空之外, 空也不在形色之外; 而且这形色当下就是空, 这空也当下就是形色.” Source: https://waken.org/translations/han/prajna/xinjing/00_xu/
+
+**Everyday / leadership examples:**
+- **业绩 / 股价 / 头衔:** 色 = 看得见的数字、职位、办公室; 空 = 它们由市场、团队、时机、政策凑成, 没有一个固定不变的“我的价值”. 色即是空 = 别把数字当成你本人; 空即是色 = 不是叫你放弃业绩, 而是数字变了, 你这个人还在, 还可以重新做. (Synthesis — label as such in delivery: “这不是经文原话, 是把经义套进工作场景”.)
+- **曹育恺's corporate mapping:** 色与好色, 享受 / 忍受与接受, 想与相 (案例《红烧肉与小白兔》), 行为能够表达思想吗? 意识、潜意识与沟通. The point he makes is that 色受想行识 are 沟通的障碍 — you react to the 相 (appearance / story) not the事 itself. Source: https://www.mingketang.com/nxk/02494.html
+- **通勤刷手机:** 读到一则新闻, 三秒内心跳加速, 想留言反驳. “无所住不是要你压抑意见变成麻木, 而是: 你允许自己生起判断、情绪、想法, 但你清楚这些东西不在你身上常住 — 它像波浪, 从你心海里升起, 又会消退.” 操作: “这个判断, 如果三秒后消失了, 那它现在的强度真的代表‘我’吗?” Source: https://fo.spiritual-oasis.net/zh/concepts/prajnaparamita-sutra
+- **亲密关系 / 团队冲突:** “我为这个家 / 这个团队付出这么多” — 把行为贴上“付出”标签 (想蕴), 记在“我”的帐上 (识蕴), 期待特定回报 (行蕴). “那个‘恒常的债主 — 我’其实是空的.” 般若不是叫你不要付出, 而是把付出从“我给的”转化成“它就这样发生了”. Same source — use with care for leaders; frame as “别用付出记账来定义自己的价值”.
+- **What NOT to say:** “所以一切都是假的 / 都无所谓 / 不用努力了.” That is the 空亡 trap (see §7). The corrective line, sourced: “‘空’意味着一切法可被转化, 因为没有固定不变的自性. 烦恼即菩提、生死即涅槃, 皆因缘可转…空不是否定生命, 而是给予成佛可能性的重要前提.” / “若正解空, 反而更积极, 因为一切可转、善法可修.” Source: https://bodhi.lawtw.com/zhs/news/20251002162526165d58
+
+### 2.3 心无挂碍 无挂碍故 无有恐怖
+
+**Plain gloss:** “因为没有什么要得到, 修行者依靠般若智慧, 心中没有牵挂障碍. 因为没有牵挂障碍, 所以没有恐惧, 远离一切错误的想法, 达到最终的解脱.” / “‘心无罣碍’不是冷漠无感, 而是不被烦恼束缚. 就像你可以关心一件事, 但不会因此焦虑到睡不着 — 这就是‘无罣碍’的日常体现.” / “你可以爱一个人, 但不因为害怕失去而焦虑. 你可以努力工作, 但不因为结果不如预期而崩溃. 这就是‘心无罣碍’在生活中的样子.” Source: https://sutramoments.com/zh-CN/blog/heart-sutra-guide
+
+**济群法师 — the best leadership version, quote-ready:**
+> “有情因为对有的认识不足, 总是在有所得的心态下生活…会执著财富、地位、情感、家庭, 会执著生存环境、人际关系, 会执著自身见解、技能长处…由于执著, 又对这一切产生强烈的占有欲. 希求而无法得到, 便给人生带来种种烦恼.”
+> “无挂碍故, 无有恐怖. 有情被执著所缚, 拥有什么, 就会牵挂什么. 若是拥有财富, 就害怕别人惦记他的财富; 拥有地位, 就害怕别人嫉妒他的权位; 拥有娇妻, 就害怕被别人窥视他的家庭. 即使只是穿上一贵重件新衣, 也害怕弄脏了, 小心翼翼地不敢乱动. 总之, 只要执著于自己拥有的, 就会因为这种执著而害怕失去, 终日处于恐怖中.”
+Source: https://www.zatong.cn/Note/word/22317.doc — 济群法师《心经的人生智慧 解脱自在的人生》.
+
+**索达吉's definition (for Q&A depth):** “罣是种种执著, 种种罣念, 碍是阻碍、障碍的意思. 罣碍, 就是对某些事情很操心、很执著的意思. 如果有罣碍, 内心会总是放不下, 好的事情也放不下, 不好的事情也放不下.” / “恐怖心的产生往往是在得失心中. 如果对某个法、某个事物…有得失心, 就会有恐怖. 因为喜欢、想要获得, 就肯定会害怕失去.” 五种怖畏: 不活畏 (害怕找不到生活来源 / 钱财), 死畏 / 死亡怖, 恶名畏 (害怕名声搞坏), plus two more in the full text. “五种怖畏的来源都是因为实执和罣碍.” Source: https://www.riyuebianzhao.com/初级/学经/心经/法师辅导-心经讲解/法师辅导-心经讲解05
+
+**Leadership translation (say this):**
+- 挂碍 = “放不下” — 好的也放不下 (上季度的成功、那个大客户、那个头衔), 坏的也放不下 (一次失败、一次批评、一个对手).
+- 恐怖 = 得失心 — 喜欢的怕得不到, 得到的怕失去, 不喜欢的怕遇上. For a leader: 怕业绩下滑、怕被替代、怕决策错、怕名声受损 — all four are in the 五怖畏 list.
+- 曹育恺's corporate version: “人生就是不断的选择 / 做出正确决策的秘诀 / 沟通中有挂碍吗? / 最大的恐怖 / 两招克服沟通中的恐惧”. Source: https://www.mingketang.com/nxk/02494.html — use his framing if you want a decision-making exercise: “写下一个你现在最放不下的决定, 问: 我怕失去什么? 如果失去, 最坏的结果是什么? 它会一直在吗?”
+
+### 2.4 远离颠倒梦想
+
+**Plain gloss:** “远离颠倒梦想” = 远离错误的想法、虚幻的梦. Source: SutraMoments (白话) and https://m.163.com/dy/article/F1D7P19N0541A5E5.html (“远离颠倒梦想” = 远离颠倒梦想 / 脱离异想天开的梦幻杂念).
+
+**济群法师 — clearest definition:**
+> “颠倒梦想, 就是错误、与事实不符的想法. 用一句最简单的话表达, 便是‘妄想’. …即使是那些切合实际且可能实现的愿望, 假如与真理不相应, 也属于妄想范畴.”
+> “妄想, 使我们生活在无明构造的世界中…若以妄心观察世界, 就像我们带着变色眼镜, 所见自然是妄境, 不是世间真实.”
+> 对治: “从照见五蕴皆空, 到认识一切诸法皆如梦幻泡影, 不住色、声、香、味、触、法, 无智亦无得, 心无挂碍, 妄想自然无从生起.”
+Source: https://www.zatong.cn/Note/word/22317.doc
+
+**索达吉's version:** 颠倒最熟悉的概括是 “常乐我净”四颠倒 — 把无常当常、把苦当乐、把无我当我、把不净当净. Source: https://www.riyuebianzhao.com/初级/学经/心经/法师辅导-心经讲解/法师辅导-心经讲解05
+
+**Everyday / leadership examples:**
+- **变色眼镜:** 带着 “他一定是针对我 / 市场一定会继续涨 / 我这个判断一定对” 的眼镜看世界, 看到的都是妄境.
+- **灾难化剧本:** 一次季度下滑 → “公司完了 / 我完了” — 把一个变化中的现象当成永恒的结局, 就是颠倒.
+- **成功剧本 (the other side):** 把一次成功当成永恒的 “我很厉害”, 把头衔当成不变的自我 — 同样是颠倒. The YouTube 30-episode series titles this exact point for modern audiences: “你太在意别人怎么看你? 罣碍一多, 就活得很累! 放下比较, 才是真自由!” / “压力大、焦虑多怎么办? 不是问题太多, 是执著太深《心经》教你心无罣碍!” Source: http://www.youtube.com/playlist?list=PLBI7iCgcr6vXhL950eYhl0lNVsMHTe45M
+- **打坐时的体验 (honest, not mystical):** “许多人开始打坐时, 总感到妄想不绝如缕…越是克制, 妄想越是活动频繁, 此起彼伏.” 济群, same URL. Use this to normalise wandering mind in the 3-minute practice — “走神是正常的, 发现了, 回来就好.”
+
+### 2.5 菩提萨埵
+
+**Do NOT translate it as just “菩萨”. Give the two layers, then the leadership translation:**
+
+- **字面:** 菩提 = 觉悟, 萨埵 = 有情 / 勇猛的心识. 汉传常译 “觉有情” — 觉悟了的有情, 或令他人觉悟的有情. Source: 济群, https://www.zatong.cn/Note/word/22317.doc — “菩提萨埵是梵语, 为菩萨的全称. 唐译‘觉有情’, 具有觉悟、或令他有情觉悟的内涵.”
+- **索达吉's fuller definition:** “菩提就是觉悟的意思, 萨埵就是勇猛的心识, 菩提萨埵就是觉悟了的勇猛的心识. 为什么叫勇猛的心识? 因为菩萨为了救度十方三世一切众生, 发了救度众生的愿; 为了救度众生, 自己也发誓成佛. 众生是无量无边的, 因此菩萨发愿度化一切有情; 佛果的本性也深不可测, 要获得非常不容易, 但菩萨还是发誓成佛.” / “汉传佛教有翻译成觉有情…但没有勇猛的内涵. 比较完整的定义是觉悟了的勇猛心识.” Source: https://www.riyuebianzhao.com/初级/学经/心经/法师辅导-心经讲解/法师辅导-心经讲解05
+- **济群's contrast (use for leaders):** “有情以情爱为中心, 对世间一切都想占为己有, 想使与我有关的一切都从属于我, 想在我所的无限扩大中实现自我价值. 却不知, 我所涉及得愈多, 自我所受的牵制愈甚. 而对于觉悟者来说, 则能以般若观照人生, 无我亦无我所, 从而超越世间名利, 心无牵挂.” Source: 济群, same URL.
+- **Leadership translation to say aloud:** “菩提萨埵不是神仙, 是一个方向: 一个觉醒的、勇猛的、愿意为他人承担的人. 对领导者来说, 就是 — 你不再只为‘我’和‘我的’做决定, 你开始为团队、为客户、为更长远的利益做决定, 而且不被得失绑住. 曹育恺把它译成沟通的境界: ‘菩萨畏因, 凡夫畏果 / 自作自受’ — 菩萨在因上用心, 凡夫在果上恐惧.” Source for 菩萨畏因: https://www.mingketang.com/nxk/02494.html
+- **Also note:** 菩提萨埵 appears in the sutra as the subject of the fruit section — “菩提萨埵, 依般若波罗蜜多故, 心无挂碍…” — i.e. this is what a person who lives by this wisdom looks like, not a distant deity. That framing keeps it aspirational, not devotional.
+
+**One-slide summary to project (copyable):**
+
+| 经句 | 一句话白话 | 领导者问自己 |
+|---|---|---|
+| 照见五蕴皆空 | 身体+感受+想法+冲动+觉知, 凑成的, 不是铁板一块 | 我现在紧的, 是身体、是想法, 还是事实? |
+| 色即是空 空即是色 | 现象会变, 但不是没有; 空就在现象里 | 这个数字/头衔变了, 我这个人还在吗? |
+| 心无挂碍 无有恐怖 | 放不下 → 怕失去 → 终日恐怖 | 我最放不下什么? 我怕失去什么? |
+| 远离颠倒梦想 | 别戴变色眼镜, 别把剧本当命运 | 这是我看到的事实, 还是我编的故事? |
+| 菩提萨埵 | 觉醒而勇猛的人, 为他人承担, 不被得失绑住 | 我这个决定, 是为“我”, 还是为更大的事? |
+
+---
+
+## 3. Interactive / experiential segments — what is commonly used, how long, materials, simplest version
+
+### 3.1 Overview table
+
+| Segment | Typical length in sources | Materials | Simplest workable version for Dec 1 |
+|---|---|---|---|
+|  group recitation / chanting (齐诵 / 跟诵) | 1 recitation <1 min; 1–3遍 in beginner liturgy; 3遍/day recommended by 索达吉 | Printed sutra (with pinyin), audio / leader voice, speaker | **Play 1 slow audio (3–4 min) once, then read together once, slowly, following the sheet. Total 5 min.** |
+| Silent reading / listening (默读 / 聆听) | 3–5 min in a talk; full chant videos are longer | Same sheet, headphones not needed | **Listen to 1 audio with eyes closed, no requirement to chant aloud.** |
+| Guided meditation / breathing (静坐 / 正念) | 3–5 min in corporate courses; 25–30 min per sit in Zen; 30 min in 灵山团建 | Chairs (no cushions needed), timer, soft music optional | **3-minute breathing: feet on floor, shoulders down, 3 breaths, body scan 肩/胃/呼吸, label “紧 / 想法 / 冲动”. Total 3–5 min.** |
+| Copying the sutra (抄经) | App median 18 min (14–26 min IQR); paper 30–40 min; temple 30–60 min; slow hand 1–2.5 h | 描红纸 + 0.5mm black gel pen (see §4) | **15-minute 描红 excerpt (first 2 lines only) OR 20-minute full 描红 for those who want it; others do silent reading. See §4.** |
+| Sharing / Q&A (分享 / 圆桌汇谈) | 10–30 min; 灵山 16:00–16:30 sharing circle (30 min); 赵少宾 圆桌汇谈 | Small groups of 4–6, one prompt card per table | **15 min: pairs (2人) 3 min each on “一个你放不下的决定”, then 3 volunteers share to the room (2 min each). No forced sharing.** |
+| Music (梵音 / 禅乐) | Opening 2–3 min; background during copying / meditation | Speaker, 1 pre-downloaded track, offline backup | **One track at entry + one track under copying. Low volume, instrumental or slow chant, no rock / rap versions.** |
+
+### 3.2 Chanting / recitation — detail
+
+- **Timing evidence:** “很多人每天都念诵《心经》, 念一遍的话, 应该不用一分钟, 但有些修行人连这一点都觉得困难. 其实, 每天念三遍《心经》应该是没有问题的.” Source: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解01
+- **Beginner liturgy (simplified, from SutraMoments):** 1. 称念“南无本师释迦牟尼佛”三遍 2. 开经偈 3. 读诵心经一至三遍 4. 回向. Full version adds 香赞 / 持咒21遍 / 三皈依 — **do not use the full version for leaders**. Source: https://sutramoments.com/zh-CN/blog/heart-sutra-guide
+- **What to do in the room:** Leader reads one line, room repeats (跟读) for the first 2 lines, then read together. Provide pinyin for 般若 (bō rě), 波罗蜜多, 萨埵, 揭谛, 菩提萨婆诃, 罣碍. Do not correct pronunciation publicly. Do not require anyone to chant aloud — offer “跟读 / 默读 / 只听, 都可以”.
+- **Music / audio options found:** Slow Sanskrit / Chinese chant with line-by-line meaning on screen (e.g. 《梵文心经》— “不用急著明白每个字, 只要让声音流进来就好…可以在睡前、打坐、上班路上, 或者心很乱的时候播放”); soft Zen music + recitation for sitting / end-of-day relaxation (“无须急着理解每一句, 只需轻轻聆听, 让注意力回到当下”); 108遍 versions for background / sleep. Sources: https://www.youtube.com/watch?v=p3wE27JHj3g ; https://www.youtube.com/shorts/gAvhjBlXVMM ; https://www.youtube.com/watch?v=tpIOw0goNlY
+- **Avoid:** The rap / rock remix version found on YouTube (《心经》说唱摇滚版, electric guitar + rap, “rhythmic awareness”) — it is a novelty, not a calming opening, and will read as gimmicky to a leadership audience. Source for its existence (not a recommendation): https://www.youtube.com/watch?v=JnaiHDU7dfo
+
+### 3.3 Guided meditation — detail
+
+- **Corporate version (赵少宾):** 【活动】冥想2: 净化; 分享 → 【活动】净心、静心练习; 分享 → 静坐练习: 身态要领 / 神态要领 / 禅定体验. No duration is given on the syllabus page, but the structure is short practice + immediate sharing. Source: https://www.consulting-china.cn/traning/76699.html
+- **Temple / retreat version (for calibration, not to copy):** 索达吉's 《心经》修法: 入座前处理好一切琐事, 毗卢七法而坐, 除三次垢气 (观想贪嗔痴烦恼从鼻孔排出), 皈依、发菩提心, 然后作意 “我要依靠《心经》成佛” 一百遍, 再思维经义四十到五十次为一坐; “不要枯坐…没有窍诀地枯坐不叫禅修”. Source: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解10 — **do not copy this for beginners; use it only to justify giving a clear focus (“观呼吸 / 观身体紧的地方”) instead of “什么都不要想”.**
+- **Simplest script (copyable, 3 minutes):**
+  > “请双脚平放地面, 背挺直, 肩膀放下. 闭眼或半闭眼都可以. 先做三次深呼吸… 现在注意肩膀 — 紧吗? 注意胃 — 紧吗? 注意呼吸 — 浅吗? 这就是‘色’. 现在注意心里冒出来的第一个想法, 给它贴个标签 — ‘担心’、‘着急’、‘不服’, 都可以. 这就是‘想’. 不用赶走它, 看见它, 它就会松一点. 这就是‘照见’的第一步. 慢慢睁开眼睛, 回到房间.”
+  This maps directly onto the 五蕴 audit in §2.1 and the sourced warning “不要枯坐” — give them something to observe.
+
+### 3.4 Sharing / Q&A — detail
+
+- **Formats found:** 曹育恺: 小组讨论并分享 (期望 / 沟通目的 / 障碍) + 课堂练习 + 学员总结 / 老师点评. 赵少宾: 分享 after each meditation, 研讨, 圆桌汇谈. 灵山: 分享与回响圈 — “围坐一圈, 在安全、开放的氛围中, 邀请成员分享今日最触动自己的瞬间…不评判, 只倾听, 这是凝聚力的升华时刻.” Sources: https://www.mingketang.com/nxk/02494.html ; https://www.consulting-china.cn/traning/76699.html ; https://3g.k.sohu.com/t/n954107588?serialId=9f84e76d247e668b4c4712b26b0718d6&showType=
+- **Simplest version:** Pairs, not plenary. Prompt on a card: “最近一个让你睡不着的决定 / 一件你放不下的事 — 用五蕴拆一下: 身体哪里紧? 感受是什么? 想法贴了什么标签? 你想立刻做什么?” 3 minutes each, then invite (not require) 2–3 shares. Close each share with “谢谢, 不评判, 只倾听” — that line is the 灵山 rule, sourced above.
+- **Q&A guardrails:** Prepare 3 planted questions in case of silence: (1) 空是不是什么都没有? (2) 放下是不是放弃努力? (3) 不信佛可以学吗? Answers are in §2 / §7. Do not take doctrinal debate (略本 vs 广本, 版本真伪) — 索达吉 spends a whole lecture on it, and it is the wrong rabbit hole for leaders. Source for that debate's existence: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解03
+
+### 3.5 Music — detail
+
+- Use music only as (a) entry background (low, before start), (b) under copying / meditation, (c) closing. One track, pre-downloaded, tested offline.
+- The sourced framing for listening: “不用懂梵文, 不用求什么, 只要专心听一句、放下一句.” / “无须急着理解每一句, 只需轻轻聆听, 让注意力回到当下.” Sources: https://www.youtube.com/watch?v=p3wE27JHj3g ; https://www.youtube.com/shorts/gAvhjBlXVMM
+
+---
+
+## 4. Copying the sutra (抄经) in a lecture
+
+### 4.1 How long does it actually take?
+
+| Method | Time (sourced) |
 |---|---|
-| 六祖慧能因《心经》开悟 | ❌ 假。实为闻《金刚经》“应无所住而生其心”开悟（《坛经》及陈明晖文可证）。可说“六祖因《金刚经》开悟，同属般若系经典，与《心经》‘照见五蕴皆空’同源”。 |
-| 永嘉玄觉因《心经》开悟 | ❌ 无依据。实为读《维摩诘经》而悟（《景德传灯录》）。 |
-| 憨山德清因《心经》开悟 | ❌ 无依据。其悟与《中峰广录》《华严玄谈》相关。 |
-| 王阳明因《心经》开悟 | ❌ 无依据。龙场悟道是良知、心学，未提任何佛经；可用作“困境中向内求”的平行案例，但须说明那是心学、不是《心经》。 |
-| 曾国藩读《心经》得力 | ❌ 无依据。“曾国藩心经”是现代励志书名，与佛经无关。 |
-| 苏轼抄写／持诵《心经》 | ❌ 未搜到直接记载；只有“八风吹不动”禅门公案（传说性质），可作课堂故事但须标明传说。 |
-| 白居易因《心经》得力 | ❌ 未搜到；只有泛佛信仰与老病发愿（《白氏文集》卷七十），可用作“文人晚年以佛法安顿老病”，不可说“因心经得力”。敦煌写卷“为常患风疾，敬写般若多心经一卷”是无名抄经人，不可张冠李戴给白居易。 |
-| 雍正因《心经》得力 | ❌ 未搜到直接关联；其禅宗功夫（《御选语录》）属实，但非《心经》专属。 |
-| 乔布斯因《心经》开窍 | ❌ 无依据；禅修影响属实（艾萨克森传记），与《心经》无关；港教育局工作纸的“禅师棒喝乔布斯”是教学改编，不可当史实。 |
+| App手写 (时时抄经, 14,390笔完成记录, 2026-08至10月) | 中位数 18分钟, 第25–75百分位 14–26分钟 |
+| 纸笔 (本站估算) | 约 30–40分钟 |
+| 纸笔, 新手一气呵成 (UpToGo) | 大约 15到40分钟 |
+| 灵隐寺现场 (云林图书馆) | 200多字, 大约半小时到一小时 |
+| 广州大佛寺现场 (毛笔描摹) | 快手1小时, 慢手2.5小时 |
+| 抄经小院 (商业) | 2–3小时 (含茶水、社交, 不是纯抄写时间) |
 
-### 可用但须标明性质的
+Sources: https://sutramoments.com/zh-CN/blog/heart-sutra-guide ; https://uptogo.com.tw/%e6%96%87%e5%8c%96/%e5%ae%97%e6%95%99/%e5%bf%83%e7%b6%93%e8%a6%81%e7%94%a8%e4%bb%80%e9%ba%bc%e7%ad%86%e5%af%ab%ef%bc%9f/ ; https://www.greentourasia.com/article/lingyinsizaoke ; https://post.smzdm.com/p/apqv2rex/
 
-- 苏轼“八风”公案（传说）、清代感应录2–3例（程昭、王琦妻、孟知俭，均注明古籍出处，属信仰叙事，非医学或史学证据）、黎俊（75岁加拿大渐冻人患者，床边念《心经》安抚情绪，非治愈叙事）、徐美智（抄经度低谷，但抄的是佛经泛称、引的是《维摩诘经》，不是《心经》专属见证）——一律标明“传说／感应记载／个人见证”，不作史实与疗效承诺。
-- 现代人“靠心经走出焦虑／治愈疾病”的可核查案例：❌ 未搜到现代医学或新闻可核查的治愈案例。
-- 毛泽东与《心经》：唯一直接关联是1959年外出带书单中有《心经》（⚠️ 单来源弱来源，据逢先知回忆，需再核对《毛泽东年谱》或逢先知回忆录原文），只是“带书单中有此书”，无证据表明因《心经》开悟或得力。毛泽东与佛教的可靠关联集中在《六祖坛经》与禅宗思想方法层面：1958年8月21日北戴河讲话谈惠能“主张一切皆空……突出了主观能动性，在中国哲学史上是一个大跃进”；能背诵“菩提本无树，明镜亦非台”；评价玄奘“其经历的艰难险阻，不弱于中国工农红军的两万五千里长征”。“毛泽东在经典中找到力量”若要讲，应讲《六祖坛经》与主观能动性，不要硬扯《心经》。
-- 最稳的三组：玄奘（《法师传》原文）＋雍正（《御选语录》）＋毛泽东谈《六祖坛经》／主观能动性（须换角度，不硬扯《心经》）。
+**Implication:** A full paper copy does NOT fit in a 90-minute lecture if you also teach. Either (a) do a 15-minute 描红 excerpt in-session + invite completion at home, or (b) make copying the main 30–40-minute block in a 120-minute session and cut teaching to 30 minutes. Do not promise “抄完一部” in 15 minutes.
 
----
+### 4.2 How is it organised in temples / retreats? (the ritual to adapt, not copy wholesale)
 
-## 四、为什么开中华文化经典共读会／讲堂：大背景
+**灵隐寺 (杭州, 云林图书馆, 药师殿西侧, 9:00–14:30, 随进随抄, 寺方提供笔墨纸砚):**
+1. 抄经前: 关闭手机、洁案、整衣、净手、点香. 静坐三至五分钟, 让心归于平静.
+2. 祈请: 双手合掌, 念开经偈 “无上甚深微妙法, 百千万劫难遭遇; 我今见闻得受持, 愿解如来真实义”.
+3. 抄经时: 端正姿势, 一笔一划, 一心一意, 跟随自己的节奏.
+4. 抄经后: 抄完后诵读一到三遍, 发愿受持弘扬.
+Source: https://www.greentourasia.com/article/lingyinsizaoke
 
-详见 notes/source-04-wen-mai-duan-ceng.md
+**广州大佛寺 (般若门东座展厅一楼, 10:00–20:00, 0元, 免预约, 全程义工指导):**
+沐手 → 礼佛三拜 → 恭念佛号、开经偈和经文 → 抄经 → 礼佛三拜 → 读回向文. 抄完经书不带回, 供于佛前. 毛笔描摹, “没有基础也是可以写”.
+Source: https://post.smzdm.com/p/apqv2rex/
 
-### 先划线：用户观点 vs 可核实事实
+**禅泉酒店抄经室:** 抄写前需净手、擦拭、熏香, 以示庄重. 抄写过程中须禁语, 所有动作需放轻放缓. 书桌上提供秀丽笔和毛笔. “每抄写一遍, 就相当于读诵十遍.”
+Source: https://www.ly.com/travels/1127698.html
 
-用户口述逻辑（记为用户观点，不当事实）：“文革、改革开放西方文化进入、文脉断层三代人、留其精华去其糟粕、深入经藏智慧如海、现代人焦虑抑郁心无力浮躁、精神生活没有根基、没有是非观、被西方思想奴化。”其中“被西方思想奴化”“没有是非观”“心无力、浮躁”是价值判断，本次检索没有找到可支撑这些判断的实证研究，只能作为用户观点／提问提出，不能作为史实或数据陈述。“被西方思想奴化导致焦虑抑郁”没有实证依据：焦虑抑郁数据只能证明“问题普遍存在”，不能证明“原因是脱离经典／被西方思想奴化”，不要把相关性说成因果。
+**SutraMoments beginner rhythm:** 第一次慢慢抄, 不求速度, 重点熟悉经文; 第2–5次注意字的结构, 感受经文节奏; 第5次以后尝试边抄边体会意思, 进入“写经禅”. “不需要每个字都懂意思. 很多人抄了十遍、二十遍之后, 某一天突然对某句话有了新的体会.”
+Source: https://sutramoments.com/zh-CN/blog/heart-sutra-guide
 
-### 文革冲击（✅，但要分层讲，不要只讲“全毁了”）
+### 4.3 Paper / pen / incense / music setup — what to buy in 3 days
 
-- 曲阜孔庙个案：1966年11月9—10日，谭厚兰率200余人到曲阜“破四旧”；11月11日接陈伯达指示不烧孔庙孔府、可掘孔坟；孔子与弟子塑像、神龛、匾联、供桌被砸烂，部分石碑推倒，孔氏后人遗体被挖出焚烧，古籍文物被洗劫；1970年后大成殿、杏坛等得到维修，1984年起恢复民间祭孔。出处：曲阜孔庙维基。
-- 全国重点文保总体保存较好：1961年公布的180处全国重点文物保护单位，除西藏甘丹寺1处以外，基本得到完整保存。
-- 省级文保分省数据：北京39处市级有3处被毁；河北155处省级有49处彻底毁坏；江苏342处有51处被毁；广东63处有12处因严重破坏被撤销；黑龙江13处有4处彻底毁坏。出处：文革与当代史研究网。
-- ⚠️ 北京一般文物损失率两个口径相差悬殊：72%（赵学勤，引二普）vs 约10%（《北京志·文物志》及首都博物馆馆长荣大为），且减少不全是文革蓄意破坏。不要引用未经核实的全国总数。
+**Buy (simplest, sourced):**
+- **纸:** A4 描红心经纸 (描红 + 空白, 可打印 PDF). SutraMoments offers a free手抄本 PDF (描红版和空白版, A4打印就能开始抄写). Source: https://sutramoments.com/zh-CN/blog/heart-sutra-guide — **print 描红, not blank, for beginners.** If you cannot source 描红纸 in 3 days, print the sutra in light grey (30% opacity) on A4 and have participants trace over it — same function.
+- **笔:** 0.5mm 左右的中性笔 (黑色) OR 油性原子笔. “油性原子笔…出墨稳定且滑顺…油性墨水不易晕染、不会透到纸张背面, 能保持卷面的干净整洁.” / “建议选择0.5mm左右的中性笔, 字迹清晰且端正.” **Do NOT use铅笔** — “字迹较淡, 且石墨容易随着时间摩擦而糊掉、弄脏卷面, 不利於经文的长期保存.” Source: https://uptogo.com.tw/%e6%96%87%e5%8c%96/%e5%ae%97%e6%95%99/%e5%bf%83%e7%b6%93%e8%a6%81%e7%94%a8%e4%bb%80%e9%ba%bc%e7%ad%86%e5%af%ab%ef%bc%9f/
+- **进阶 (optional, not for first session):** 自来水毛笔 / 吴竹墨笔 (硬笔头像签字笔, 毛笔头还原毛笔触感, 内建墨水管免洗笔), 小楷毛笔 (兼毫为初学首选). Same source. **Avoid real 毛笔 + 墨汁 in a conference room** — spills, staining, drying time, and most leaders have no brush skill; the sourced temple timing (1–2.5 h) reflects that difficulty.
+- **墨水颜色:** 黑色 is the default (沉稳、持久、不易褪色, 最朴素). 红色 (硃砂) / 金色 are for 祈福 / 供养 / 传家, not for a first leadership session. “无论使用何种颜色, 建议整部经文‘从头到尾使用同一种颜色’.” Same source.
+- **桌:** Every participant needs a hard writing surface. Classroom / U-shape with tables is better than theatre rows for copying. If the room is theatre-style, do copying on clipboards / A4硬垫板 — test one before the day.
+- **香 / 音乐:** **No incense in a conference room** — fire / smoke / allergy / hotel policy. The temple step “点香 / 熏香” is a temple ritual, not a requirement; SutraMoments' home version has no incense, only “找一个安静的环境 / 准备纸笔 / 可以先念一遍‘南无观自在菩萨’, 让心静下来”. Play low instrumental / slow chant instead. Sources: Lingyin ritual above; https://sutramoments.com/zh-CN/blog/heart-sutra-guide
 
-### 改革开放后西方文化进入（✅ 时间线；⚠️ “七次冲击”是论述框架）
+**Mistakes:** 写错字 — “切勿生起烦恼心. 不需要使用立可白或涂改液, 只需在错字旁边轻轻圈起来, 并在旁边或空白处补上正确的字即可.” Same UpToGo source. Say this aloud before starting — it removes the #1 anxiety (“字丑、怕写错”). The smzdm field report confirms: “字丑、没基础完全没问题…‘字是真的丑, 我能’.” Source: https://post.smzdm.com/p/apqv2rex/
 
-- 1978年12月18日十一届三中全会启动改革开放；1979年四个现代化、对外开放、经济特区；1985年价格管制放开；1990年沪深交易所成立；1991年加入APEC；1992年南方谈话；2001年加入WTO；1978—2018年极端贫困人口减少8亿人（世界银行口径）。
-- 吴丹毛《改革开放初期外来文化的冲击与中国现代化的两难选择》把1980年代初外来文化冲击归纳为“七次冲击”：邓丽君流行歌曲、萨特存在主义、托夫勒《第三次浪潮》、“钱”为核心、出国热、“性解放”思想、“文化热”。这是一篇论述性文章的框架，不是官方时间线，引用须注明作者与文章名。
+### 4.4 What do participants do with the copied sutra afterwards?
 
-### “文脉断层三代人”——❌ 未找到原说法
+**Tell them BEFORE they start — this is the most-asked question in the field reports.**
 
-3轮检索没有找到“文脉断层三代人（爷爷奶奶、父母、我们这一代）”这一确切表述的学者出处。最接近的可核实支撑（可讲，但不要冒充原话）：
-- 统编版八年级历史下册课件：“十年文革造成了文化断层，人才断层和科技断层。”1982年人口普查全国文盲和半文盲人口2.3亿，占总人口1/4；1966—1976年高考统一招生制度中断。
-- 高考中断十年：1977年恢复高考，570多万人报考，仅约5%被录取；NBER工作论文 Roland & Yang（2017，w23441）“失落的一代”研究：因错过上大学机会的一代，即使40年后仍更不相信“努力会有回报”。
-- 传统文化传承断代的个案研究（街道级个案，不能推论为全国）：传承人以中老年人为主，年轻一代认同度下降。
-- 讲课建议：“三代人断层”表述为用户本人的概括／提问，支撑点用“高考中断十年＋教材‘文化断层、人才断层、科技断层’＋失落的一代研究”三点，不要说“某学者提出文脉断层三代人”。
+Options, all sourced — pick ONE and announce it at the start:
 
-### 现代人焦虑、抑郁数据（✅ 权威数据，但口径要分清）
+1. **带回家收藏 (recommended for Dec 1):** “请回家中收藏” is explicitly offered at 禅泉: “不管是请回家中收藏还是供奉到六祖像前, 都是一件功德无量、大吉大利的事情.” 京都云龙院 likewise gives an envelope + 宣纸 and participants can take it home. Sources: https://www.ly.com/travels/1127698.html ; https://post.smzdm.com/p/apqv2rex/
+2. **供于佛前 / 留在现场 (temple rule, not for a conference room):** 广州大佛寺: “抄完经书不带回, 供于佛前.” Same smzdm source. **Do not impose this in a leadership session** — participants will feel their work is confiscated.
+3. **自行保存、装裱成册流传给后代:** “抄好的经文可以自行火化后埋入土中或放水流. 也可以自己保存收集, 当写到一定程度时, 装裱成册流传给后代, 也是深具意义的事.” Source: https://www.163.com/dy/article/G7O5KP3205521D1Y.html
+4. **寄回寺院 / 交给法师义工 (if you have a temple partner):** Field consensus: “别自己烧、别当废纸扔, 拿不准就交给现场法师或义工.” / “以现场指引为准, 别默认能揣走.” Source: https://post.smzdm.com/p/apqv2rex/
+5. **回向后带走:** Simple回向文 to read together after copying: “愿以此抄写心经的功德, 回向给一切众生. 愿众生皆能照见五蕴皆空, 度一切苦厄.” Source: https://sutramoments.com/zh-CN/blog/heart-sutra-guide
 
-- 必须分清：量表筛查“检出率／风险检出率”（数字高，青少年约15%—26%）vs 医生面诊“确诊患病率”（数字低得多，6—16岁重度抑郁障碍约2%）。网传“青少年抑郁症患病率15%—20%”是谣言（2024年12月25日国家卫健委发布会，谢斌）。
-- 中国精神卫生调查（CMHS），《柳叶刀·精神病学》2019年：现场数据采集2013年7月22日—2015年3月5日，样本32,552名成人，31个省份、157个监测点。任何精神障碍（不含痴呆）：终生患病率16.6%，12个月患病率9.3%；焦虑障碍终生7.6%、12个月5.0%；抑郁障碍终生6.8%—6.9%、12个月3.6%。
-- “9500万人”“2.3亿人”等是按患病率×人口基数推算的数字，口径不一，不要直接当确诊人数讲。
-- WHO全球数据（2019年，疫情前）：全球约9.7亿人患有精神障碍，约每8人中有1人；焦虑障碍3.01亿人；抑郁症2.8亿人；自杀死亡70.3万人；新冠疫情第一年全球焦虑和抑郁患病率上升约25%。
-- ❌ 《柳叶刀》2026年8月中国精神疾病1.9亿人的研究：只找到社交媒体转述，未核实原文，不用。蓝皮书（2023—2024）原文未直接读到，相关数字均为二手转引，须注明。
+**Practical script for Dec 1:** “抄完的这张纸, 是你的. 请带回家, 放在书桌或床头, 不用供起来, 不用烧掉. 如果你写错了, 圈起来就好, 它就是你今天的心. 如果你不想带走, 可以留在桌上, 我们会统一妥善收好, 不会当废纸扔掉.” Provide a simple envelope / folder per person so the sheet does not crease — this is the 京都云龙院 detail (envelope + paper) applied to a conference room.
 
-### 两句关键出处（✅，但原话要讲准）
+### 4.5 Copying — 15-minute in-session version (copyable)
 
-- “留其精华，去其糟粕”：这八个字本身是后人概括，不是毛泽东原话。毛泽东《新民主主义论》第十五节（1940年1月）原话是：“清理古代文化的发展过程，剔除其封建性的糟粕，吸收其民主性的精华，是发展民族新文化提高民族自信心的必要条件；但是决不能无批判地兼收并蓄。”同一节关于外国文化：“……必须经过自己的口腔咀嚼和胃肠运动……排泄其糟粕，吸收其精华。”讲课时应说原话，不要说“毛泽东原话就是‘留其精华，去其糟粕’”。
-- “深入经藏，智慧如海”：出处《大方广佛华严经·净行品》（实叉难陀译八十卷本）：“自归于佛，当愿众生，绍隆佛种，发无上意；自归于法，当愿众生，深入经藏，智慧如海；自归于僧，当愿众生，统理大众，一切无碍。”这是佛家三皈依的愿文，按已定口径（本系列不涉及宗教与信仰的探讨），讲课时说明出处为《华严经·净行品》，重点落在“深入经藏”作为读书方法上，不要展开为皈依仪轨讲解。
-
-### 政策背景（✅）
-
-《关于实施中华优秀传统文化传承发展工程的意见》，2017年1月25日中办、国办印发，我国第一次以中央文件形式专题阐述中华优秀传统文化传承发展工作。核心表述：“文化是民族的血脉，是人民的精神家园。文化自信是更基本、更深层、更持久的力量。”总体目标到2025年传承发展体系基本形成；指导方针“不忘本来、吸收外来、面向未来”。
-
----
-
-## 五、中外对比素材：逐一核实的结果
-
-详见 notes/source-05-zhong-wai-dui-bi.md
-
-### 德国读《道德经》：最常引的几句都是误传
-
-- “104个德译本”：部分属实／单来源说法。唯一原始信源是德国汉学家顾彬2011年6月在深圳大学演讲时的说法，此后被中文文章反复转引，无独立德方书目核对；不同中文文章数字并不一致（82种、102个、104人）。可用口径：“据汉学家顾彬2011年演讲，德译本有104种”——必须带“据顾彬说”。英文维基可佐证的一般事实：《道德经》是仅次于《圣经》的世界上被翻译最多的文本之一，西文译本逾250种。
-- “每四个德国家庭就有一个收藏《道德经》”：❌ 查无实据／单来源传闻。所有中文来源都只写“德国电视台做过一次调查”，无台名、无年份、无抽样方法、无德文原始报道；英文搜索未找到任何德国民调或德媒佐证。讲台上不要用。
-- “2016年联合国教科文组织公布《道德经》销量超《圣经》”：❌ 查无实据，很可能是误传。英文搜索未返回任何UNESCO官方文件或统计；UNESCO不发布全球图书销量排名。不要用。
-- “德国人最畅销的书是《道德经》而不是《圣经》”“施罗德呼吁每个德国家庭买一本《道德经》”：❌ 均为查无实据／单来源说法。未找到德国畅销书榜单佐证；施罗德原话只出现在中文图书简介、AbeBooks书目页等二手转述中，未找到德文演讲原文、时间、场合。不要当名言引用。
-
-### 太极、中医、针灸在海外：能用的硬货
-
-- 太极拳申遗 ✅：2020年列入UNESCO人类非物质文化遗产代表作名录，起源于17世纪中叶河南温县。出处：https://ich.unesco.org/en/RL/taijiquan-00424 。传播到150多个国家和地区、习练者逾1亿人是国务院新闻办英文版2020-12-18的说法（单来源）。美国练太极人数数字彼此冲突，只能用有调查方法的数字：美国2012年NHIS（n=34,525）太极／气功终身使用率3.1%、过去12个月1.2%；NIH引2007年NHIS过去12个月约230万美国成年人用过太极。博客估算“美国500万、全球8500万”“全球3亿人”互相矛盾，不可用。
-- 针灸 ✅：美国成年人针灸使用率从2002年1.0%升至2022年2.2%，逾730万人；WHO称103个国家使用针灸。出处：NCCIH https://www.nccih.nih.gov/health/acupuncture-effectiveness-and-safety ；同行评议论文 Nahin et al., JAMA 2024。针灸申遗 ✅：2010年列入UNESCO代表作名录。
-- 中医在海外：本次搜索未找到可靠的“海外中医诊所总数／就诊人数”统一统计，不要编总数。
-
-### 国外禅修班
-
-- 旧金山禅中心 ✅：1962年由铃木俊隆创立，是西方最大的曹洞宗组织；塔萨哈拉是美国第一座禅宗修道院（1966/1967年建，两处年份表述差一年，引用时只说1960年代）。
-- 梅村 ✅：1982年一行禅师在法国波尔多附近创立梅村；美国有鹿野苑、蓝崖、木兰林。
-- 美国人冥想总体数据 ✅，但不可偷换：美国成年人冥想使用率从2002年7.5%升至2022年17.3%，为七种补充健康方法中使用率最高者。这是“冥想”总体，不是“禅宗”，不要把“冥想17.3%”说成“学禅宗的人占17.3%”。
-
-### 乔布斯：禅修属实，“每天禅定”查无实据
-
-✅ 可核实：乔布斯一生受禅宗深刻影响；读铃木俊隆《禅心，初心》；师从乙川弘文；曾考虑去日本永平寺出家，被劝留在加州；1991年婚礼由乙川主持；Isaacson传记原话：“Zen has been a deep influence in my life ever since… He began meeting with Kobun almost daily, and every few months they went on retreats together to meditate.”他练的是曹洞宗坐禅（zazen），不是内观（Vipassana）。
-❌ 不可用：“乔布斯每天静坐冥想／每天禅定／每天早上冥想一小时再上班”——传记中未找到“每天”定量表述；相反，禅师Les Kaye称乔布斯1976年、仅约一年后就停止了在Haiku禅中心的固定修习。可用口径：“年轻时几乎每天见乙川、每几个月一起闭关；晚年仍保持联系、受禅宗影响至深”。“乔布斯禅定功夫了得／开悟”查无实据，不要用。
-
-### 雍正禅宗功夫
-
-✅ 可核实：雍正崇信禅宗，1733年（雍正十一年）著《御制拣魔辨异录》八卷，批判明末临济僧弘忍《五宗救》；卷首有上谕，下令收入大藏经、取缔法藏—弘忍法系。出处：台大杨曾文介绍。并指出雍正此举“实际是有加强思想统治，防范臣下利用宗教图谋不轨的政治目的”；该书长期藏宫内、未收入乾隆《龙藏》，20世纪初才流出、1915年上海石印。
-⚠️ 参禅经历（单来源，慎用）：雍正自称破尘居士、圆明居士；1712年春到柏林寺遇妙智禅师、随迦陵性音打七；章嘉国师为其“证明恩师”，有“针隙窥天”“庭院观天”“桶底脱落”三关自述——唯一来源是 tfoyin.com《开悟皇帝——雍正》，文末自注“文章来自网络，作者不详”。如要用，须注明“据雍正自述及其语录整理的一种说法”，并注明作者不详、未经学术核对。
-❌ “禅堂里的师父说雍正功夫了得”：查无实据，本次搜索未找到这句话的任何出处，讲台上不要用。
-
-### 历代帝王靠佛道儒治国：过度概括，只讲有出处的四例
-
-总判断：“历代帝王靠佛道儒治国”作为笼统命题是过度概括。不同皇帝用不同教派、且常为政治斗争服务，三教地位随皇权更迭而起伏。有出处的事例：汉武帝采纳董仲舒“罢黜百家、独尊儒术”；唐高祖武德八年（625年）亲到国子监宣布三教地位道教第一、儒学第二、佛教最后；唐太宗贞观十一年（637年）下诏道士地位在僧尼之上，同时“大崇儒学”，本人亦笃信佛教——三教并用而非只用一教；武则天焚《老子化胡经》，明令佛教在道教之上；梁武帝四次舍身寺院；隋文帝下诏各地兴建寺院佛塔，隋朝寺3,985所、度僧尼236,200人；唐玄宗时佛教寺院经济“十分天下之财而佛有七八”，玄宗即位后大兴道观、崇道至高潮。宋徽宗、康熙的事例只见于二手通俗来源，未充分核实，暂不用。可用口径：“帝王常把儒释道当治国工具轮换使用”，不要写成“历代帝王都靠佛道儒治国”。
-
-### 日本、韩国把中医变成知识产权／文化遗产：事实与误传要分开
-
-✅ 事实：
-- 日本汉方源于中国，5-6世纪传入日本，江户时代形成自己的实用体系；如今普通医生即可开汉方，多数标准化汉方制剂纳入国民健康保险。
-- 江陵端午祭2005年列入UNESCO人类口头和非物质遗产；中国端午节2009年申遗成功——但“此端午非彼端午”：江陵端午祭为农历四月十五至五月初七江陵地区特有的巫俗祭祀活动，无龙舟、粽子，只在江陵盛行。
-- 《东医宝鉴》2009年列入UNESCO世界记忆遗产，是世界上第一部列入该名录的医学著作（许浚1613年刊行）。区分：世界记忆遗产保护的是文献，不是把“韩医／中医”这一医学体系列为非遗。
-- 对照事实（中国）：“中医针灸”2010年11月16日由中国申报、列入UNESCO人类非物质文化遗产代表作名录。讲台上可用的正确对比是“中国针灸2010年申遗成功；韩国申遗的是《东医宝鉴》这本书和江陵端午祭，不是中医本身”。
-
-❌ 误传（不要用）：
-- “日本将《伤寒论》申请了专利／抢注210个古方专利”：误传。中药经典方属现有技术，无新颖性，在日本无法就方剂本身获专利授权。
-- “日本汉方药占全球中药市场90%，中国仅占2%”：误传／查无可靠数据支撑。仅2022年，中国两家代表性中医药企业营收就接近日本全国市场的5倍。
-- “韩国申遗中医成功／把中医改为韩医申遗”：误传。韩国从未申报中医本身。2006年韩国保健福祉部官员高太根向新华社明确澄清：是为配合2013年《东医宝鉴》问世400周年，准备将其申请UNESCO“世界记忆”项目，并非将韩医申遗。
-- “韩国申遗汉字／李时珍是韩国人”：谣言。
-
-### 图文说明
-
-本次只做文字情报核实，未做图片版权／来源核查，未提供可直接配图的图文素材。如需配图，建议另做图片搜索，优先用UNESCO官网（太极拳、针灸页面）、NCCIH趋势图、旧金山禅中心／梅村官网图片，并注明来源；不要直接用中文自媒体配图当证据。
-
+> 0:00 讲师: “请把手机调静音, 把纸平放. 不用写得好看, 不用一次写完. 写错了圈起来.”
+> 0:01 30秒静默: 闭眼, 三次呼吸.
+> 0:02 开经偈 (optional, read together once, on the sheet): “无上甚深微妙法, 百千万劫难遭遇, 我今见闻得受持, 愿解如来真实义.”
+> 0:03–0:16 描红抄写, 低音乐, 讲师不讲话, 只在第8分钟轻声提醒: “如果手酸了, 停一下, 活动一下, 再继续. 不用赶.”
+> 0:16 停笔: “请把笔放下, 不管写到哪里, 都停. 读一遍你刚写的那两句, 默读也可以.”
+> 0:18 一起读简单回向 (plain-language version in §1.4), 把纸放进信封, 带回家.
+> Total: ~18–20 min including set-up / collection. If you only have 15 min, copy only “观自在菩萨, 行深般若波罗蜜多时, 照见五蕴皆空, 度一切苦厄.” (the总纲, 23字) — it is the whole teaching in one sentence, and it fits.
 
 ---
 
-## 六、正本清源（补充）：学佛与做事业不冲突，空不是无，五蕴是心力管理
+## 5. Venue / 现场布置 — minimal, dignified conference-room setup
 
-详见 notes/source-06-xue-fo-yu-shi-ye.md、source-07-kong-bu-shi-wu.md、source-08-xue-mi-hu-le.md
+### 5.1 The principle
 
-### 老大口述的逻辑（记为用户观点，其中提炼句的归属见下文核实）
+> “简单明了型: 一块会议主背景板…整体风格简单、明了突出主题. 适用类型: 总结会议、论坛、讲座、培训等.” Source: https://www.star-meeting.cn/c2503.html
+> “简约不等于简单…舞台区域是视觉核心…可移动式讲台搭配无线麦克风, 背景采用可重复使用的弹力布幕或简约桁架喷绘…视听系统的稳定性关乎讲座成败. 高清投影设备或LED大屏需提前调试, 配合无线翻页笔与备用麦克风…照明方面, 基础面光与讲台聚光灯足以满足需求, 无需过度渲染.” Source: https://www.huiyijun.com/pxjzhy/a203111.html
+> For a Dharma gathering: “Opt for soft, warm lighting instead of harsh fluorescent lights… Utilize natural light… Candles or fairy lights can also provide soothing illumination.” / “A flexible layout — such as a circle or semi-circle arrangement — can encourage greater interaction.” / “Soft background music — such as gentle instrumental track[s]”. Source: https://realitypathing.com/how-to-create-a-welcoming-space-for-dharma-gatherings/
 
-- 现代人对经典最大的误区之一：认为学佛、学《心经》之后就不能干事业、不能做销售了，会没有欲望、没有追求、没有想法，学完都去念经、念咒、磕头上香、找佛祖乞讨了，自己没有人生追求了。
-- 这不是经典的问题，是解读经典的人、学习经典的人、应用经典的人本身出了问题，是他们解读、学习、理解的想法出了问题。
-- 能有这种想法本身就是最大的心理问题：二元对立（出世 vs 入世）、把空等同于无、把放下等同于放弃、把无欲等同于无动力，认知窄化。
-- 《心经》里观自在、五蕴（色受想行识）为什么是必须要过的五关，学明白了就是心力管理、对治自己内心、心智成熟的大成之者；反而说上面那段话、片面指点经典的人，体现心智不完整、不成熟。
-- 这种误解的来源：没学过、没了解过经典，就凭几家之言，可能是父母、小时候谁给你植入的两句话，用这两句话耽误了一辈子接触经典的机缘，像无家可归的孩子，精神灵魂一直在外流浪，被野兽吞噬侵害，灵魂难道不饥渴吗？
-- 回到经典就是回到家里、回到妈妈的怀抱、回到八千年文明五千年文化的怀抱，就有根、有根基、有归属感，才会真正找到文化自信，精神不再迷路、灵魂不再迷路。这是现代中国人作为中国人的共同使命，要把好的文化传承下去。
-- 传承第一是自己学，学以致用，能利益自己的生活、人生、生命、事业。
-- 什么是正确的学《心经》、什么是学迷糊了：学完满嘴之乎者也、只上香拜佛，就是学迷糊了，不是学明白了。真正学明白是什么样子，要搜集正反案例。
+**Translation for Dec 1:** One backdrop + one table + warm light + good audio + printed sheets = enough. Anything that needs a specialist, a flame, or a religious object is too much.
 
-### 6.1 学佛与做事业、做销售不冲突：最硬的依据是佛陀本人的话
+### 5.2 Minimal checklist (buy / borrow in 3 days)
 
-**《维摩诘所说经》✅ 经典原文：**
-> “虽为白衣，奉持沙门清净律行；虽处居家，不著三界；示有妻子，常修梵行；现有眷属，常乐远离；虽服宝饰，而以相好严身；虽复饮食，而以禅悦为味……一切治生谐偶，虽获俗利，不以喜悦。”
-维摩诘是毗耶离城长者，“资财无量”。讲法提示：“治生谐偶，虽获俗利，不以喜悦”——做生意赚钱本身不被否定，否定的是“以喜悦”即执着贪着。这正是破“学佛=不能赚钱”的直接经证。出处：姚秦鸠摩罗什译《维摩诘所说经·方便品第二》，大正藏Vol.14 No.475。注意：日文维基称维摩诘为“古代印度商人”，中文经文只称“长者、资财无量”，说“经文明确写他是商人”不够严谨，标为单来源说法。
+| Item | Minimal spec | Why / source |
+|---|---|---|
+| 背景 | One horizontal banner / 弹力布幕 / projection slide: “心经与领导力 — 照见五蕴皆空, 心无挂碍” + date. No Buddha image needed. | Simple / 明了型, Huiyijun + Star-Meeting above |
+| 讲台 / 桌 | One movable lectern + one low table at front for sutra sheets / flowers. Wireless mic + spare mic + wireless clicker. Test projection + audio the day before. | Huiyijun: 可移动讲台 + 无线麦 + 备用麦 + 无线翻页笔 |
+| 座位 | Classroom or U-shape if copying; theatre rows if talk-only. Leave aisles. Chairs with backs — do NOT ask leaders to sit on cushions / floor. | RealityPathing: circle / semi-circle for interaction; Zen sits use cushions, but leaders should not be asked to |
+| 灯光 | Warm white, dimmable if possible. Turn off harsh overhead fluorescents over the audience if you can; keep a soft spot on the speaker. No candles in a hotel conference room. | RealityPathing: soft warm lighting; Huiyijun: 基础面光 + 讲台聚光灯足以 |
+| 桌花 / 植物 | One small vase of white / pale flowers or a green plant on the front table. No large floral arch, no fruit offerings, no 佛像 / 香炉 / 供品. | Huiyijun: 签到台配备桌花; temple 五供 (佛像、经书、佛塔、五供) is a temple set-up — see 索达吉修法: “陈设佛像和供品…摆放《心经》《金刚经》等般若经典和小佛塔…五供…点一些香” — that is for a 佛堂, not a conference room. Source: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解10 |
+| 经文资料 | Per seat: A4 sheet (原文 260字 + 拼音 for hard characters + 一句话白话), 描红抄经纸 + 0.5mm black pen + envelope. At entrance: 资料架 / 签到台 with the same sheets. | Huiyijun: 资料架放置于入口显眼处; SutraMoments PDF (描红+空白) |
+| 音频 | Speaker + offline audio file (1 slow chant, 1 instrumental). Test volume from the back row. | RealityPathing: minimise distractions, soft background music |
+| 茶歇 | Water + paper cups at the back / side; simple tea if the hotel provides it. No 素斋 needed for 90–120 min. | Huiyijun: 茶歇区准备矿泉水与纸杯 |
+| 签到 | Simple sign-in table at entrance, no ritual. | Huiyijun: 签到台配备桌花与企业标识牌 |
 
-**《善生经》✅ 经典原文：**《佛说长阿含第二分善生经第十二》是佛陀对长者子善生的教导，不是叫他出家，而是教他离“四结行”和“六损财业”（耽湎于酒、博戏、放荡、迷于伎乐、恶友相得、懈堕），勤修“六业”：“一食知止足，二修业勿怠，三当先储积，以拟于空乏，四耕田商贾，泽地而置牧，五当起塔庙，六立僧房舍。在家勤六业，善修勿失时。”——其中明确有“耕田商贾”，即经商是居家正业之一。出处：https://www.xianmi.co/p04/d/245/3554/
+### 5.3 What to avoid — too complicated or too religious for a leadership audience
 
-**给孤独长者须达多 ✅：**古印度拘萨罗国舍卫城富商，乐善好施故称“给孤独长者”。听佛说法后证初果，耗尽家资以黄金铺地买下祇陀太子园林，建成“祇树给孤独园”（祇园精舍），供佛陀说法。汉传寺院伽蓝殿供奉波斯匿王、祇陀太子、须达多三人。
+| Avoid | Why |
+|---|---|
+| 佛像 / 唐卡 / 佛塔 on stage, 五供, 香炉 / 点香 / 熏香 | Temple 佛堂 set-up (索达吉修法, above). Fire / smoke / allergy risk in a hotel; reads as a religious service, not a leadership lecture. The home / beginner version has no incense. |
+| 跪拜 / 礼佛三拜 / 三皈依 / 皈依发心 | Temple liturgy (大佛寺: 礼佛三拜; SutraMoments full liturgy: 三皈依). Leaders did not come to convert. |
+| 毛笔 + 墨汁 + 砚台 for everyone | Spills, stains, 1–2.5 h timing (大佛寺), skill gap. Use gel pens. |
+| 108遍 chanting, 持咒21遍, 长时间打坐 (25–30 min sits) | Retreat timing (Zazenkai / 索达吉修法). Will lose a business audience and hurt knees / backs. |
+| 宣称治病 / 消灾 / 改命 / 功德翻倍 | See §7 — not medicine, not a promise. |
+| 过度布置: 大型花艺拱门、LED特效、舞台烟雾、异形背板 | Star-Meeting lists these as 创意时尚型 / 年会型, not 讲座型. Cost + set-up time you do not have in 3 days. |
+| 强制跟诵 / 强制分享 / 强制抄完 | Creates resistance; offer 跟读 / 默读 / 只听 as equal options. |
+| 卖抄经字帖 / 功德付费 / “话术费” | Field report warns: “凡是把发愿回向‘让功德翻倍’ [绑上付费]…转身走”; temple抄经 is 0元 or座位费, not a sales funnel. Source: https://post.smzdm.com/p/apqv2rex/ |
 
-**人间佛教 ✅：**《六祖坛经》原文：“佛法在世间，不离世间觉。”星云大师主张“以出世思想，作入世事业”，人间佛教定义：“简单地说，就是将佛法落实在现实生活中，就是注重现世净土的实现，而不是寄望将来的回报”；“释迦牟尼佛出生在人间，修道在人间，成佛在人间，弘法在人间，这些都是说明佛教是人间的佛教。”太虚大师首倡“人间佛教”，星云是践行者。
+### 5.4 Room set-up in 30 minutes (run sheet)
 
-### 6.2 现代企业家案例（按证据强度排序）
-
-**稻盛和夫——核心案例 ✅ 本人访谈原话：**
-- 27岁创办京瓷，52岁创办第二电电（DDI，现KDDI），两家均成世界500强；2010年78岁出山重建破产的日航（JAL），以“心”为核心做领导人教育与阿米巴经营，实现V字复苏；1997年9月在京都圆福寺剃度出家、专心修禅，但此前之后事业并未停下。
-- 关键原话（杨澜访谈录，稻盛亲口）：“其实这是一个很大的误解。佛教中有这样一句话‘自利利他’，佛教认为要想自己获利必须造福他人……以佛教思想为基础从事企业经营远远比一般的企业经营高尚得多。”“利润是要追求的，但作为盈利的手段，必须要走正道……我把这概括成‘盈利有道’。”
-- 区分要点：稻盛与“阳明心学”的关系是间接的——他推崇的西乡隆盛精通王阳明阳明学；没有稻盛本人系统师从阳明学的直接证据。不要说“稻盛是阳明心学传人”。
-
-**曹德旺（福耀玻璃）⚠️ 单篇媒体汇编，非学术来源：**“我们曹家三代信佛。我从无到有，从贫到富。现在也悟到了，一切都是空的。”“佛教是我的灵魂。”爱读《金刚经》，1990年甚至想过出家。1983年承包亏损的高山异形玻璃厂，当年大赚20多万，后成中国第一、世界第二汽车玻璃企业；30多年只做汽车玻璃，不碰房地产、互联网、矿山、股票，自称“都是根据佛理分析出来的”。持戒第一戒贪：“从来没给官员送过一盒月饼”“只要做到不贪，什么都容易，心里会达到很静的境界。”把做大福耀、养活1万多人及上下游十几万人称为“大善”。出处：界面新闻／华商韬略汇编 https://www.jiemian.com/article/890385.html （2016年左右的媒体汇编，讲时应标明“曹德旺自述”）。
-
-**李嘉诚 ⚠️ 同一单篇汇编，慎用：**公开自称“学佛之人”，佛教界称“李居士”；信仰源自母亲庄碧琴；1980年成立李嘉诚基金会；斥资15亿港元在香港大埔建慈山寺、76米观音像，手持《六祖坛经》接受电视访问。出处同上，不要当作多来源印证。
-
-**陈峰（海航）❌ 时效陷阱，不可用作成功收尾：**所引文章写于海航顶峰期（2016年前后），未涉及之后海航债务危机与破产重整，本次搜索未核实其后续。
-
-**松下幸之助 ⚠️ 来源冲突：**一说真言宗醍醐派信者，一说不归依任何宗派、信自创“宇宙根源之力”。只可讲其重修心、重祈祷，不可定性为佛教徒。
-
-**乔布斯、达里奥 ⚠️ 必须先说清“不是佛教、不是念心经”：**
-- 乔布斯 ✅：师从乙川弘文，1991年禅宗婚礼由乙川主持，年轻时在塔萨哈拉做过数周打坐闭关；Isaacson引其原话：“如果你只是坐着观察，你会看到你的心多么躁动……时间久了它会平静下来……那时你的直觉开始绽放。”他练的是日本禅宗坐禅（zazen）／正念，不是诵《心经》。
-- 达里奥 ✅ 本人自述：1968年开始冥想，比1975年创办桥水早7年；每天两次、每次20分钟超觉冥想（Transcendental Meditation），重复一个无意义的词如“欧姆（Om）”；本人原话：“冥想可以帮助我对抗焦虑……我做的叫作‘超验冥想’。”CNBC引述：“Whatever success I've had in life has been more due to my meditating than anything else.”超觉冥想源自印度教传统、由玛哈礼希推广，与佛教禅修、更与《心经》无关；达里奥从未自称佛教徒。
-
-**雍正 ⚠️ 只能讲“本人真参禅、真编书”，不能讲“学佛让他治国更好”：**雍正自幼喜读佛典，1711年在章嘉国师指导下坐禅，自号“圆明居士”；1733年亲编《御选语录》共19卷，收于1738年《龙藏》。但北大葛兆光教授2023年讲座指出，雍正撰《拣魔辨异录》、介入禅宗论争，是皇权“将政统与道统合一、掌控佛理是非裁决权、强化独裁”的政治策略；乾隆即位三个月内连发上谕打压佛教、销毁相关书籍。不可说“雍正因学佛而把国家治理得更好”。康熙：本次未搜到可用内容，不要讲“康熙靠佛法治国”。
-
-**常见硬扯（讲课务必避开）：**范蠡学佛（时代上不可能，佛教传入中国在其身后数百年，他是道家学者；可用作“功成身退、散财”的商道案例，不可作学佛案例）；胡雪岩学佛（无证据）；郭台铭、王永庆学佛（郭台铭是妈祖、关帝民间信仰）；达里奥念《心经》、乔布斯念《心经》（硬扯）；台湾／大陆“企业家学佛后经营向好”的系统性公开报道未搜到成体系的报道——除曹德旺、李嘉诚外，多为单篇汇编中的轶事，无经营数据对照，讲课只能作“信仰与经营并行不悖”的例证，不能作“学佛导致业绩提升”的因果论证。
-
-**给讲座的建议排序（按证据强度）：**1. 必讲：《维摩诘经》＋《善生经》——佛陀本人的话，最硬。2. 主讲现代：稻盛和夫＋曹德旺。3. 辅助破执：星云“以出世思想，作入世事业”＋“佛法在世间，不离世间觉”。4. 慎用点缀：乔布斯、达里奥——必须先说清“不是佛教、不是念心经”。5. 只提一句：雍正编《御选语录》、给孤独长者建祇园。
-
-### 6.3 “空不是无、放下不是放弃”：权威解读原话
-
-**星云大师“空不是无”✅ 佛光山《星云大师全集》：**
-> “一般人认为空和色没有关系，色就是有，空就是无，色和空、有和无，统统都没有关系，有的不是无，无的不是有。**这是错误的认知。**”
-> “《般若心經》為色和空、有與無建立了關係。……有和無就是色和空，在《般若心經》裡，用『不異』、『即是』把它們調和起來。不異，就是『不是不同』，有和無不是不同。”
-> “所謂『空中生妙有』，黃金是空，所以能生出戒指、耳環、手鐲、金筷、金碗、金盤子，空是本體，有是現象。”
-> “空是水，有是波；空是水性，有是波浪。……波浪是動的，但波浪是水，水不是動的，是靜的。”
-> “一塊黃金……我把它做成耳環、戒指、項鍊，我的金塊到哪裡去了？色即是空，沒有了，你把這許多耳環、項鍊和合起來，他又成一個金磚、金條”
-> “我是『真空變妙有』，我空即是色。我本來沒有，我現在變出佛光山這麼多道場、事業來；徒眾弟子們，可不能『妙有變真空』，本來有的，到最後變成失敗。”
-出处：https://books.masterhsingyun.org/ArticleDetail/artcle1006
-
-**星云茶杯、拳头、电视比喻 ✅（厦门大学演讲，2011.04.06）：**
-> “茶杯不空，何来装水，荷包不空，钱财放哪？”
-> “『空』不是『有』，『有』不是『空』，这是一般的观念，可仔细推敲，『空』就是『有』，『有』就是『空』。星云大师举起拳头说：『这拳头，张开时，是空的；合起来，是有的。有可以成空，空可以成有。』他以电视为例，电视，打开时，出现影像，是有的；关掉它，影像消失，又是空的。”
-> “只有『空』，才能『有』……茶杯必须是空的，才能倒水进去，不空就不能装水……这个礼堂，如果不是空的，我们又怎能在这里讲课？”
-> “人像村庄，心就好比村长，管好了就不会乱。”
-> “耳朵是空的，才能听进良言；肚子是空的，心中才有朗朗乾坤。”
-出处：https://books.masterhsingyun.org/ArticleDetail/artcle19578
-
-**南怀瑾《心经》解读 ⚠️ 单来源转载页，需再核对原书：**
-> “首四句实是一个意思，总是说色空不二的道理。初说不异，说没有两样的，还是方便的说；后说即是，是说就是一个，不能分的，是究竟说；斩金截铁，毫无犹豫。”
-> “色一个字，不单是代表五蕴，连外面宇宙万有形形色色都包在内。……这内外两种色，都是因缘生，无自性，无实体，不可得，根本是性空。现下虽是幻有，毕竟不可得的，所以即色即空，并不是色之外另有个空。”
-> “五蕴就是众生，五蕴也就是自己，各位若想认识自己，你自己就是五蕴，蕴即盖覆之意，五蕴盖覆佛性，菩提心被五蕴所覆，一定要空了五蕴，菩提心才现出来”
-> “把六百卷大般若经浓缩为五千字的是金刚经，再把五千字的金刚经浓缩为二百多字的是心经，我现在再把心经浓缩为一句，就是『照见五蕴皆空』。”
-出处：https://m.sfrx.cn/html/2016/yshy_0517/428.html （书法艺术网转载页，非官方出版页；该页自注某段“南师此段没有记录”，引用时说明是转载本）
-
-**济群法师《超越“二”的智慧》✅ 书目简介层面：**
-> “我们现有的世界，有美丑、善恶、男女、虚空大地的分别，这只是缘起的显现，并不对应，但因为凡夫有我法二执，就形成了二元对立。中观的见地是让我们看清，一切现象都是条件关系的假相，其中是没有自性的。”
-> “中观的基本正见是缘起性空。《心经》以缘起的智慧，观察五蕴、十二处、十八界、十二因缘、四谛诸法，说明这一切都是无自性空的，使我们认识到空有不二、烦恼即菩提的思想”
-> “经中出现最多的三个字，即『空』、『无』、『不』，都是否定词。简单地说，就是否定自性见，建立空有不二的中道观。”
-书名：《超越「二」的智慧：《心經》、《金剛經》解讀》，济群法师著，商周出版，2023/12/14，ISBN 9786263188815。本次只看到书目简介／自序，未看到正文逐句论述，引用时标为书目简介层面。济群把“二元对立”直接对应“我执、法执＋自性见”，把“空”定义为“否定自性见”，不是否定现象存在——这与“把空等同于无是认知窄化、二元对立”直接对应。
-
-**圣严法师“放下不是放弃”✅ 多源印证：**
-> “放下不等放弃，是为脱困，是为提起；要能放下才能提起，提放自如是自在人。”
-> ——圣严法师，《108自在语》第三集，第20条
-> “要能放下，才能提起。提放自如，是自在人。”——第一集第8条
-> “救度众生是提起，不住着相是放下。”——第三集第4条
-> “四它：面对它、接受它、处理它、放下它。”——第一集第17条
-> “『精进』不等于拼命，而是努力不懈。”——第一集第48条
-出处：显密文库转载 https://www.xianmi.co/p06/d/1626/114366/ ；法鼓山官方Threads https://www.threads.com/@ddm.org.tw/post/DX5dpyxD1Ev ；《108自在语》第一集电子版 http://www.108wisdom.org/html/CHI_01.pdf
-
-**星云“放下≠放弃”✅ 《星云大师全集》：**
-> “然而，放下不等于是放弃，放下是以佛法去重新认识这个世间，了知世事终归不免于无常变迁，那么即使身处在五欲洪流中，也不会被欲望束缚，或是被名利枷锁。能放下，就能找到身心的安稳处，随心自在。”
-> “如果心中宽大，能够『放得下、提得起』，就能成就大事业。”
-出处：https://books.masterhsingyun.org/ArticleDetail/artcle14946 （第六一课《放下！放下！》）
-
-**“无欲不是无动力”：大师原话未找到，只有当代阐释 ⚠️：**“无欲不是无动力”这一表述本身未找到某位大师的原话出处。可用的是当代佛学网长文《想变好也是贪吗？佛法「善法欲」与贪欲的3个差别》（https://bodhi.lawtw.com/zhs/news/2026101007490980afa9）：佛教语境中的“欲”不是单一概念，chanda（意愿、欲作）与 taṇhā（渴爱）、lobha（贪）不同；《成唯识论》中欲属别境心所，贪属根本烦恼；“所谓『放下』，主要是放下对自我、成果与对境的黏着，不等于撤销一切意愿、责任与行动。”讲座引用时应标为“当代阐释：善法欲≠贪欲的三点区分”，不宜说成佛经原文。
-
-**归属提醒：**“空不是无”作为某位大师的原话标题——未找到哪位大师原话就是“空不是无”四个字。星云、南怀瑾、济群都是用“色即是空、空即是色”“空有不二”“缘起性空”来表达同一意思，讲座用“空不是无”应标为老大自己的提炼句，再引星云／南怀瑾／济群的原文作支撑，不可伪托。
-
-### 6.4 五蕴作为心力管理、情绪管理：心理学对照只能作类比
-
-**学术论文 ✅（只对照想、受二蕴）：**关则富《佛教中的「想、受」二蕴与心理学的「认知」和「情绪」》，《佛学与科学》v.10 n.1，2009年，页36-42。摘要：“想（saññā）……roughly coterminous with what is referred to as ‘cognition’ in psychology……With regard to vedana (feeling), Buddhism makes a distinction between the mere reception of sensation and the subjective reaction to it. The secondary feeling as a subjective reaction……can fall under the category of ‘emotion’ in psychology.”讲座可用点（类比，非定论）：想≈认知（辨识、形成概念、记忆），受≈情绪（佛教区分“单纯领受”与“主观反应”，后者才近于心理学所说的情绪；次级感受受想的制约，与认知情绪理论有交集）。该论文只论想、受二蕴，未论行、识二蕴，不可扩展为“论文证明五蕴=情绪管理系统”。
-
-**当代“情绪操作系统”比喻 ⚠️ 单来源通俗阐释，明确标注为比喻：**《「五蘊」其實是你的情緒作業系統？》（https://bodhi.lawtw.com/zht/news/2025123113203018598a）把五蕴比作一套关于“情绪—认知—行为”如何组装成所谓“我”的操作系统：色是感官与身体界面模组，受是愉苦感受模组，想是标记与辨识模组，行是习性与驱动程式模组，识是分别觉知与串联模组；三层模型：色—受（身体与原始情绪反应）、想—行（意义建构、价值判断、习惯性倾向）、识（持续的觉知流）。该文多次提醒是“比拟”“隐喻”，讲座可用作“对照理解的脚手架”，必须注明是现代比喻，不是佛典原文、不是心理学定论。
-
-**“五蕴是必须要过的五关”“五蕴=心力管理”——❌ 未找到直接出处：**未找到任何大师或论文用“五关”“心力管理”来定义五蕴的原文。这是老大自己的讲法框架，讲座中应作为老大自己的提炼呈现，不可伪托为某位大师或某篇论文的原话。
-
-**“照见五蕴皆空”与MBSR／MBCT／ACT：❌ 未找到直接对照研究。**找到的是三组独立证据，均不讨论五蕴：
-- MBSR／MBCT疗效系统综述 ✅：Fjorback et al. (2011), Acta Psychiatrica Scandinavica——MBSR改善心理健康，MBCT预防抑郁复发，中等效应量；Querstret et al. (2020)——49项研究，正念项目显著降低反刍／担忧（g=-1.13）、压力（g=-0.52）、抑郁（g=-0.45）、焦虑（g=-0.44）。
-- ACT vs CBT ✅：Ruiz (2012) 16项研究倾向ACT（g=0.40）；A-Tjak et al. (2015) 39项RCT，ACT优于对照（g=0.57）。ACT机制“认知解离”（把念头看作心理事件，而非现实的表征）与“照见五蕴皆空、不执取而后提起”在操作上有相通之处（不把念头当实有、不压念头、仍可行动），但没有任何一篇上述论文讨论五蕴，不可说“ACT证明了五蕴观照”。
-- 卡巴金正念定义（通用）：正念为“paying attention, on purpose, in the present moment, non-judgmentally”（有意地、不评判地觉察当下）；MBSR创立于1979年，美国马萨诸塞大学医学中心。
-- ⚠️ Goyal 2014 JAMA综述与Hölzel 2011脑成像的效应量数字：本次只看到二次总结页转述，未核对原文，数字引用前需再核对。
-
-### 6.5 “学迷糊了” vs “学明白了”：正信的判据
-
-**梦参老和尚“什么是迷信”⚠️ 单来源转载：**
-> “什么是迷信呢？就是迷惑而信，对自己信仰的对象并不了解，盲目地信奉。”
-> “比如有些自称是信佛的人，他经常烧香磕头、求神拜佛，甚至到寺院里去吃斋念佛，以为这样就能求得佛菩萨的感应，保佑自己心想事成，这种人就是迷信。”
-> “佛并不能保佑任何人，佛告诉我们一切都要靠我们自己……如果自己不努力靠求神拜佛去求，这就是正宗的迷信。”
-> “佛法是师道……你把佛菩萨当作神明去膜拜，那就是迷信。”
-> “离开经典，烧香拜佛，求佛菩萨保佑，没这回事情。”
-出处：https://logos84000.blogspot.com/2026/10/superstition.html （博客转载，未核对原始出版物；该页把梦参与净空风格段落混排，引用时建议只用前半段明确标为梦参的部分，或注明“转载页”）。讲座可用点：直接对应“只上香拜佛就是学迷糊了”，且明确点出“离开经典”是关键判据。
-
-**星云大师四种信仰 ✅《星云大师全集》：**
-> “有的人一开始信仰宗教，就走错路，信了邪魔外道，这就是‘邪信’。比邪信好一点的是‘不信’……另外一种是信得很虔诚、不知分辨的‘迷信’。迷信比不信又好一点，虽然迷信了，但总还是有信仰。像老公公、老婆婆们，手里拿着一炷香，虔诚地跪在神明面前，口中喃喃有词，在我们看起来是迷信的行为，但是他们那一片纯真的心，是非常可贵的。”
-> “比迷信更好的是‘正信’，能够对佛法生起正确的信仰，才能获得佛法的利益。”
-> “佛教承认神祇的世界，但佛教以业力自受，有因有果，人不应该由神所控制，自己才是真正决定祸福的主宰。”
-> “迷信大多建立在贪求之上，容易让人陷入神权控制，背离了宗教的本质。”
-出处：https://books.masterhsingyun.org/ArticleDetail/artcle24239 （《星云大师全集114·讲演集2》页86）。星云的态度比梦参更包容——迷信不是最坏的，比不信、邪信好，但仍不是正信；正信的标志是“自己才是真正决定祸福的主宰”，与“求保佑”形成对照。
-
-**太虚大师 ✅ 二手引述：**“太虚大师提倡‘人生佛教’的旨趣有二：一是对应治的，一是显正的。前者是在对治‘死的佛教’、‘鬼的佛教’，后者彰显人乘正法，完成人格，成就佛道。”出处：星云全集所载程恭让教授推荐序。可用来说明“学迷糊”的历史根源——佛教被误解为只管死后、只管鬼神，太虚改革正是要把佛教拉回“人生”。
-
-**圣严法师《正信的佛教》✅ 最扎实的出处：**
-> “所谓正信，就是正确的信仰、正当的信誓、正轨的信解、正直的信行、真正的信赖。正信的内容，应具备三个主要的条件：第一必须是永久性的，第二必须要普遍性，第三必须是必然性的。换一个方式来说，便是过去一向如此，现在到如此，未来必将如此。凡是对于一种道理或一桩事物的信仰或信赖，如果禁不起这三个条件的考验，那就不是正信而是迷信。”
-> “正信的佛教，没有创世主的观念，佛陀是人间的觉悟者……佛陀是最好的良医，能为众生痛苦诊断处方，服他的药，必定得度，如果不肯服药，佛陀也是爱莫能助……佛陀是大教育家，人天导师，而不是幻术家及魔术师……‘种瓜得瓜，种豆得豆。’”
-> “佛教的根本精神，却因了民间固有的习俗加上神道怪诞的传说而湮没。故到晚近以来，许多略具新知的人们，竟把佛教看作充满了牛鬼蛇神的低级迷信……”
-> “正信的佛教，在大乘的流行地区，尤其是在中国，一向是被山林的高僧以及少数的士君子们所专有的，至于民间的正信，始终未能普及，一般的民众，始终都在儒道释三教混杂信仰的观念中生活，比如对于鬼神的崇拜以及人死即鬼的信念，都不是佛教的产物。”
-出处：https://www.xianmi.co/zh-tw/p01/g/351p02/a/351/9154/ ；PDF同文 http://ks3-cn-beijing.ksyun.com/attachment/9905c87b092f9fe88346fd7926872348
-讲座可用点：“正信三条件（永久性、普遍性、必然性）”可直接作判据；“佛陀是老师不是神，药要自己服”可直接对治“求保佑”心态。
-
-**误解的来源：于凌波《向智识份子介绍佛教》（1962年）✅：**
-> “近代之知识界，每有猝然曰：‘佛迷信耳！’细审所以，则又瞠目相向。是既未睹佛之门墙，遑论窥其堂奥，实令智者齿冷，仁者生怜……”
-> “自我皈依三宝后……使我发觉到社会上，对佛教歧视的，对佛教误解的，对佛教极为陌生的，以及名为佛教徒而不了知佛法的，不是佛教徒想了知佛法而无机缘的人，竟比比皆是。由于这些人士太多，于是把什么落伍、迷信、消极、逃世等名词，全加到佛教的头上来。”
-> 四类误解者：对佛教歧视的人（有意的胸存成见、故意诬蔑，和盲从的人云亦云、随声附和——“你若问他佛教到底怎样的落伍？如何的迷信？他是一句也说不上来。因为他本来对佛教就一无所知啊！”）；对佛教误解的人（错把神道设教、祭祀拜拜以为就是佛教）；对佛教陌生的人（忙于衣食事业，脑子里根本没有宗教印象；商界朋友问“佛教里，是不是西天如来佛最大？”）；名为佛教徒而不知佛法的人。
-出处：https://bookgb.bfnn.org/books/0114.htm 。这是“没学过就否定”最贴切的现成文献，且成书于1962年，说明此误解非今日独有。注意：于凌波是居士作者，非高僧原话，引用时应标明作者身份。
-
-**“学明白了”是什么样子：❌ 未搜到可核实的具名案例。**多轮搜索没有找到符合要求的主流、可核实案例（有姓名、可查公开报道的企业家或普通人学佛后把事业家庭经营得更好的报道）。搜索返回的前几条是法轮功明慧网的英文见证和卢台长心灵法门的同修分享，属于非主流佛教语境的单一来源自述，无法独立核实，与《心经》讲座的佛教正信框架不符，已全部排除，不建议引用。
-可用的间接素材（非具名案例，是研究与教理表述）：
-- 台湾佛光山福山寺人间生活禅研究（硕士论文，台大佛学数位图书馆收录，20位受访者深度访谈，均为匿名）：“佛光人间生活禅对个人的重要性在于能提供个体自我实现的方法、增加个体自我脾气控制能力及增进家庭和谐……强调将禅法修行落实于日常生活中。”可讲“学佛落实于生活、脾气控制、家庭和谐”这一方向，但要注明是匿名访谈的学术研究结论，不是具名人物故事。
-- 开愿法师《佛法与生活的结合》：“佛教是智慧的教育，是觉悟的教育……在我们心乱的时候会让你平静下来，在我们人生没有目标方向的时候，它会给你指点一个正确的方向。”“我们学佛了，一定要树立一个正确的人生观……佛是觉悟者。他是教导我们智慧，教导我们文化，是让我们的学习。所以我们称释迦牟尼佛为本师。是老师。是老师与学生的关系。”“初一、十五，我都给他敬香、敬花、敬水果了。这是搞的什么？形式啊。如果仅仅存于一种形式，我们对佛教的认识远远不够。”可作“学明白=把佛法当智慧教育、落实到做人处世，而非只存于形式”的教理支撑。
-
-**“八千年文明、五千年文化”口径纠正（✅，讲课时必须纠正，否则会被懂行者指出错误）：**
-老大口述为“八千年文明、五千年文化”。权威来源实际表述恰好是反过来的对应关系：
-- 五千年 = 文明形成（中华文明探源工程结论）：大约从距今5800年开始，各地区相继进入文明起源的加速阶段；距今5800年至3800年为古国时代，距今3800年至2200年为王朝时代；良渚距今5300—4500年。国务院新闻办2018年发布会：“Around 5,000 years ago, some regions along the Yangtze River, the Yellow River and the western bank of Liaohe River stepped into the age of civilization.”
-- 八千年 = 文化上早期中国的萌芽／文化基因形成，不是“文明”已形成。新华网《从考古发现看八千年以来早期中国的文化基因》（2020-11-04）：“从距今八千多年文化上早期中国的萌芽，距今六千年左右文化上早期中国的形成，到距今五千多年早期中国文明的形成，距今四千年以后早期中国文明走向成熟……”“早在距今一万年左右，中国南方和北方就分别发展出了世界上最早的稻作和粟作农业，距今八千多年以后，以黄河、长江流域为主体的‘南稻北粟’两大农业体系基本形成。”“距今八千年左右，在属于裴李岗文化的河南舞阳贾湖遗址……中国天文学已初步产生。”
-- 讲课建议口径：“中华文明五千多年（探源工程实证，良渚距今5300—4500年，文明起源加速始于距今5800年）；往前追溯，距今八千多年前已有文化上早期中国的萌芽——裴李岗、贾湖，稻作粟作农业、天圆地方、祖先崇拜这些文化基因从那时起就形成了。”不要说“八千年文明”。
-- 出处：https://www.lzmuseum.cn/MeiTiBaoDao/2026595160596.html ；http://english.scio.gov.cn/m/pressroom/2018-05/29/content_51528874.htm ；https://www.xinhuanet.com/politics/2020-11/04/c_1126695556.htm
-
-**文化自信出处 ✅：**习近平论述，见《求是》杂志《坚定文化自信，建设社会主义文化强国》（多篇讲话汇编，含2014年文艺工作座谈会、2016年哲学社会科学工作座谈会、2016年七一讲话）：
-> “文化是一个国家、一个民族的灵魂。文化兴国运兴，文化强民族强。没有高度的文化自信，没有文化的繁荣兴盛，就没有中华民族伟大复兴。”
-> “文化自信，是更基础、更广泛、更深厚的自信，是更基本、更深沉、更持久的力量。坚定中国特色社会主义道路自信、理论自信、制度自信，说到底是要坚定文化自信。”
-> “中国特色社会主义文化，源自于中华民族5000多年文明历史所孕育的中华优秀传统文化……”
-> “中华优秀传统文化是中华民族的精神命脉，是涵养社会主义核心价值观的重要源泉，也是我们在世界文化激荡中站稳脚跟的坚实根基。”
-> “历史和现实都表明，一个抛弃了或者背叛了自己历史文化的民族，不仅不可能发展起来，而且很可能上演一场历史悲剧。”
-出处：https://news.nwpu.edu.cn/info/1238/63762.htm （转载页未显示《求是》发表年份，引用时只写篇名，不要自行补年份）。补充：陈先达《解读文化自信中的传统与当代》：“固守传统和抛弃传统，都是中华民族文化的断流。”“中国只是在近代面临民族存亡危机时才出现所谓真正的文化危机。文化危机的重要表现是丧失民族自信心，是文化自卑和对传统文化的自暴自弃。”
-
-**“回到经典就是回家、有根、有归属感”：原句未搜到，只记为用户观点。**未找到当代文化学者使用“回到经典就是回家”“回到妈妈怀抱”这一表述的文章。最接近的已核实说法是林安梧教授（台湾慈济大学宗教与人文研究所所长）：“一定要回到经典本身，回到生活存在本身，要去具体的体会和感受。只有做到‘感其意味、体其意蕴’，才能‘明其意义’。”赵丽宏：“中国文化绵延五千年，一直没有中断……青年学生要给自己多一些机会触摸中国传统文化，了解传统文化，这样就一定会对自己的文化产生由衷的敬意，进而主动的传播和发扬。”出处：北师香港浸会大学《传统文化的当代传播与复兴——第十九届国情国学教学研讨会精彩实录》https://www.bnbu.edu.cn/info/1077/5453.htm
-“无家可归的孩子，精神灵魂在外流浪”“父母或小时候谁植入的两句话”：未搜到学者原话，只记为用户口述比喻。“文脉断层至少三代人”的权威出处：未搜到，只记为用户观点。
+> 前一天: 测试投影、无线麦、备用麦、翻页笔、音箱、离线音频. 打印经文单 + 描红纸 + 信封, 每份多备10%.
+> 当天提前60分钟: 摆桌椅 (课桌式/U形), 挂背景布 / 投首页, 前桌放一瓶花 + 一叠经文单, 签到台放资料, 音箱放入口音乐 (低音量), 茶水放后侧.
+> 提前15分钟: 灯光调暖, 讲师试麦, 抄经纸 + 笔按座位摆好 (不要等到抄经环节才发 — 发纸的声音会打断讲座).
+> 结束: 收回多余纸张, 提醒带走自己的抄经 + 信封, 灯光恢复正常, 不留香灰 / 供品要清理.
 
 ---
 
-## 七、讲课前自查清单（只列本报告已核实／未核实的关键点）
+## 6. Popular teachers / courses — Douyin, Xiaohongshu, Bilibili, WeChat Video, YouTube
 
-**可以直接讲的（有原文出处）：**
-- 夏晋宇：讲不同、讲深刻、讲一招；定位找钉子、框架会说话、开场塑造挑战收心、中场挑战现状、收场促使行动、全场共情（真、爱、趣、梦）＋悬疑。不要说“时间轴／情绪轴”是夏晋宇的术语。
-- 王德峰序分：法月本与黄念祖补出的藏译本二选一、注明译本；玄奘删序分按黄念祖“简化、突出重点”解释并注明是其一家之言；舍利子智慧第一、须菩提解空第一、金刚经“应云何住？云何降伏其心？”与心经“云何修行”的问答对比。
-- 玄奘《法师传》病僧授经、莫贺延碛念经；雍正编《御选语录》、主张“佛以治心，道以治身，儒以治世”；毛泽东谈《六祖坛经》主观能动性。
-- 文革曲阜个案＋分省数据＋全国重点文保基本保存；高考中断十年、570万人报考、录取约5%；教材“文化断层、人才断层、科技断层”；CMHS终生16.6%／12个月9.3%、焦虑终生7.6%、抑郁终生6.8%；WHO 2019全球9.7亿人；毛泽东原话“剔除其封建性的糟粕，吸收其民主性的精华”；《华严经·净行品》“深入经藏，智慧如海”；2017年1月25日中办国办传统文化传承发展工程意见。
-- 太极拳2020年UNESCO申遗、针灸2010年申遗、美国针灸使用率1.0%→2.2%、美国冥想使用率7.5%→17.3%、旧金山禅中心1962年、梅村1982年；乔布斯师从乙川弘文、Isaacson传记原话；韩国申遗的是《东医宝鉴》文献和江陵端午祭，不是中医本身。
-- 《维摩诘经》“治生谐偶，虽获俗利，不以喜悦”、《善生经》“四耕田商贾”“在家勤六业”；稻盛和夫“自利利他”“盈利有道”；星云“空是水、有是波”、黄金、茶杯比喻，“以出世思想，作入世事业”；圣严“放下不等放弃，是为脱困，是为提起”“四它：面对它、接受它、处理它、放下它”；圣严《正信的佛教》三条件；梦参“离开经典，烧香拜佛，求佛菩萨保佑，没这回事情”；于凌波“猝然曰‘佛迷信耳！’”；中华文明五千多年、八千年文化萌芽的正确口径；文化自信《求是》原文。
+**Caveat:** Platform follower counts / “most popular” rankings were not live-verified on 2026-11-27; the table below is based on what the search index returned and on the teachers' published books / syllabi, not on a live Douyin / Xiaohongshu crawl. Treat “distinctive approach” as sourced from their texts, and “praise / criticism” as what the sources themselves say (including the critical field reports on commercial copying).
 
-**必须标明是老大自己提炼／观点的（不要伪托给大师或学界）：**
-- “没有好学生、没有好问题就不会有好经典”
-- “空不是无”“放下不是放弃”“无欲不是无动力”作为提炼句（可用星云／圣严／济群原文作支撑，不可伪托为某位大师原话）
-- “五蕴是必须要过的五关”“五蕴=心力管理”
-- “文脉断层三代人”“回到经典就是回家／回到妈妈怀抱”“无家可归的孩子，精神灵魂在外流浪”“父母一句话耽误一辈子”
-- “被西方思想奴化导致焦虑抑郁”“现代人没有是非观”作为因果判断
+| Teacher / channel | Where found | Distinctive approach | What audiences praise / criticise (sourced) |
+|---|---|---|---|
+| **星云大师** (1927–2019, 佛光山) | 《心经》五讲 (5 lectures, book); 西来寺 / 佛光山 lectures | 人间佛教, 白话、生活化, 生活故事 / 寓言, 三好运动 (做好事、说好话、存好心). “佛法要走入人间, 不用艰深的古文, 而是用现代白话文来讲经.” “般若不同于智慧 — 有了智慧就知道怎么样赚钱, 明白怎么样做人处事; 有了般若, 会找到解脱、自在、安心, 会找到自己的生命.” | Praised: 一听就懂, 没有神秘化、吓人的一面, 更容易被中产和年轻人接受; 组织化 (僧团 + 国际佛光会) 让学习持续. Criticised (in the same analysis): 过世后缺少同级别精神领袖, 弟子群体感召力下降. Sources: https://ireader.com.cn/index.php?ca=booksort.index&pca=Sns_Topic.comment&pid=92&cid=180&order=score&status=4&page=3 ; https://www.gooduslife.com/sight-seeing/%e6%b4%9b%e6%9d%89%e7%9f%b6%e4%bd%9b%e5%85%89%e5%b1%b1%e8%a5%bf%e6%9d%a5%e5%af%ba/ ; https://e.dangdang.com/list-ZJ2-dd_sale-0-1.html |
+| **索达吉堪布** (喇荣五明佛学院) | Bilibili: 心经讲解01 (15:11), 02 (23:23) etc. in a long series; YouTube: “心中的心经～《心经》的奥秘～260个字, 藏着受用终生的福慧”; 智悲 / 日月边昭 text site (10讲, 2006) | 学术 + 故事: 逐句讲义 + 玄奘取经公案 + 藏汉译本比较; 强调在无信仰团体讲《心经》“吃得开”, 容易被接受; 也直言空性甚深, 要观察根机. Bilibili clips are short (1–2 min) on 焦虑 / 放下 / 念头, e.g. “根除焦虑恐惧的两种根本方法”, “学会打断念头的持续性, 你才能拥有控制情绪的能力”. | Praised: 讲得系统、引经据典, 适合想深入的人; 短视频把抽象概念变成一句话. Criticised / caution: 长讲 (10讲, 每讲数十分钟) 对初学者太深; 他的修法部分 (作意一百遍、思维四十到五十次为一坐) 不适合直接搬进领导力讲座. Sources: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解01 ; https://www.youtube.com/watch?v=n1erNAybLpI ; https://www.bilibili.com/video/BV1WF5C6AEo5/ |
+| **圣严法师 / 法鼓山** | 法鼓山 #今天读心经 Instagram series; 《圣严法师教观音法门》; 线上持诵 / 钞经 mantra.ddm.org.tw | 结构化: 从空间 (六根六尘六识 / 十八界) + 时间 (十二因缘 / 三世) 分析 “我”是怎么凑成的; 强调《心经》是日常生活中皆可应用的, 不是高深名相. 法鼓山把讲经做成每日一图的社交媒体系列, 配全文链接 + 线上钞经工具. | Praised: 清晰、理性, 适合知识分子 / 非信徒; 线上工具降低门槛. No criticism found in sources; the format is short-form, so depth is limited to one concept per post. Sources: https://mantra.ddm.org.tw/about.php?id=32 ; https://www.instagram.com/p/DPIUqXKDbmN/ |
+| **济群法师** | 《心经的人生智慧 解脱自在的人生》 (zatong.cn) | 人生智慧: 紧扣最后一段 (心无挂碍…远离颠倒梦想…究竟涅槃), 用财富 / 地位 / 家庭 / 新衣的例子讲执著 → 恐怖; 用变色眼镜讲妄想; 用懒残禅者 / 德普禅师的故事讲自在. | Praised (implicit in the text's reuse): 例子具体, 一听就懂, 不用佛学术语也能跟上. Best source in this research for the §2.3 / §2.4 scripts. Source: https://www.zatong.cn/Note/word/22317.doc |
+| **曹育恺** (企业培训师, 非僧人) | 名课堂企业管理培训网 (mingketang.com) | 把《心经》整部映射到沟通: 观 = 沟通前提, 五蕴 = 沟通障碍, 六尘 = 仪表 / 声音 / 环境 / 内容 / 接触 / 世界观, 心无挂碍 = 决策与克服恐惧. 视频 + 案例 + 课堂练习 + 小组演练, “上午学, 下午用”. | Praised: 通俗易懂的实例, 激励洋溢、不拘一格, 深受学员好评 (syllabus page). Criticism to note: 这是管理培训, 不是佛学讲座 — 如果听众期待正统佛法, 会觉得它“借经讲管理”; 如果听众是领导者, 这正是优点. Source: https://www.mingketang.com/nxk/02494.html |
+| **赵少宾** (《领越领导力》认证讲师) | 企业管理咨询网 (consulting-china.cn) | 《领导力蜕变》: 开宗明义 “与宗教无关”, 用乔布斯 / 稻盛和夫 / 诺贝尔获奖者作桥, 冥想 + 观花 + 静坐 + 《心经》解读 + 圆桌汇谈, 目标是强大内心、从容面对压力. | Praised: 直接面向企业家 / 高层, 语言去宗教化. No independent reviews found; the syllabus is a sales page, so treat claims as vendor claims. Source: https://www.consulting-china.cn/traning/76699.html |
+| **YouTube 现代解读 (无名 / 频道化)** | “被焦虑压垮? 260字《心经》帮你逃出精神牢笼｜30分钟深度解读” (96 days ago at search time); “超3小时持续治愈, 一口气读懂史上最短佛经｜《心经》完整讲读”; 30期 “读透心经” 系列 (EP01–EP25) | 30分钟版: “用现代人听得懂的语言, 拆解每一句背后的底层逻辑, 带你看清痛苦的根源…玄奘偷渡取经途中渡越生死的锚点”. 30期版: 每期一个痛点 — 信息焦虑 / 职场内耗 / 亲密困境 / 人际关系太累 / 太在意别人怎么看 / 压力大焦虑多 / 爱情受伤 / 怕老怕病怕死 — 每期10分钟左右, 睡前听. 3小时版: 完整讲读, 章节清晰, 适合备课, 不适合直接播放. | Praised (from descriptions / titles): 短、痛点准、语言现代. Criticised (general pattern in the field, not a specific review): 碎片化 — “只摘引语录而失去上下文” 容易生误解; 建议 “一主一辅” 对读, 保留专注时段. Source for the fragmentation warning: https://bodhi.lawtw.com/zhs/news/20251002162526165d58 ; videos: https://www.youtube.com/watch?v=26HCECjEiRw ; https://www.youtube.com/watch?v=dHqIjyWwaQc&list=PLQ7-idr7VIu5lXkUGUknU76Yt6qu6Y2ol&index=1 ; http://www.youtube.com/playlist?list=PLBI7iCgcr6vXhL950eYhl0lNVsMHTe45M |
+| **抖音 / TikTok 释源慧 (东华禅)** | TikTok @donghuachan.shiyuanhui | 短视频: “学会打断念头的持续性, 你才能拥有控制情绪的能力”, 附《心经》完整长视频 / 禅修答疑合集 as 私讯资料. | No independent praise / criticism found in search; the format is lead-generation (私讯【内观】领资料). Do not copy the funnel; copy the one-line hook if useful. Source: https://www.tiktok.com/@donghuachan.shiyuanhui/video/7624108735434132743?_r=1&_d=secCgYIASAHKAESPgo8InI1ITqpKsoEjZRJPxa19zPffJ6T9Zqb%2FiWF%2BiyPhsOn9tCK85u1XylD7YkmWvKKHSbNB1Uo5RweFjwuGgA%3D&_svg=1&checksum=5cc40b08586ed080ddb201f51e339e91c4c1784f5b00adf0abfa4a5095466359&item_author_type=2&link_reflow_popup_i |
+| **小红书 / 抄经小院 (年轻人抄经热)** | 小红书笔记 (via smzdm / aliyun field reports) | 抄经 = 静心 / 治愈 / 第三空间: “刚开始抄的时候手抖心慌, 主要是怕自己写错、写得难看, 抄着抄着就安静下来了.” 上海30多家抄经小院, 68–298元 / 2–3小时含茶水, 首次体验 0.1 / 9.9元. 寺庙抄经笔记单条 8万赞、1.85万收藏 (2026-01). 田馥甄 2026-08 发博 “以抄经静心代替举杯酒精”. | Praised: 安静、专注、成品有纪念意义, 适合i人 / 零基础. Criticised: “短期确实能得到安抚, 一旦回到现实的难题和困境, 还是免不了继续焦头烂额”; “付费抄经不适合自己…很难持续付费”; 部分机构把静心做成暴利商品, 疗愈师门槛低、后续付费课程多. Sources: https://post.smzdm.com/p/apqv2rex/ ; https://startup.aliyun.com/info/1070958.html |
+| **慧律法师 / 净空法师 / 延参法师** | Not separately verified in this research | — | **Gap:** These names are commonly cited in Chinese Buddhist teaching, but no specific 《心经》 lecture syllabus / video with a verifiable URL was returned in the searches for this mission. Do not cite them without checking a primary source first. See “Could not verify”. |
 
-**绝对不要讲的（已证伪或查无实据）：**
-- 六祖、永嘉、憨山、王阳明、曾国藩“因《心经》开悟”；苏轼、白居易、雍正、乔布斯、毛泽东“因《心经》得力／开窍”；范蠡、胡雪岩、郭台铭学佛；达里奥、乔布斯念《心经》；松下幸之助是佛教徒；陈峰学佛致海航成功；“康熙靠佛法治国”；“雍正因学佛把国家治理得更好”
-- “每四个德国家庭一本《道德经》”“UNESCO 2016年统计《道德经》销量超《圣经》”“德国最畅销书是《道德经》”“施罗德呼吁每家买一本”；“乔布斯每天禅定／开悟”；“禅堂师父说雍正功夫了得”；“日本抢注《伤寒论》专利、汉方占全球90%”“韩国申遗中医成功、申遗汉字、李时珍是韩国人”；“八千年文明”；“留其精华，去其糟粕”是毛泽东原话；青少年抑郁患病率15%—20%；《柳叶刀》2026年8月中国精神疾病1.9亿人
-- 23本逐本走马观花讲稿（已作废）；“时间轴／情绪轴”是夏晋宇书中术语；法月本与黄念祖本拼成一段当原文引用；“玄奘最自得《心经》翻译”当作定论；王德峰《心经》在喜马拉雅可听、共X集
+**How to use this section for Dec 1 prep (3 days):**
+- **备课看:** 星云《心经》五讲 (通俗) + 济群《心经的人生智慧》 (例子) + 圣严《心经》中的时空观 (结构). All three are text, fast to read.
+- **开场 / 结尾看:** YouTube 30分钟焦虑版 (tone + hook) — do not play it in full, steal its opening question: “你上一次真正平静是什么时候?”
+- **不要看:** 索达吉10讲全套 (太深, 备课时间不够) — 只看第01讲的玄奘故事 + 第05讲的罣碍 / 恐怖段落.
+- **不要学:** 抖音私讯领资料 / 付费抄经小院的销售话术.
 
-## 文件清单
+---
 
-- 主报告：`~/workspace/research_notes/xin-jing-jiang-gao-qing-bao-20261130/report.md`（本文件）
-- 分块来源：
-  - `notes/source-01-hao-ke-xiang-da-pian.md`——《好课像大片》夏晋宇
-  - `notes/source-02-wang-defeng.md`——王德峰《心经》讲读·序言
-  - `notes/source-03-ren-wu-an-li.md`——古今中外因《心经》得力的人物案例
-  - `notes/source-04-wen-mai-duan-ceng.md`——文脉断层大背景
-  - `notes/source-05-zhong-wai-dui-bi.md`——中外对比素材
-  - `notes/source-06-xue-fo-yu-shi-ye.md`——学佛与做事业不冲突（补充）
-  - `notes/source-07-kong-bu-shi-wu.md`——空不是无、放下不是放弃、五蕴心力管理（补充）
-  - `notes/source-08-xue-mi-hu-le.md`——学迷糊了 vs 学明白了（补充）
-- 搜集方法：8路并行检索（首批5路＋补充3路），约60次 browser.search（中文＋英文），只写搜索结果实际看到的内容，URL均照抄搜索结果返回的完整URL，未自行编造。讲稿正文不在本报告内，由主聊后续再做。
+## 7. Common pitfalls when teaching the Heart Sutra to beginners / leaders
+
+### 7.1 The seven pitfalls (each with a fix)
+
+| # | Pitfall | Why it hurts | Fix / line to say |
+|---|---|---|---|
+| 1 | **空 = 什么都没有 / 什么都无所谓** | Beginners slide into 空亡 / 虚无主义: “一切都无所谓”. 龙树八不正是为了对治极端. | Say twice: “空不是虚无, 是缘起 — 没有固定不变的本质, 但现象还在, 而且可以转化.” / “若正解空, 反而更积极, 因为一切可转、善法可修.” Sources: https://bodhi.lawtw.com/zhs/news/20251002162526165d58 ; https://sutramoments.com/zh-CN/blog/heart-sutra-guide |
+| 2 | **讲得太深太快 — 十八界、十二因缘、四谛、智得全讲** | 索达吉警告: 刚学佛的人听到 “眼耳鼻舌、色声香味都没有” 会想 “我明明有眼睛…佛教到底在说什么?” “很多人不仅无法从《心经》中获得利益, 反而会生起邪见.” 阿底峡的两个比丘听到法无我很害怕, 听到《心经》直接捂住耳朵. | Teach only 总纲 + 3–4句. Name the middle list in one line: “中间这一大段, 是把五蕴、感官、因缘、修行方法, 一样一样‘无’掉 — 意思是连方法也不要执著. 今天我们不逐句讲.” Source: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解03 |
+| 3 | **把《心经》讲成治病 / 消灾 / 改命 / 功德翻倍** | Misleading + legally / ethically risky. “常诵心经…不能等同于治病或者改变现实境遇的特殊功效…它不是药物, 也不能替代医疗, 如果身体或者心理出现疾病, 一定要正规就医, 不能只依靠诵读解决问题.” “不可以宣扬迷信, 不能宣称诵持可以消灾治病、改变命运这类超自然效果.” | Frame as 修心 / 安定心绪 / 理解义理, not as a cure. Add the SutraMoments disclaimer line: “若身心的不舒服持续影响生活, 也请找合格的医疗或心理专业聊聊.” Sources: https://chinaoffshore.com.cn/zsiwd/202611/2477192.html ; https://sutramoments.com/zh-CN/blog/heart-sutra-guide |
+| 4 | **说教 / 传教口吻 — “你们要信 / 要皈依 / 要发菩提心”** | Leaders came for leadership / healing, not conversion. 赵少宾's syllabus opens by breaking this: “与宗教无关 / 破除‘宗教’带来的误解”. 索达吉: “佛法并不是教条, 也不是强制性的…在于让人们知道某种功德、利益后自觉地接受.” | Open with: “今天不讲宗教, 不需要信佛. 我们把《心经》当作一本260字的心理学 / 领导力文本, 看它怎么讲焦虑、执著和恐惧.” Sources: https://www.consulting-china.cn/traning/76699.html ; https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解01 |
+| 5 | **放下 = 放弃 / 冷漠 / 不努力** | “心无挂碍不是冷漠无感, 而是不被烦恼束缚.” / “‘不执著’不等于‘不起心’. 你仍然可以表达立场、做出行动, 但那份行动是‘清楚’而不是‘被绑架’下的产物.” | Say: “放下不是放弃目标, 是放下‘非这样不可’的执著. 目标还在, 手松了, 反而做得更好.” Sources: https://sutramoments.com/zh-CN/blog/heart-sutra-guide ; https://fo.spiritual-oasis.net/zh/concepts/prajnaparamita-sutra |
+| 6 | **术语轰炸 — 般若、涅槃、空相、萨埵、阿耨多罗三藐三菩提, 不翻译** | 圣严's warning: “由于许多的讲经者不断谈著‘般若’、‘涅槃’、‘空相’之类的名相, 以致使得人们莫测其高深.” | Every term gets a one-line plain gloss on the slide the first time it appears. No term without an example. Source: https://mantra.ddm.org.tw/about.php?id=32 |
+| 7 | **没有体验, 只有讲 / 枯坐, 没有引导** | 索达吉修法: “没有窍诀地枯坐不叫禅修…在打坐过程中, 要么观佛像, 要么观菩提心等修法.” / “不要枯坐”. 商业抄经批评: “静修效果不好, 做不做感觉没分别 / 老师不专业, 体验感差”. | Every practice gets a clear focus (呼吸 / 身体紧 / 五蕴标签 / 描红字). Every practice is followed by 1 minute of sharing or a question, not silence. Sources: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解10 ; https://startup.aliyun.com/info/1070958.html |
+
+### 7.2 Language to avoid / language to use
+
+| Avoid | Use instead |
+|---|---|
+| “你们凡夫 / 众生 / 业障 / 轮回” (labels the audience as inferior) | “我们 / 现代人 / 领导者” |
+| “空就是没有, 所以别争了” | “空就是没有固定不变的本质, 所以可以变” |
+| “念了就能消灾 / 治病 / 转运” | “念 / 抄能帮你慢下来、看清执著; 身体 / 心理问题请看医生” |
+| “必须一次抄完 / 必须背下来 / 必须每天三遍” | “一次抄不完没关系, 下次净手静心后再继续” (UpToGo: “如果中途遇到急事被打断, 也不必挂碍, 将经本合上, 下次…再继续”) |
+| “半夜不能抄 / 在家不能抄 / 生理期不能抄 / 不吃素不能抄” | “佛典里找不到这些规定…在家就能抄, 不需要去寺院, 不需要皈依” (SutraMoments) |
+| “揭谛是神秘咒语, 有大能量” (as a sales claim) | “揭谛 = 去吧, 到彼岸去吧 — 是一个出发的邀请” |
+| 长篇版本争论 (略本 vs 广本, 谁是伪经) | 一句话带过: “我们用玄奘260字通行本, 其他版本大同小异, 不争论” |
+
+Sources for the 禁忌 corrections: https://sutramoments.com/zh-CN/blog/heart-sutra-guide ; https://uptogo.com.tw/%e6%96%87%e5%8c%96/%e5%ae%97%e6%95%99/%e5%bf%83%e7%b6%93%e8%a6%81%e7%94%a8%e4%bb%80%e9%ba%bc%e7%ad%86%e5%af%ab%ef%bc%9f/
+
+### 7.3 Healing, not preaching — three guardrails
+
+1. **Consent:** Every experiential segment is opt-in: 跟读 / 默读 / 只听; 抄 / 不抄; 分享 / 不分享. Say so aloud.
+2. **No diagnosis:** Do not label anyone's anxiety / depression, do not offer personal counselling in the room. If someone is distressed, acknowledge, normalise (“走神 / 难受是正常的”), and offer a private conversation after, plus a professional referral line.
+3. **No promise:** End with a practice, not a promise: “每天3分钟: 呼吸三次, 问自己 — 身体哪里紧? 想法贴了什么标签? 我怕失去什么?” The YouTube 30-episode series uses the same micro-practice framing: “每天3分钟, 养成佛系习惯”. Source: http://www.youtube.com/playlist?list=PLBI7iCgcr6vXhL950eYhl0lNVsMHTe45M
+
+---
+
+## 8. Copyable session designs
+
+### Design A — 90 minutes (RECOMMENDED for 2026-12-01, talk + short copying excerpt)
+
+| Time | Block | What happens | Materials |
+|---|---|---|---|
+| 0:00–0:05 | 入场 + 开场 | 低音乐, 讲师: “你上一次真正平静是什么时候?” 玄奘故事 2分钟 (取经途中读经转危为安). 说明规则: 不讲宗教, 不用信佛, 跟读/默读/只听都可以, 手机静音. | 音乐, 投影首页 |
+| 0:05–0:10 | 齐诵 / 聆听 | 播放慢速诵读 1遍 (3–4 min), 发经文单. 然后跟读总纲 1遍: “观自在菩萨, 行深般若波罗蜜多时, 照见五蕴皆空, 度一切苦厄.” | 经文单 (原文+拼音+白话), 音箱 |
+| 0:10–0:15 | 地图 | 一张图: 总纲 → 破执 (中间“无…”一段, 一句话带过) → 得益 → 出发 (揭谛). 空 ≠ 没有 (水喻 / 花喻). | 1张幻灯片 |
+| 0:15–0:30 | 第一句: 照见五蕴皆空 | 五蕴审计表 (色受想行识) + 早晨内心戏例子 + 被批评例子. 现场练习: 每人写下一个最近的焦虑, 拆成色/受/想/行/识 (2 min, 不分享). | 练习卡 / 经文单背面 |
+| 0:30–0:45 | 第二句: 色即是空 空即是色 | 硬币两面 + 业绩/头衔例子 + 通勤新闻例子. 曹育恺式提问: “你反应的是事本身, 还是你贴的相?” 小组2人讨论 3 min. | — |
+| 0:45–0:55 | 第三句: 心无挂碍 无有恐怖 + 远离颠倒梦想 | 济群例子: 财富怕惦记、地位怕嫉妒、新衣怕弄脏. 变色眼镜 + 灾难化剧本. 菩提萨埵一句话: 觉醒而勇猛、为他人承担的人. | 1张幻灯片 (五怖畏: 不活/死/恶名…) |
+| 0:55–1:00 | 3分钟呼吸 | 脚平放、肩放下、三次呼吸、身体扫描、给想法贴标签. “走神是正常的, 发现了, 回来就好.” | 计时器 |
+| 1:00–1:18 | 抄经 (描红 excerpt) | 只抄总纲 23字 + “色即是空, 空即是色” (或描红纸前两行). 低音乐, 讲师不讲话. 写错圈起来. 8分钟时轻声提醒不用赶. | 描红纸、0.5mm黑笔、信封 |
+| 1:18–1:25 | 分享 | 2人一组 3 min: “抄的时候, 你的心去哪了?” 邀请2–3人全场分享 (每人≤2 min), 不评判, 只倾听. | — |
+| 1:25–1:30 | 收束 | 一起慢读总纲 1遍. 简单回向 (plain language). 一句话带回家: “每天3分钟: 呼吸三次, 问 — 身体哪里紧? 想法贴了什么标签? 我怕失去什么?” 抄经装进信封带回家. | 信封 |
+
+**If copying is impossible (theatre rows, no tables):** Replace 1:00–1:18 with 15-minute pairs sharing + Q&A (prompt in §3.4). The talk still works.
+
+### Design B — 120 minutes (talk + full copying)
+
+Same as A, but: teaching 0:10–0:50 (tighter, one example per phrase, not two); breathing 0:50–0:55; **full 描红抄经 0:55–1:30 (35 min, paper 30–40 min sourced timing)**; sharing 1:30–1:50 (pairs + 3 volunteers + Q&A); close 1:50–2:00 (recitation + 回向 + takeaway). Announce at the start: “抄不完没关系, 带回家继续, 下次净手静心后再接续.”
+
+### Design C — Half-day (3 hours, only if the client asks for it — not recommended with 3 days' prep)
+
+09:00–09:30 静心导入 + 规则 (灵山式) → 09:30–10:30 讲座 (Design A teaching) → 10:30–10:45 茶歇 → 10:45–11:00 3分钟呼吸 + 观花 / 观呼吸练习 (赵少宾式 格物致知: 观花) → 11:00–11:40 抄经 (full) → 11:40–12:00 分享圈 + 圆桌汇谈 (工作情境中的正念、正行、正果) → 12:00 收束 + 回向. Add 素斋 only if the venue offers it; otherwise end at 12:00.
+
+### 3-day prep checklist (Dec 1 is Day 3 — work backwards)
+
+- **Day 1 (Nov 28):** Lock Design A or B. Write the 12-slide deck (title / 玄奘故事 / 地图 / 空≠没有 / 五蕴表 / 色空 / 挂碍 / 颠倒 / 菩提萨埵 / 呼吸 / 抄经说明 / 带回家). Print经文单 (原文+拼音+白话) + 描红纸 (SutraMoments PDF, A4). Buy 0.5mm black gel pens + envelopes (participants +10% spare). Download 1 slow chant + 1 instrumental track, test offline.
+- **Day 2 (Nov 29):** Rehearse aloud once, timed (especially the 5-min opening + 3-min breathing + closing line). Test in the actual room if possible: projection, wireless mic + spare, clicker, speaker volume from back row, warm lighting, table layout for copying. Prepare 3 planted Q&A answers (§3.4).
+- **Day 3 (Nov 30 / Dec 1 morning):** Room set-up per §5.4 (60 min before). Place经文单 + 描红纸 + 笔 + 信封 per seat before doors open. Final audio check. No new content.
+
+---
+
+## Could not verify / open questions
+
+- **Live platform data:** Douyin / Xiaohongshu / Bilibili follower counts, view counts, and “most praised / criticised” rankings were not live-verified; the platform section is based on search-index returns and published syllabi/texts. Do not quote a follower / view number without a fresh live check.
+- **慧律法师 / 净空法师 / 延参法师《心经》 lectures:** No specific syllabus or video with a verifiable URL was returned in the searches for this mission. They are commonly cited teachers, but no claim about their 《心经》 approach is made here.
+- **Venue-specific facts:** No specific conference room, hotel policy (incense / candles), or Dec 1 availability was checked — the venue section is a generic minimal set-up, not a booking.
+- **Prices:** 抄经小院 prices (68–298元, 2–3小时) and temple fees (0元 / 84元茶位 / 15元门票) are field-report prices at the time of those reports (2023–2026) and will have changed; they are included only to calibrate “copying is normally free / low-cost”, not as a quote.
+- **Medical claims:** No source in this research supports 《心经》 as a treatment for anxiety, insomnia or any illness. The report follows the sourced disclaimer: use it as 修心 / 静心, refer persistent distress to a qualified medical / psychological professional.
+- **Verification level:** All web sources were read via search / text fetch on 2026-11-27. No page was confirmed in the live research browser, and no temple / teacher was contacted.
+
+## Sources
+
+*Full URLs copied verbatim from search / fetch results, read 2026-11-27 unless noted.*
+
+- Corporate course — 曹育恺《心经与沟通智慧》: https://www.mingketang.com/nxk/02494.html
+- Leadership course — 赵少宾《领导力蜕变》: https://www.consulting-china.cn/traning/76699.html
+- Sutra guide / plain gloss / copying time & liturgy — SutraMoments《般若波罗蜜多心经全文260字｜白话解说、回向文与抄写教学》: https://sutramoments.com/zh-CN/blog/heart-sutra-guide
+- Plain reading — Waken《心经 · 全经白话》: https://waken.org/translations/han/prajna/xinjing/00_xu/
+- Plain gloss — NetEase《心经全文注音及释义》: https://m.163.com/dy/article/F1D7P19N0541A5E5.html
+- Lecture transcript — 俊泽《心经》讲座 (观照 vs 认知): https://weiswift.github.io/2026/05/13/liam/%E5%BF%83%E7%BB%8F/
+- 3-hour complete reading — YouTube: https://www.youtube.com/watch?v=dHqIjyWwaQc&list=PLQ7-idr7VIu5lXkUGUknU76Yt6qu6Y2ol&index=1
+- 30-min anxiety reading — YouTube《被焦虑压垮？260字〈心经〉帮你逃出精神牢笼》: https://www.youtube.com/watch?v=26HCECjEiRw
+- 30-episode series — YouTube playlist《30期读透心经》: http://www.youtube.com/playlist?list=PLBI7iCgcr6vXhL950eYhl0lNVsMHTe45M
+- 17-episode complete explanation — YouTube《心经完整解说》: https://www.youtube.com/watch?v=PRAiS325h68
+- 索达吉堪布《心经讲解01》: https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解01
+- 索达吉堪布《心经讲解03》 (观察根机 / 初学者生邪见): https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解03
+- 索达吉堪布《心经讲解05》 (菩提萨埵 / 罣碍 / 五怖畏): https://www.riyuebianzhao.com/初级/学经/心经/法师辅导-心经讲解/法师辅导-心经讲解05
+- 索达吉堪布《心经讲解10 — 修法》 (不要枯坐 / 陈设供品): https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解10
+- 索达吉 Bilibili series: https://www.bilibili.com/video/BV1WF5C6AEo5/
+- 索达吉 YouTube《心中的心经》: https://www.youtube.com/watch?v=n1erNAybLpI
+- 济群法师《心经的人生智慧 解脱自在的人生》: https://www.zatong.cn/Note/word/22317.doc
+- 圣严法师 / 法鼓山《心经》中的时空观: https://mantra.ddm.org.tw/about.php?id=32
+- 法鼓山 #今天读心经 Instagram: https://www.instagram.com/p/DPIUqXKDbmN/
+- 星云大师《心经》五讲 (listing): https://ireader.com.cn/index.php?ca=booksort.index&pca=Sns_Topic.comment&pid=92&cid=180&order=score&status=4&page=3
+- 星云大师 / 佛光山 / 西来寺 (白话生活化): https://www.gooduslife.com/sight-seeing/%e6%b4%9b%e6%9d%89%e7%9f%b6%e4%bd%9b%e5%85%89%e5%b1%b1%e8%a5%bf%e6%9d%a5%e5%af%ba/
+- 空 ≠ 没有 / 空亡 — 菩提道《从〈心经〉260字到〈涅槃〉佛性常住》: https://bodhi.lawtw.com/zhs/news/20251002162526165d58
+- 五蕴走查 / 日常例子 — 爱学经藏《般若经》: https://fo.spiritual-oasis.net/zh/concepts/prajnaparamita-sutra
+- 理性看待诵经功效 / 不能替代医疗: https://chinaoffshore.com.cn/zsiwd/202611/2477192.html
+- 灵隐寺抄经指南: https://www.greentourasia.com/article/lingyinsizaoke
+- 抄经8点位实测 / 抄完处理 — 什么值得买: https://post.smzdm.com/p/apqv2rex/
+- 抄完经书处理 / 回向: https://www.163.com/dy/article/G7O5KP3205521D1Y.html
+- 抄经笔 / 纸 / 错字 / 时间 — UpToGo《心经要用什麼筆寫？》: https://uptogo.com.tw/%e6%96%87%e5%8c%96/%e5%ae%97%e6%95%99/%e5%bf%83%e7%b6%93%e8%a6%81%e7%94%a8%e4%bb%80%e9%ba%bc%e7%ad%86%e5%af%ab%ef%bc%9f/
+- 灵山一日禅团建: https://3g.k.sohu.com/t/n954107588?serialId=9f84e76d247e668b4c4712b26b0718d6&showType=
+- 禅泉一日禅: https://www.ly.com/travels/1127698.html
+- Zen all-day sit schedule: https://boundlessinmotion.org/all-day-sit-zazenkai/
+- 讲座简约布置物料清单 — 会易君: https://www.huiyijun.com/pxjzhy/a203111.html
+- 会场布置方案类型 — Star-Meeting: https://www.star-meeting.cn/c2503.html
+- Dharma gathering space: https://realitypathing.com/how-to-create-a-welcoming-space-for-dharma-gatherings/
+- 抄经小院 / 年轻人疗愈经济 — 阿里云 Startup: https://startup.aliyun.com/info/1070958.html
+- 梵文心经 chant: https://www.youtube.com/watch?v=p3wE27JHj3g
+- 心经诵读 + 禅意音乐: https://www.youtube.com/shorts/gAvhjBlXVMM
+- 心经108遍: https://www.youtube.com/watch?v=tpIOw0goNlY
+- 心经说唱摇滚版 (existence only, not recommended): https://www.youtube.com/watch?v=JnaiHDU7dfo
+- TikTok 释源慧: https://www.tiktok.com/@donghuachan.shiyuanhui/video/7624108735434132743?_r=1&_d=secCgYIASAHKAESPgo8InI1ITqpKsoEjZRJPxa19zPffJ6T9Zqb%2FiWF%2BiyPhsOn9tCK85u1XylD7YkmWvKKHSbNB1Uo5RweFjwuGgA%3D&_svg=1&checksum=5cc40b08586ed080ddb201f51e339e91c4c1784f5b00adf0abfa4a5095466359&item_author_type=2&link_reflow_popup_i
+- Heart Sutra retreat instructions (FPMT / Lama Zopa, background only): https://shop.fpmt.org/edownload.asp?eid1=1775&eid2=22073D66EYKvM0x&file=0
+
+*Notes files: notes/source-cao-yukai.md, notes/source-sutramoments-lingyin.md, notes/source-teachers-pitfalls.md*
