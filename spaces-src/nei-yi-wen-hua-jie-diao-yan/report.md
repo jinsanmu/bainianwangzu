@@ -1,260 +1,365 @@
-# Year-round lingerie culture festival in small beauty salons in China — simple, light formats (from January 2027)
+# 内衣文化 / 轻塑形内衣调研报告（中国美业沙龙用）
 
-## Summary
+> 研究对象（委托方提供）：依姿轻塑形内衣（入门）、伊洛缇私定塑形（升级）
+> 研究日期：2026-12-09
+> 语言：中文。证据分级：**[现场核实]** = 研究浏览器当日打开并阅读原文；**[索引]** = 搜索引擎结果页文本，未在浏览器逐页打开；品牌方页面即使现场核实，仍属商业来源，不能当作独立医学证据。
+> 重要提示：本报告为公开资料整理，不是医疗诊断或治疗建议。出现单侧固定疼痛、硬块、皮肤凹陷/橘皮样改变、乳头溢液、持续红肿疼痛，请就医乳腺科/妇科，以医生面诊为准。
 
-**Answer in one paragraph:** A year-round festival that a small salon can actually run must be built from **one-to-one, walk-in, no-event** mechanics only: a free 5–15 minute fit-check, a 3 sqm display with a rotating monthly card, a bring-an-old-bra trade-in box, and a bring-a-friend / photo-share reward. Those four mechanics — all proven by named brands below — can be re-skinned every month for Spring Festival, Goddess Festival (8 Mar), Mother's Day (9 May 2027), 618, Qixi (8 Aug 2027), Double 11 and year-end, without the salon ever hosting a party, gala or class. The strongest single engine is **trade-in + fit-check together**: the old bra is the reason to come in, the measuring is the reason to try on, and the new size is the reason to buy.
+## Summary（结论先行）
 
-**Confidence:** Medium-high for the formats, trade-in mechanics and education content — they are documented on brand-primary pages (Victoria's Secret, Nordstrom, Harper Wilde, Soma, Subset). Medium for China-specific trade-in — only one verified Chinese case (Aimer, small scale) was found. Low for some Chinese sales figures — several Chinese-market sites found (notably cnlingeriehub.com) are inconsistent with each other and look AI-generated; those numbers are flagged, not relied on. All research is **index** (web search, 7 Dec 2026), not live-browser verified; no prices or live availability were checked in-store.
-
-**Constraint applied throughout:** No salon-run salons, no in-store evening parties or galas. The traditional Chinese beauty-salon 3.8 template found in research — an 18:30–21:00 evening gala with performances, awards, a lingerie show and on-the-spot deposits — is explicitly **excluded** as a model. It is cited only to show what to avoid.
+1. **内衣真正能做的事很窄，也很实在：遮盖、支撑保护、减少震荡与摩擦、穿着舒适不造成压迫与皮肤问题。** 它不能改变乳房体积、不能纠正先天副乳、不能阻止皮肤与韧带松弛导致的下垂、不能燃脂减重。凡是把“穿着时好看”等同于“身体被永久改造”的说法，都是品牌话术，不是医学事实。
+2. **“脂肪像西瓜进模具，久了就定型”——作为穿着时的比喻成立，作为永久定型机制不成立。** 塑身衣品牌自己也承认：脂肪是被暂时推移/压平，脱下后回弹；脂肪细胞不会“搬家定居”，腹部脂肪挤不进乳房；所谓“曲线记忆”没有强医学证据，多是姿势习惯改变。产后/术后在医生指导下的医疗级加压衣是另一回事，不能与日常塑形内衣混为一谈。
+3. **副乳要分两种。** 真副乳是先天乳腺始基退化不全（发生率约2%~6%），内衣纠正不了，靠彩超鉴别、必要时手术；腋下“赘肉/假性副乳”多是脂肪堆积与不合身内衣把肉挤向腋下造成的视觉问题，合身内衣只能让它“穿着时不那么明显”，消除靠减脂与运动，没有“收副乳=治副乳”的证据。
+4. **合身是唯一被多方反复证实的价值点。** 下围承担大部分支撑，罩杯只管容积；底围水平不爬、罩杯不空不溢、钢圈不压胸、鸡心贴合、肩带留一指，是可现场自检的标准。姐妹尺码（75B≈70C≈80A）只在杯容相近时调松紧，不能掩盖罩杯本身不合的问题。
+5. **“妈妈臀”“四瓣臀”不是医学诊断。** 前者主因是孕产后姿势、臀肌失用、体重与脂肪分布变化；后者在大众语境里多指内裤边缘把臀肉勒出的四瓣视觉痕。内裤能做到的是“不勒出痕、不卷边、不卡裆、穿着时线条平整”，做不到靠一条内裤练出或定型出臀肌。
+6. **合规红线非常明确，不要在沙龙现场踩线。** 抖音内衣类目合规梳理与《广告法》第17条、第28条、第9条对照：禁“丰胸、升杯、二次发育、矫正胸型、纠正下垂、永久定型、减肥燃脂、治疗副乳/乳腺增生/妇科炎症、医用级/械字号、99%抑菌、7A/10A当国标”等。安全说法只讲：承托、包覆、视觉显大/显小、穿着时线条更顺、透气不闷、脱下即恢复。
+7. **“30件便宜文胸不如1件好文胸”——作为字面算术，没有找到任何可信来源支持；作为“合身+耐穿+安全” 的消费逻辑，部分成立、部分不成立。** 便宜≠不合格，贵≠合身。抽检不合格集中在纤维含量、标识、色牢度，与价格没有一一对应关系；京东指南也明说“价格从低到高不代表效果强弱”。真正能算的账是：合身与否、洗后是否变形、能否提供检测报告与退换，而不是件数比价。
 
 ---
 
-## Findings
+## 1. 内衣文化：内衣真正要解决什么
 
-### 1. Simple, low-burden in-store formats (one-on-one try-on, 3 sqm display, fitting corners, measuring, trade-in)
+### 1.1 定义与功能边界
 
-The model that recurs across every brand is: **free, short, walk-in, measured over clothes, try-on only if the size changes.**
+- 内衣的两个古老而持续的原因是**遮盖和支撑保护**，同时防止胸部因过度震荡受到伤害。[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html
+- 中国语境下的痛点不是“不知道内衣”，而是“不知道怎么选”：2016年《中国女性内衣调研报告》显示，72%的女性认为没穿到舒适的内衣，88%不太清楚如何选择适合自己的内衣。[现场核实] 同上（2018年文章引用的2016年调查，数据已旧，只能说明观念问题长期存在，不能当2026年现状）。
+- 挑选的两个要素被反复强调：**材质和尺码**。化纤材质夏天可能让皮肤过敏、起疹子，纯棉更吸汗、更舒适；尺码要试穿，底围和罩杯不应互相弥补。[现场核实] 同上。
 
-| Format | How a brand runs it (no event) | Burden on a small store |
+### 1.2 合理期待 vs 不合理期待
+
+| 内衣能做的（穿着时） | 内衣做不到的（不要承诺） |
+|---|---|
+| 承托、减少晃动与肩颈负担；让外衣线条更顺 | 增大/缩小乳房体积、升杯、二次发育 |
+| 包覆腋下与背部赘肉，让视觉上更平整 | 纠正先天副乳、治疗副乳 |
+| 收腹、提臀、抚平断层（穿着时） | 燃脂、减重、永久定型、矫正体态/骨盆 |
+| 透气、吸湿、减少摩擦与闷热 | 治疗乳腺增生、妇科炎症、宫寒痛经 |
+| 提醒挺胸收腹（姿势提示） | 替代运动、替代医疗级术后加压 |
+
+---
+
+## 2. 日常内衣伤身：错穿、副乳、大小胸
+
+### 2.1 错穿的常见伤害（有来源的）
+
+- **过紧、罩杯过小、钢圈过紧**：可能影响血液循环与淋巴回流；乳头与内衣摩擦可能引起乳管问题；无锡市中医医院乳房病外科医生在采访中称“穿戴胸衣不合适会导致腋部淋巴回流，增加乳腺疾病的发病率”——此为医生个人接受采访的说法，不是流行病学定论，报告中不把它当作因果证据。[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html
+- **塑身内衣过紧**：南京市妇幼保健院门诊部主任阚延静称，紧身内裤使阴部分泌物聚积、湿闷无法散发，可刺激外阴引起外阴炎；衣物太紧磨破大腿皮肤可致皮炎与细菌繁殖，逆行感染可诱发阴道炎、盆腔炎、尿道感染；腹部脏器受压可影响功能。该院医疗美容科李俊主任称，靠“勒/挤”改变脂肪的做法“目前还没有科学依据”，腹部脂肪被压到腹腔仍存在，脱下即回原位；压迫乳房可致下部血液淤滞、肿胀疼痛，对青春期少女影响更大。建议塑身内衣一次穿着不要超过4小时，且不能天天穿。[索引] https://www.99.com.cn/baike/nv/335089.htm
+- **紧身内裤/裤**：99健康网汇总的妇科专家说法包括腹股沟摩擦色沉、影响血液循环、加剧痛经不适、肌肉代偿松弛、增加尿道炎风险；并建议选宽松、纯棉、吸汗的内裤。[索引] https://www.99.com.cn/baike/nv/366809.htm ——此为健康网站汇总，非临床指南，列为“合理但证据等级不高的建议”。
+- **没有证据的说法要划清**：目前没有证据表明穿文胸与乳腺癌有直接因果关系。[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html ——沙龙现场不要用“致癌”恐吓，也不要反向承诺“防癌”。
+
+### 2.2 副乳：先分真假，再谈内衣
+
+- **真副乳是先天的。** 胚胎期腋窝到腹股沟一线有6~8组乳腺始基，出生前只有胸前一对正常发育，其余退化；退化不全即成副乳，多见腋下，发生率2%~6%，有遗传倾向；有的有乳头乳晕，有的只有乳腺组织。会随月经、妊娠、哺乳明显变化甚至疼痛的，更可能是真副乳，鉴别靠彩超。**既然是先天的病，内衣自然不能起到实质性作用。**[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html
+- **假性副乳/腋下赘肉是后天的。** 肥胖或内衣穿戴不当造成：内衣尺寸不合、无肩带/半罩使胸部无法集中，长期在外胸/腋下造成局部脂肪堆积；过小的胸罩、钢圈与罩杯包覆不足，长时间挤压把乳房周边脂肪外推。[索引] https://www.360doc.cn/article/1484668_218830366.html ——该页为转载百科类内容，证据等级低，只能用来解释“假性”这个民间/行业概念，不能当作医学诊断标准。
+- **过紧压迫可致疼痛，但不是“长出副乳”的证明。** 山东大学齐鲁医院普外科徐建威：过紧衣物/文胸长期摩擦压迫副乳区域，可能引发无菌性炎症疼痛，需更换合身衣物，避免机械刺激；持续疼痛或肿块需到乳腺外科就诊。[索引] http://iask.fh21.com.cn/question/10090678.html
+- **沙龙可用说法（安全）**：“合身内衣能把腋下与侧比的肉包进来，穿着时看起来更平整；真副乳要先鉴别，内衣不治病；想让赘肉变少，靠运动与合理饮食。”[现场核实] 163文同段亦称“想除掉？运动+合理饮食呗。”
+
+### 2.3 小胸怎么“显大”，大胸怎么“减负”
+
+- **小胸显大是视觉与杯型问题，不是让胸变大。** 京东消费决策中心2026指南：小胸想显饱满，优先看1/2或3/4罩杯里的聚拢、小胸显大款；不要为显大选大罩杯，空杯反而不好看；想显大可以选聚拢/加厚款，但尺码一定要合身。[索引] https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1 ；沐霖指南亦称“穿太大的罩杯会空杯、移位、不服帖，反而不好看”。[索引] https://www.mulinlingerie.cn/cup-size-guide.html
+- **大胸减负靠结构，不是靠勒紧。** 中国医学科学院整形外科医院钱瑾：选宽肩带、全罩杯、承托力好的文胸，避免细肩带造成肩部压力过大或勒痕；运动时务必穿专业运动内衣，减少乳房晃动对库珀韧带（悬韧带）的牵拉损伤；夜间不适可考虑无钢圈、柔软的睡眠内衣提供适度支撑。[索引] https://www.bohe.cn/article/view/2nacv592yk0zblp.html
+- **下垂：支撑≠预防，手术才是医学上的纠正手段。** 北京协和医院乳腺外科主任孙强：女性胸部下垂一般要用手术治疗，切除下垂部分组织、将皮肤与韧带上拉；用乳罩把乳房托起来能减轻皮肤压力，但作用不大。下垂主因是皮肤与韧带松弛，诱因包括乳房肿块、减肥过度、怀孕、哺乳、绝经、假体取出等。[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html
+- 因此沙龙话术应为：“合身文胸能减轻穿着时的坠胀与肩颈负担、让外衣更平整；它不能保证你不下垂，更不能替代手术。” 京东健康科普称“合适的文胸可以提供良好支撑，减轻乳房负担，预防下垂”——这句话与协和专家的表述存在张力：前者是科普口径的“预防/减轻”，后者是外科口径的“不能防下垂”。报告采用更严格的后者作为底线，前者只作为“穿着体感”层面的说法。
+
+---
+
+## 3. 文胸合身科学：测量、支撑、姐妹尺码、复测
+
+### 3.1 怎么量（两数缺一不可）
+
+- **下胸围（底围）**：软尺贴着乳房下缘/肋骨水平绕一圈，贴住皮肤不勒肉，呼气末读数，重复2~3次取平均。量出73cm多数品牌取75，78cm取80，往上靠一档，具体看品牌尺码表。[索引] https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html
+- **上胸围**：软尺经过乳房最丰满点绕一圈；胸型偏下垂者，直立量一次、再上身前倾45°量一次，取平均更准。差值10cm左右≈A杯，每多2.5cm升一杯（B≈12.5cm，C≈15cm，D≈17.5cm，E≈20cm）。各品牌版型有出入，同C杯不同品牌可差半杯。[索引] 同上；https://www.mulinlingerie.cn/cup-size-guide.html
+- **公式**：完整尺码 = 下围数字 + 罩杯字母，如75B = 下围75cm、上下围差12.5cm。下围每5cm一码，罩杯每2.5cm一级。[索引] https://www.mulinlingerie.cn/cup-size-guide.html
+
+### 3.2 谁承担支撑
+
+- **底围承担大部分支撑，肩带只是微调。** 底围75的人图舒服买80C，穿着穿着整件往上跑，罩杯再大也压不住。[索引] https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html
+- **试穿三处**：①底围：扣好后后背一圈应水平，抬手、转身不往上爬，扣最外侧能塞进两根手指；②罩杯上缘：不空杯也不压出沟，钢圈压胸骨正中/腋下勒红印多半是罩杯小了；③肩带：留一根手指余量，不滑落也不陷进肩里；肩带调到最紧还往下掉，是底围松了，换底围比继续收肩带管用。[索引] 同上。
+- **鸡心（gore）**：鸡心位过紧是常见雷区之一，应贴合胸骨而不顶肉、不浮空。[现场核实] 163文列出的雷区包括鸡心位过紧、罩杯太小、罩杯过大。
+- **背扣用法**：新内衣弹性最好时扣最外侧一格，穿松了往里挪；三排扣可多穿三四个月；一件新的就得扣最里侧，说明从一开始就不合身。[索引] https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html
+- **运动要换运动内衣**：跑步、跳绳、跳操等晃动大的活动，普通文胸不够用；低/中/高强度对应三种支撑级别，包装或吊牌一般会标。[索引] 同上。
+
+### 3.3 姐妹尺码（sister size）
+
+- 规则：**下围小一码，罩杯大一码，杯容基本不变**；反之亦然。例：75B的姐妹码 = 70C = 80A；80C = 75D = 85B。[索引] https://www.mulinlingerie.cn/cup-size-guide.html
+- 用途：缺货替代、调整松紧、跨品牌找接近码、体重变化后下围变小但胸没变小。**但不要用姐妹码掩盖罩杯问题**：如果罩杯溢出、大部分空着、太浅/太高或钢圈形状不对，只换底围保持杯容，真正问题仍在。[索引] https://www.ubbra.com/zh-hans/sister-size-calculator/
+- 163文提醒：想买80B售货员说没了就换75C穿，是不对的；底围与罩杯不应互相作为弥补条件——这与姐妹码规则看似冲突，实则统一：姐妹码是“杯容不变的前提下微调底围松紧”的应急办法，不是“随便换个相近码就行”的借口。[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html
+
+### 3.4 多久复测、多久换
+
+- **复测时机（合理建议，无统一医学标准）**：体重明显变化、孕产/哺乳前后、感觉原来尺码开始勒/空/跑杯时，都应重新量。抖音直播话术亦建议按上胸围+下胸围两个数据分杯，不要只按体重/S/M/L拍。[现场核实] 有米报告 §7.3。
+- **更换周期没有统一答案，各来源说法不一**：
+  - 一件文胸一周穿3~4次、同时三四件轮换，6~12个月换一轮；只有一两件天天穿，3~4个月弹性就明显下降。[索引] https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html
+  - 中文健康网站常见说法：普通文胸3~6个月、运动文胸3~4个月、内裤3个月。[索引] https://www.sunwz.cn/4981.html ；99健康网亦称一般3~6个月。[索引] https://nv.99.com.cn/nyk/576849.htm
+  - 英文健康媒体引述专家：内衣裤每6~12个月更换，即使每天洗，面料微孔仍藏细菌真菌。[索引] https://www.onmanorama.com/lifestyle/health/2025/10/05/how-often-replace-innerwear-health-experts-advice.html
+  - **更可靠的判断是信号而非日历**：背扣扣到最里侧底围仍上跑、钢圈变形/戳出、罩杯起皱洗后回不去、肩带调最紧仍滑落、面料起球长斑有异味洗不掉——出现任一条就该换。[索引] https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html
+- **“80%女性穿错尺码”不要当事实引用。** 溯源：最常被引的是30人小样本研究（18~26岁、有胸痛主诉女性，80%穿错，其中70%偏小、10%偏大），以及Marks & Spencer内部试穿数据；另有缩乳转诊研究103人全部穿错，但那是高度选择人群。多个独立研究确实都发现“多数人穿错/不适”，但具体百分比因人群与判定标准而异，不能推广到全体女性。[索引] https://shopbrabar.com/blogs/lets-talk/80-percent-women-wrong-bra-size-statistic-fact-check ；https://www.researchgate.net/publication/10662303_An_investigation_of_the_suitability_of_bra_fit_in_women_referred_for_reduction_mammaplasty
+
+---
+
+## 4. 内裤与臀形：妈妈臀、四瓣臀、脂肪“模具”类比
+
+### 4.1 妈妈臀：不是内裤造成的
+
+- “妈妈臀/mom butt”**不是医学术语/诊断**，是社交媒体对产后臀部变扁、变大或下垂的统称。[索引] https://www.acibademhealthpoint.com/blog/mom-butt-after-pregnancy-causes-and-body-changes/ ；https://www.healthline.com/health/pregnancy/mom-butt
+- 主因（多因素叠加）：激素变化影响脂肪分布与结缔组织；孕期重心前移导致骨盆前倾/夹臀姿势，臀肌失用、萎缩；体重快速增减致皮肤弹性与肌肉张力变化；久坐与哺乳期脂肪动员（身体优先从髋臀动员脂肪供能，因人而异）。[索引] https://v3.miaaesthetics.com/conditions/mom-butt/ ；https://legionathletics.com/mom-butt/
+- 改善的可靠路径是**臀肌训练+姿势管理+循序渐进恢复**，不是换一条内裤。Healthline与Mia Aesthetics均指出运动可重建臀部力量与形态。[索引] 同上。
+- **沙龙可用说法**：“产后臀形变化很常见，多数与肌肉与姿势有关；合身高腰内裤穿着时能把腰腹与臀线收得更平整，但它练不出臀肌，也定不住脂肪。”
+
+### 4.2 四瓣臀：两种完全不同的东西，不要混淆
+
+| 说法 | 指什么 | 是否与内裤有关 |
 |---|---|---|
-| **Free bra fitting, 2 measurements** | **Victoria's Secret / PINK (US):** free, no appointment necessary; associate measures band (under bust) and bust (fullest part) with a soft tape, over the customer's shirt, on the sales floor; a fitting room is available on request for privacy; optional try-on only if the measurement suggests a new size. | Tape measure + 5 min + a curtain / fitting room. No booking system needed. |
-| **Certified fitter, 30-min appointment (walk-ins welcome)** | **Nordstrom (US):** book online or walk in, wearing your favourite bra; a certified fitter analyses how that bra fits, takes measurements, curates a selection. Fittings are "free, simple and take 30 minutes or less". | Heavier version — for a salon, cut to 15 min and walk-in only. |
-| **Dedicated fitting corner inside the lingerie section** | **Marks & Spencer, Singapore:** a dedicated Lingerie Fitting Room "nestled within the lingerie section", professionally trained fitters, 15 minutes (up to 30). Sizes 30–46, cups A–H. Available at Wheelock Place flagship and selected outlets (Paragon, Plaza Singapura, VivoCity, Parkway Parade, Raffles City). | This is the direct precedent for a **3 sqm corner**: a marked area inside the existing display, not a separate room. |
-| **In-store 3D body-scan / CRM link** | **NEIWAI (内外), China:** ~80 stores linked to online via a membership system, with in-store 3D body-scan rooms feeding offline data to online CRM and WeChat Mini-Program shopping. | **Not** recommended for a small salon — capital-heavy. Listed to show the high end; the salon version is a tape measure + a paper/WeChat size card. |
-| **One-size / wireless bra to remove fitting friction** | **Ubras, China:** introduced the one-size wireless bra in 2018; it "removed fitting friction", doubled as underwear and sportswear. One-size bra sales passed RMB 100m at 618 and RMB 300m at Double 11 2020, making Ubras Tmall's #1 lingerie brand then. | For a salon with no fitter, stocking a one-size / free-size wireless style as the try-on hero removes size anxiety. |
-| **Trade-in box on the counter** | See §2 — **Soma, Aerie, Intimissimi, LaBome:** customer brings old bra(s) to the counter, staff put them in a bag/box, customer gets a voucher. No event, no stage. | A labelled box + a voucher pad. The lightest format in this report. |
+| **大众语境“四瓣臀”** | 普通三角裤/平口裤的边缘在紧身裤、瑜伽裤下把臀肉勒出四瓣的视觉痕 | **有关，但只是穿着时的勒痕**。丁字裤因避开臀面覆盖可消除外露痕迹；全包覆内裤有时会压扁臀线。[索引] https://uptogo.com.tw/%e6%99%82%e5%b0%9a/%e6%9c%8d%e9%a3%be%e6%99%82%e5%b0%9a/%e7%82%ba%e4%bb%80%e9%ba%bc%e5%a5%b3%e7%94%9f%e5%96%9c%e6%ad%a1%e7%a9%bf%e4%b8%81%e5%ad%97%e8%a4%b2%ef%bc%9f/ ；抖音评论区亦有原话“瑜伽裤要配无痕内裤吧？那勒成四瓣你敢穿？”[现场核实] https://youcloud.com/report/s/R1s2qGx/ |
+| **医学“双臀纹/double butt crease”** | 臀下皱襞上方多出一条横纹，臀显得更扁/垂 | 主因遗传、老化、体重波动、抽脂不当；纠正需手术，非内裤造成也非内裤能治。[索引] https://www.agulloplasticsurgery.com/blog/understanding-double-butt-crease-deformity-causes-concerns-and-solutions/ |
 
-**How to run the 3 sqm display in a salon, distilled from the above:**
-1. One rail / table + one mirror + one curtain or screen = the "fitting corner".
-2. One hero style per month (e.g. wireless in March, breathable mesh in June, thermal in December) — 3–5 sizes only, plus a one-size option.
-3. One A5 display card per month (see §3 for the card content — 5 fit checks, wash, replace).
-4. One tape measure, one size card the customer takes home (name, band, cup, date — "re-measure in 12 months / after ±5 kg").
-5. No appointment book required; a WeChat message "come for a free fit-check today" is enough.
+- **内裤真正能影响臀形的部分**：腰头是否卷边、腿口是否勒肉、底裆是否卡裆、面料是否有足够回弹把臀部“托住而非压扁”。紧身、弹性差、尺码偏小的内裤会把脂肪向上下挤出，造成断层与勒痕；合身、无痕、宽边、高腰的款式穿着时线条更顺。**但这都是穿着时的物理分配，不是脂肪位置的永久改变。**
+- 同理，背部文胸线褶皱：成因是皮下脂肪+皮肤松弛，过紧底围会使其更明显；合身底围可减淡轮廓，不能消除脂肪。[索引] https://clinicaalegre.pt/en/problemas/gordura-nas-costas-e-na-zona-do-sutia
 
-Sources:
-- Victoria's Secret free fitting: https://stores.victoriassecret.com/ and https://stores.victoriassecret.com/us/ca/sacramento/bra-fitting-1643.html
-- Nordstrom: https://www.nordstrom.com/browse/services/bra-fitting-services-and-guide
-- M&S Singapore fitting room: https://sgmagazine.com/lifestyle/wear-it-right-with-a-bra-fitting-service-at-marks-spencers-new-lingerie-fitting-room/
-- NEIWAI stores / 3D scan (via Totem): https://www.talktototem.com/insights/reports/neiwai-vs-ubras
-- Ubras one-size / Double 11 2020: https://beta.campaignasia.com/article/7-luxury-sectors-chinese-consumers-love-post-covid/468314
+### 4.3 西瓜/模具类比：逐句核查
 
-### 2. Old underwear recycling and trade-in programmes (China and worldwide)
+品牌常用比喻：“脂肪像西瓜，放进方形模具就长成方形；脂肪会跟着被固定的形状走。”
 
-**The pattern is the same everywhere:** bring old item(s) → staff collect in a bag/box → customer gets a small voucher/credit → old items are either (a) donated if wearable, or (b) broken down into insulation, rags, yarn or furniture filling if not. Worn underwear is almost never resold as underwear; only **new/gently-used bras** are donated for re-wear.
+**核查结论：比喻的前半句（穿着时）成立，后半句（脱下后永久）不成立。**
 
-| Programme | Who / where | How it works | What the customer gets | What happens to old items | Reported results |
-|---|---|---|---|---|---|
-| **Recycle, Bra** | **Harper Wilde, US** (brand) | Buy a Recycling Kit online; put up to 6 bras + 12 pairs of underwear in the bag; request a pre-paid label with order number + email; drop at USPS. Any brand, any style. Non-customers pay their own shipping; customers get a free label. | 100 rewards points per kit = **$10 off** a future purchase. | Broken down by partners: some become textiles for new clothes, others rugs, cleaning textiles, building insulation. | **Over 120,000 bras recycled to date** (brand's own current page; older press said 30,000 — use the 120k figure). |
-| **Second Life by Parade** | **Parade + TerraCycle, US** (brand + recycler) | Request a free shipping kit on the website (biodegradable bag + pre-paid label); send freshly washed underwear, as many pairs as fit. Any brand. | **20% Parade credit** on anything. | Turned into furniture, bedding and insulation. | Launched as part of a carbon-positive-by-2025 commitment; Parade was first underwear company in the Science Based Targets initiative. |
-| **World's first underwear recycling programme** | **Subset (formerly Knickey), US** (brand, via Texaid / SuperCircle / Trashie) | Buy a Trashie Take Back Bag, fill with clean clothing in any condition, scan QR, ship free. | **20% off** next order (earlier version: $15 off / a free pair of cotton panties in the next order). | Upcycled as secondary textiles — insulation, mattress batting, rags. | **Nearly 2 million items recycled** since 2018; earlier count was "more than 100,000 items". |
-| **Bra trade-in → insulation** | **Intimissimi, Italy (2010) + UK (2013)** (brand) | 2010: bring any old bra into a store during a 6-week campaign. 2013 UK: with recycling firm I:CO, selected stores to 31 July, accept bras, briefs and tops from any brand. | 2010: **€3 towards a new bra**. 2013 UK: voucher usable for 6 months. 2025 Italy (Humana): €5 voucher for 5 used items (excluding bras/panties), min. spend €50. | Fibres from bra padding turned into **insulation and soundproof panels** for construction; I:CO also used textiles for cushioning, filling, soft toys, insoles, bags. | **30–40% of all sales involved the bra-recycling bonus** in the weeks after the 18 Oct 2010 launch — the strongest conversion figure found for any trade-in. |
-| **Bra Donation** | **Soma, US** (retailer, since 2010) | Bring new or gently-used bras to any Soma boutique; no appointment. | **Up to $10 off per month** (two $5 coupons). | Wearable bras donated via **I Support the Girls** to women experiencing homelessness, domestic violence, breast cancer; unwearable bras recycled via **The Bra Recyclers**. | **Over 2 million bras collected in 13+ years** (Soma's own page; another report says 1.5m since 2010 — use "over 2 million" from Soma). |
-| **Bra donation / trade-in** | **Aerie, US** (retailer) | Bring gently-used bras, bralettes, sports bras to any Aerie store. Partner reported as I Support the Girls (also reported as Free the Girls in other sources — partner has changed over time). | **$5 off** next bra purchase; another current listing says **15% off** next Aerie bra. In Aug 2026 a "BRA Trade in event" offered: bring any brand, buy a new one for **$20**. | Distributed to women and girls in need. | Aerie gave I Support the Girls a $50,000 grant in 2023 for a distribution vehicle. |
-| **The Bra Recyclers** | **The Bra Recyclers, US/Canada/Puerto Rico** (social enterprise, since 2008) | Wash bras → fill out online form → box them → drop at one of hundreds of drop-off locations or mail them (customer pays postage). Accepts new, gently-used and worn bras, sports bras; new panties/boxers/briefs. | Discount code from partner retailers (e.g. 20% off at Frances Boutique) after delivery is confirmed. | Sorted: wearable bras donated to 100+ nonprofits; unwearable bras dismantled/recycled. Also runs a Bra Recycling Ambassador programme (locations host bra drives). | **Over 4 million bras donated to 130+ nonprofits** (some sources say 100+ nonprofits / 140 shelters). |
-| **I Support the Girls** | **I Support the Girls, US + 7 countries** (charity) | Drop-off boxes / local affiliates; collects new and gently-used bras, new underwear with tags, menstrual products, toiletries. | None — pure donation. | Distributed to women/girls experiencing homelessness via local partners. | Note: Green Matters (updated 2023) reported the charity was **on sabbatical as of Oct 2023** — verify current status before naming it as a China partner. |
-| **Old Underwear Recycling Activity** | **LaBome (拉波米), Taiwan** (brand, via Facebook, Aug 2026) | Bring **2 women's undergarments, any brand, clean**, to the store. | Branded eco-shopping bag + **coupon up to $300 off** (currency not stated in the post summary — almost certainly TWD). | Collected in large bags in-store (photo in post). | **100+ people, 400+ items collected**; event extended after positive reviews. |
-| **以旧换新 (trade-in) environmental plan** | **Aimer / 爱慕股份, China** (brand, listed company) | Reported in Aimer's **2024 Sustainability Report**: "以旧换新" (trade-in for new) environmental plan, forming an "environment – discount – re-sharing" loop through an old-clothing circular-economy chain. No in-store mechanics are described in the report excerpt. | Discount / benefit (amount not stated in the report). | Donated via the old-clothing circular chain — 2,833 items donated in total. | **294 people took part in 2024; 2,833 idle garments donated.** Small scale — this is a pilot, not a national programme. It is the only verified mainland-China lingerie trade-in found. |
+- **支持“穿着时成立”的来源（包括品牌自己）**：
+  - 赫本塑身衣（品牌方）：塑身衣原理如同给身体加上一个“模具”，利用外力将松散脂肪强行排列紧密、推移至不同位置，穿着时线条瞬间紧致；软组织具有流动性与弹性。[现场核实] https://www.heben.com.tw/tw/recommendation/3893
+  - 同页又明确：回弹是必然，脂肪细胞数量与大小未改变，一旦脱下、解除约束，被挤压的软组织就像“被压扁的海绵放开”一样恢复原本蓬松度与分布，体重/腰围通常无差异。[现场核实] 同上。
+  - 163文引武汉纺织大学钟安华：塑形内衣主要是物理定型，重要场合收腹提臀都是暂时性的，脱掉恢复原样。[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html
+- **反对“永久移位”的来源**：
+  - 脂肪细胞可以缩小，不能移位；脂肪组织与器官肌肉相连，不可能在体内移动；“脂肪移位感”源于体重、代谢与年龄变化。[索引] https://woman.thenest.com/does-fat-shift-before-you-lose-it.html
+  - 赫本同页：脂肪位移是暂时且可逆的，脂肪细胞不会因穿塑身衣就“搬家”定居；腹腔与胸腔被横膈膜隔开，乳房有下皱襞结构，腹部脂肪无法真正被挤进乳房；若能轻易把肚子脂肪永久推到胸部，抽脂手术便无存在必要。[现场核实] https://www.heben.com.tw/tw/recommendation/3893
+  - 塑身衣不能永久重塑身体：压缩与再分布只在穿着时存在，脱下后自然形状恢复；不减脂、不增肌、不缩骨、不永久移动器官。[索引] https://beyoungaholic.com/can-shapewear-reshape-your-body-permanently/
+- **品牌方自己也留的“例外口子”，要标注为品牌宣称而非证据**：
+  - 赫本称长期规律穿+正确拨肉手法，对产后或抽脂术后“确实有帮助”，持续加压能协助皮肤回缩、帮助游离脂肪定位、减缓回弹；1~3个月围度可下降1~2cm、需“改吋”为证；还称结合行为管理与压力衣干预12周可比对照组多减约1.3kg。[现场核实] 同上——这些说法没有在该页给出可核查的对照研究出处，不能当作独立证据引用。术后加压衣的使用必须遵医嘱，与日常塑形是两类产品。
+  - 另一品牌文章引用的邱正宏“接触性抑制”原理（持续加压阻碍脂肪继续生长）同样没有高质量人体研究支撑，列为个人/品牌说法。[索引] https://uptogo.com.tw/%e6%99%82%e5%b0%9a/%e6%9c%8d%e9%a3%be%e6%99%82%e5%b0%9a/%e5%85%a7%e8%a1%a3%e8%a4%b2-%e7%9d%a1%e8%a1%a3-%e8%a5%aa%e5%ad%90/%e5%85%a7%e8%a1%a3/%e7%9c%8b%e7%b7%8a%e8%ba%ab%e8%a1%a3%e6%9c%83%e7%98%a6%e5%97%8e%ef%bc%9f/
+- **沙龙可用比喻（安全版）**：“塑形内衣像给身体临时套了个模具——穿着时脂肪被抚平、推移到版型设计的位置，线条立刻顺了；脱下后模具拿走，脂肪回到原来的分布。模具能帮你‘穿出’曲线，不能帮你‘长出’曲线。”
 
-**What this means for a small salon in China:**
-- The salon does **not** need a recycling partner on day one. The lightest workable version is the **Soma/Aerie model**: a labelled collection box, a simple voucher (e.g. ¥20–¥50 off a new bra, or a free pair of panties with a bra), and a monthly clear-out where the brand (not the salon) collects the box. Hygiene rule to print on the box: **clean, washed items only; underwear is not re-sold, it is donated if wearable or broken down if not**.
-- Do **not** promise "recycling into new underwear" — no programme found does that for worn underwear. Promise donation + material recovery (insulation/rags), as Harper Wilde / Intimissimi do.
-- The Intimissimi 30–40% figure is the best evidence that trade-in drives purchase, not just footfall — but it is from a 2010 six-week campaign, not a permanent programme.
+---
 
-Sources:
-- Harper Wilde: https://harperwilde.com/pages/recycle and https://harperwilde.gorgias.help/en-US/how-do-i-recycle-my-bras-andor-underwear-355017
-- Parade/TerraCycle: https://www.terracycle.com/en-US/about-terracycle/news/74938
-- Subset: https://wearsubset.com/pages/recycle?sv1=affiliate&sv_campaign_id=1203224&sscid=86665_1795694446_cbf0433c031ce5cdef78f2f3fd01382a&awc=86665_1795694446_cbf0433c031ce5cdef78f2f3fd01382a
-- Intimissimi 2010: https://www.italymagazine.com/featured-story/italian-lingerie-goes-green ; 2013 I:CO: https://www.drapersonline.com/companies/multiples-and-etailers/intimissimi-launches-underwear-recycling-scheme
-- Soma: https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma
-- Aerie/Soma roundup: https://www.tmj4.com/how-to-recycle-or-donate-your-gently-used-bras
-- Bra Recyclers / I Support the Girls: https://www.greenmatters.com/p/donate-bras and https://www.gilbertaz.gov/Home/Components/News/News/6244/352?npage=3
-- LaBome: https://www.facebook.com/labomebra/posts/pfbid031HNYoxH2sBE2oniv8ENt4UhcQKWniHy8oR2JsoSFbfQHjYntdq4HTeWDBf9ZSB7il
-- Aimer 2024 Sustainability Report (PDF): http://static.cninfo.com.cn/finalpage/2025-04-25/1223280216.PDF
+## 5. 塑形内衣品牌：国内外说法、脂肪管理宣称与监管/批评
 
-### 3. Lingerie culture education one-on-one / on a display card (not a class)
+### 5.1 品牌怎么讲“脂肪管理”
 
-Everything below can be printed on **one A5 card** and taught in the 5 minutes of a fit-check. No class, no lecture, no stage.
-
-**A. How to wear a bra correctly — the 4-step "scoop" method (Chinese fitting teaching)**
-Chinese sources teach the same sequence as Western fitters, with the distinctive terms **拨胸 / 拨拢归位** (scoop the breast tissue into the cup and settle it in place):
-1. **倾一倾 (Lean):** lean forward ~45°, let the breasts fall into the cups, fasten the band on the **loosest hook** (bands stretch; tighter hooks are for later).
-2. **拨一拨 (Scoop):** with the opposite hand, sweep tissue from the back / underarm into the cup — "from the back to the armpit, push the fat into the cup".
-3. **调一调 (Adjust):** adjust straps **last** (straps steady the cups; the band does most of the lifting — about 80–90% of support, per fitter guides), centre the nipple in the cup.
-4. **查一查 (Check):** swing arms / move around; the breast should stay put, the centre piece (鸡心 / gore) should lie flat on the sternum, the band level all round, not riding up at the back.
-Western version of the same steps (ShopScoopStudio, a fitter's guide): loosen straps first → loosest hook → lean forward → scoop each breast from the side/underneath → stand, check centre flat and underwire sitting on the ribcage, not on breast tissue → adjust straps last. Mirror check: band level, **two fingers** fit under the back band, no spillage, no gaping, straps stay up without digging.
-
-**B. Bra / underwear pattern and fit — what "fits" looks like (card checklist)**
-- Band: firm, level, two-finger test; if it rides up, the band is too big (or straps too tight).
-- Cup: fully contains the breast, no "quad-boob" spillage over the top/sides, no wrinkling/gaping (cup too big), underwire encircles the breast on the ribcage.
-- Centre gore: flat against the chest (for wired bras); floating = cups too small or band too large.
-- Straps: one finger fits under a strap; digging = band is not doing its job; slipping = band stretched.
-- Sister sizing: 34D and 36C hold the same cup volume with different band tightness — useful when a customer is between sizes.
-- **>80% of women wear the wrong bra size** (Dillard's / National Breast Cancer Foundation Bra Fit Guide) — the standard opening line for a fit-check. Treat as a widely quoted industry figure, not a measured fact.
-
-**C. Why body shape changes / fat shifts with age and wrong fit**
-- **Weight change:** "When a woman gains or loses 10 pounds or more, it's time to be fitted for a new bra" (NBCC/Dillard's guide); weight "shifts" also change size without a scale change.
-- **Annual re-fit:** an annual fitting is recommended because the body changes over a year (same guide).
-- **Age / life stage:** pregnancy, breastfeeding, menopause and ageing change breast tissue, elasticity and under-bust measurement — the reason brands teach re-measuring, not just re-buying the same size.
-- **Wrong fit → visible "shift":** Chinese fitting material explains that a too-small cup / too-loose band lets tissue sit under the arm, at the back or below the cup, and that a correctly fitted, scooped bra holds tissue in the cup. **Caution — state this carefully:** the idea that fat can be permanently "moved back" or "repositioned" by a bra (脂肪游移 / 归位) is **brand and fitting lore, not a medical claim** verified in the sources found. The defensible card wording is: "a wrong size lets tissue spill where it is not supported; the right size + scooping keeps it in the cup while you wear it". Do not print a promise of permanent body reshaping.
-- Structure vocabulary for the card (from Chinese lingerie knowledge material): hook-and-eye (勾扣, 3 positions), underwire (钢圈, supports and shapes), lower band / under-bust (下捆, fixes position), side wing (后比, should sit level below the shoulder blade), centre (鸡心).
-
-**D. Washing and care (card, 5 lines)**
-- Wash every **2–3 wears**; hand wash when possible, otherwise a lingerie bag on a cold delicate cycle, mild detergent, **no bleach**, hook fasteners closed before washing.
-- **Never tumble dry** — heat is "the single most damaging thing" for elastic (Conturve); air-dry flat or hang gently, reshape cups while damp.
-- Rotate **3–5 bras**; do not wear the same bra two days running — elastic needs a day to recover.
-- Store cup-inside-cup, nested, not folded inside-out, not crushed under heavy clothing.
-
-**E. When to replace (card, 5 signs)**
-- Replace every **6–12 months** with regular wear (daily-wear bras 6–9 months; sports bras 6 months or sooner; occasion bras 9–12+ months). Adore Me and Rose & Thorne agree on 6–12 months; Woman & Home's experts say ~1 year if hand-washed and never tumble-dried, up to 18 months for rarely-worn styles.
-- Replace immediately, regardless of age, if: band is loose even on the **tightest hook** / rides up; straps slip even at the shortest setting; cups wrinkle, gape or spill; underwire warps or pokes; fabric thins, pills or feels scratchy.
-- A quick test for the card: fasten on the loosest hook — if you can pull the band more than ~5 cm from your back, the elastic has gone.
-
-Sources:
-- How to wear: https://www.shopscoopstudio.com/blogs/real-talk/how-to-wear-a-bra ; Chinese 4 steps: http://health.ce.cn/news/201707/04/t20170704_5395992.shtml ; structure + scoop: https://www.360doc.cn/article/4153217_583898300.html
-- Fit guide (PDF): https://www.nationalbreastcancer.org/wp-content/uploads/Bra-Fit-Guide.pdf
-- Replace/care: https://www.adoreme.com/how-often-to-replace-bras ; https://conturve.com/blogs/news/how-to-care-for-your-bras-washing-drying-storage ; https://www.womanandhome.com/fashion/how-often-should-you-change-your-bra/
-
-### 4. Customer-as-ambassador / customer spokesperson programmes
-
-Two distinct models exist. **Model A (mass, low-cost)** fits a salon network; **Model B (celebrity/role-model)** does not, but its mechanics can be copied at small scale.
-
-**Model A — mass customer ambassadors (the model to copy)**
-- **Lively (US lingerie):** customers apply to be an "evangelist"/ambassador. Grew from **1,000 people in 2017 to over 100,000**. Ambassadors get: **early access to new products, freebies for referring new customers, invites to events**. In exchange they give feedback (DMs, emails, polls) that decided real product choices — e.g. the five colours of the Go Nude collection and an inclusive sizing option — and they are **featured in marketing materials**. No exact posting quota, but any post must be disclosed as an ad. Founder: "the ambassador program is a two-way street". Glossy notes it is cheaper than paying influencers. Ambassadors also led panel discussions at store events.
-- **The Little Bra Company — "A-Team" (US):** "No minimum following required. Micro-creators and first-timers are welcome." Perks: free products + early access, personalised discount code, affiliate commission, community giveaways, chance to be featured on website/emails/social. Members share styles they genuinely wear.
-- **Feelingirl (US shapewear):** three tiers on one page: (1) **Give $20, Get $30** referral — share a link, friend gets $20 off, you get $30 off; (2) **Brand Ambassador** — plus-size or influencer with 10k+ followers, discount code, commission, a free garment, send high-quality photos/videos, content may be reposted or used in an ad; (3) affiliate 10–15% commission. Also: "Show off your Feelingirl — email us a photo of you wearing [it] and you may be featured on our Instagram and website."
-- **Savage X Fenty (US):** in June 2020 Rihanna picked **fans** (not only celebrities) as ambassadors for the summer collection via a casting search — four chosen (Brenda Senyana, Kortney Russell, Gerlind Anagho, Sariena Luy). Note: source is a secondary legal-blog summary; treat the casting as confirmed, the details as secondary.
-
-**Model B — role models / real-women campaigns (copy the mechanic, not the celebrity)**
-- **Aerie #AerieREAL (US, since 2014):** first major brand to use **unretouched photos of real people** of different sizes, shapes and abilities; customers are encouraged to share their own photos/stories with **#AerieREAL** (reported: $1 donated to the National Eating Disorders Association per post — secondary source, verify before repeating). **#AerieREAL Role Models** (from 2016, Iskra Lawrence first): real conversations about body confidence in stores, unretouched images/videos in stores, online and social. 2019 expansion added Busy Philipps, Samira Wiley, Jameela Jamil, Brenna Huckaby, Molly Burke; 2021 **#AerieREAL Voices** added Aly Raisman, Antonia Gentry, Kelsea Ballerini, the NaeNae Twins, the Rollettes wheelchair dance team.
-- **NEIWAI 内外 — "No Body Is Nobody" / 没有一种身材是微不足道的 (China, 2020, repeated 2021/2022):** a 14-minute mini-documentary + photo series for International Women's Day, directed by photographer Luo Yang, featuring **six real NEIWAI wearers recruited from social media** who had shared their stories with the brand — nicknamed "Muffin Top", "Scars", "Big Boobs with No Brains", "Mom", "The Aged" (58-year-old "Sister Ma": "I've loved this body for 58 years, and still do"), "Flat boobs" (Naiping: "less is more"). Results: **262,000 views on Weibo, ~100,000 WeChat reads in the first 48 hours** (2020); the 2021 hashtag peaked at **16.5 million views** (RADII) / 6.93 million views ahead of 8 Mar (Dao Insights — figures differ by source/date, both are reported). NEIWAI's earlier community work: #myinsideandoutside (2018), "I am _____, I'm also myself" (2019), and a women's forum "HVF 她说" (Her Voice Forum) since 2012. This is the closest Chinese precedent for a **customer-story ambassador** programme — and it was built from social-media recruitment, not from a casting agency.
-- **Victoria's Secret rebrand (2021):** replaced Angels with spokeswomen including Priyanka Chopra, Megan Rapinoe, Eileen Gu (谷爱凌), Paloma Elsesser, Valentina Sampaio — celebrity spokeswomen to "create revolutionary product collections, compelling content, new associate programs". Not a customer programme; listed only to show the term "spokesperson" in lingerie now means a values representative, not a model.
-
-**Salon-scale translation (what to actually do):**
-1. **"Wear it, show it" wall (3 sqm):** one photo frame / card on the display: a real customer (with written consent, clothed, bra shown on a hanger or over a top — never a fitting-room photo) + one sentence in her words ("I wore the wrong size for 10 years") + her size before/after. Rotate monthly. This is NEIWAI/Aerie at salon scale.
-2. **Ambassador = 10 customers per salon:** invite the 10 happiest fit-check customers; give them early access to the monthly hero style + a personal code (e.g. their name + 10% for a friend); they bring a friend for a free fit-check (see §6). No posting quota; ask only for one photo/story a month, with consent, and disclose it as a brand post.
-3. **Reward in product, not cash:** early access + free panties / a free bra after 3 successful referrals (Lively model), not a salary.
-
-Sources:
-- Lively: https://staging.glossy.co/fashion/how-livelys-100000-member-customer-ambassador-program-has-fueled-its-growth/
-- Little Bra Company: https://www.thelittlebracompany.com/pages/ambassador-program
-- Feelingirl: https://feelingirl.com/pages/11
-- Aerie Role Models 2019: https://investors.ae.com/press-releases/news-details/2019/Aerie-Continues-to-Accelerate-Growth-Expands-AerieREAL-Role-Model-Family/default.aspx ; Voices 2021: https://investors.ae.com/press-releases/news-details/2021/Aerie-Unveils-AerieREAL-Voices-Campaign-With-Aly-Raisman-Antonia-Gentry-Kelsea-Ballerini-Naenae-Twins-and-the-Rollettes-Taking-Center-Stage-to-Share-Their-Real-Selves/default.aspx
-- NEIWAI: https://radii.co/article/brandstorm-neiwai ; https://jingdaily.com/posts/lingerie-neiwai-chinese-women-body-diversity ; https://www.ebrun.com/20230311/513466.shtml
-- Savage X Fenty casting (secondary): https://artlawnetwork.org/tyco-fast/savage-x-fenty-ambassador-program
-
-### 5. Full-year festival calendar for lingerie in China (2027)
-
-**Verified 2027 dates used:** Spring Festival **Sat 6 Feb 2027** (Eve Fri 5 Feb; official holiday 5–13 Feb; Lantern Festival Sat 20 Feb; Year of the Fire Goat/Sheep); Valentine's Day **Sun 14 Feb** (note: 14 Feb 2027 is a state make-up working day, so run Valentine activity 12–13 Feb); Goddess Festival **Mon 8 Mar**; Mother's Day **Sun 9 May** (second Sunday in May); 618 **18 Jun** (festival runs late May–18 Jun); Qixi **Sun 8 Aug** (majority of sources; a few Alibaba pages give other August dates — use 8 Aug and confirm on a lunar calendar before printing); Double 11 **11 Nov**; Double 12 **12 Dec**. Weekdays for Nov/Dec festivals are not stated here because they were not verified.
-
-**Quarterly logic:** Q1 = renewal + red + gifting; Q2 = light/comfort + Goddess/Mother's + 618; Q3 = breathable/cool + Qixi romance + back-to-structure; Q4 = trade-in peak + Double 11 + thermal/warmth + year-end gift sets. Seasonal product angles are drawn from the seasonal guides and China market reporting cited; the cnlingeriehub sales figures in that reporting are **not** relied on (see "Could not verify").
-
-| Quarter / date | Seasonal product angle | Simple in-store activity (salon can run in one day, no event) | Named example |
-|---|---|---|---|
-| **Q1 — Jan: New Year refresh** | New-year drawer refresh; red sets; "start the year in the right size". | **January fit-check month:** free re-measure for every customer; size card dated Jan 2027; trade-in box opens for the year. Display: red + nude, 3 sqm. | VS/Nordstrom fit-check model (§1); Aimer trade-in (§2). |
-| **5–6 Feb: Spring Festival** (Year of the Goat) | **Red / benmingnian (本命年):** red underwear for good luck, especially for Goat-born customers in their zodiac year. Brands sell explicit "Red Plan" sets. | Red display + "red for luck" gift set (bra + panty + red socks); bring-an-old-bra = ¥ off a red set. No party — a red ribbon on the 3 sqm display is the whole decoration. | **Bananain (蕉内) "Red Plan"** — e.g. 511S / 303A red sets, "本命马年" (2026 Horse year) on JD; **Triumph** red New Year sets; **Ubras** red styles. JD red-bra listings: https://www.jd.com/brand/13151bc3bdfacb88c1f8.html |
-| **12–14 Feb: Valentine's Day** | Lace / matching sets, gift-boxed; self-purchase as well as couple gifting. | Gift-card + gift-box on the display; "buy a set, get a gift wrap + a card". Fit-check for the buyer herself. | Seasonal peak reported by Alibaba/Tmall insights (Valentine's, Qixi, Spring Festival are the three lingerie spikes). |
-| **20 Feb: Lantern Festival** | End of New Year; light colours return. | Close the red display; swap to spring pastels; last day of the Spring Festival trade-in bonus. | — |
-| **1–8 Mar: Goddess Festival (女神节, 8 Mar)** — *not called Women's Day in customer-facing copy* | **Spring: light, pastel, wireless, breathable; "No Body Is Nobody" body-confidence angle.** NEIWAI's campaign was released for 8 Mar. | **Hero week of the year:** free fit-check + ambassador story card (one real customer, §4) + trade-in. "Bring a friend, both get a fit-check" (see §6). This is the one week to push hardest — it is also when the old salon template ran its gala; replace the gala with the fit-check week. | **NEIWAI "No Body Is Nobody"** (8 Mar 2020/2021): https://radii.co/article/brandstorm-neiwai ; old salon gala template (what NOT to do): https://www.ybwyl.com/shiyongwen/huodongfangan/48218.html |
-| **Q2 — Apr: Spring changeover** | Thin / seamless under light spring clothing; "big chest looks small" / smooth-line styles. | "Spring drawer check": 5-sign replace card (§3E) — customer brings her oldest bra, staff check band stretch together. | Adore Me / Conturve replace signs (§3). |
-| **9 May: Mother's Day** | Comfort-first, wireless, soft-cup, larger sizes; **gift for mother** (not sexy sets). JD listings explicitly tag styles "母亲节礼物" (Mother's Day gift). | "Buy for Mum" — daughter brings mother (or her size) for a free fit-check; gift set + card; bring-a-friend counts as mother + daughter. | JD Mother's Day lingerie listings (e.g. SecretWorld "母亲节礼物"): https://www.jd.com/brand/13151bc3bdfacb88c1f8.html |
-| **20 May: 520 (我爱你) internet Valentine's** | Small gift sets, couple sets. | One-day display swap + a small gift with a set (e.g. a pair of panties). No event. | — (520 is a widely used retail date in China; no lingerie-specific source found — treat as a display-swap day, not a campaign). |
-| **Late May–18 Jun: 618 Mid-Year Festival** | **Summer prep: lightweight, breathable, modal, seamless, sports bras.** The biggest mid-year online festival; offline salon should mirror it, not compete with it. | "618 in-store price = online price" for the hero style + free fit-check; pre-order by WeChat, collect in salon (fitting is the salon's advantage over online). | **Ubras** led a new free-size knit-bra standard from 1 Jul 2026; **Bananain 1st, Ubras 2nd, Victoria's Secret 3rd on Tmall Double 11 2025** (Fashion China Agency, citing 36Kr): https://fashionchinaagency.com/understanding-the-chinese-lingerie-market/ |
-| **Q3 — Jul: Summer cool** | Mesh, cotton-lawn, moisture-wicking, seamless under light dresses; light colours (blush, white, dove grey). | "Cool check": breathable hero style on the display; sports-bra try-on for active customers. | Seasonal guides: https://marelia.co/blogs/the-boudoir/lingerie-for-every-season-summer-to-winter?_pos=36&_sid=a9b5e99e4&_ss=r ; https://cougarmetropolis.com/journal/seasonal-lingerie-guide |
-| **8 Aug: Qixi (七夕, Chinese Valentine's Day)** | Romantic lace sets, matching sets, gift boxes; red/pink returns. | Qixi gift set on the display + photo check-in (couple / self, clothed, at the display — see §6). | Alibaba/Tmall insights list Qixi (August) as one of three annual lingerie spikes. |
-| **Sep: Autumn changeover** | Transitional layering: longer-line bodysuits, stretch lace in burgundy/forest/deep plum, light satin. | "Autumn layering" card: which bra disappears under a blazer / knit; trade-in box re-opens for the autumn clear-out. | Seasonal guides above. |
-| **1 Oct: National Day / Golden Week** | Travel / comfort sets; gift sets for visiting family. | Keep the display simple — Golden Week footfall is travel, not salon visits; use it as a restock week, not a push week. | — |
-| **Late Oct–11 Nov: Double 11** | **Biggest lingerie sales peak of the year.** Comfort-first, wireless, one-size styles dominate online. | Salon version: pre-sale list (WeChat) in late Oct, in-store collection + free fit-check on 11 Nov itself; trade-in voucher stacks with the Double 11 price. Do not try to run a live-stream or a sale event in the salon. | **Ubras Double 11 2020:** RMB 300m one-size bra, Tmall #1; broke RMB 100m in 1h45: https://beta.campaignasia.com/article/7-luxury-sectors-chinese-consumers-love-post-covid/468314 ; **Double 11 2025 Tmall:** Bananain 1st, Ubras 2nd, VS 3rd: https://fashionchinaagency.com/understanding-the-chinese-lingerie-market/ |
-| **Q4 — Dec: Winter warmth + year-end** | **Thermal / warm underwear (保暖内衣), silk sets, sleepwear/robes;** seamless warm-yet-sleek styles spike in December. | "Warmth check": thermal hero style; gift sets for Christmas / New Year; year-end trade-in count ("this year our salons collected X bras") + ambassador thank-you. | Aimer's 2024 focus included warm clothing (暖衣) testing: http://static.cninfo.com.cn/finalpage/2025-04-25/1223280216.PDF |
-| **12 Dec: Double 12** | Clearance of autumn styles; small gifts. | One-day "member day" (see §6) — no new display, just the member price on the hero style. | — |
-
-**Dates sources:** Spring Festival: https://www.trip.com/blog/chinese-new-year-calendar/ ; Mother's Day: https://en.wikipedia.org/wiki/Mother's_Day_(United_States) ; Qixi: https://en.wikipedia.org/wiki/Qi_Xi and https://proxy-www.chinahighlights.com/festivals/double-seventh-festival.htm
-
-### 6. Other simple ways to attract customers into the store (no event hosting)
-
-Only formats that fit **one day, one staff member, no stage, no catering, no performance** are listed. Each is tied to a named example.
-
-| Format | How it works (salon scale) | Named example |
+| 品牌/类型 | 宣称方式 | 证据状态 |
 |---|---|---|
-| **Free fit-check / measuring day** | One day a month (e.g. first Saturday): "Free fit-check today — 5 minutes, no purchase needed." Tape + size card. The highest-trust footfall driver in this report. | Victoria's Secret (free, no appointment): https://stores.victoriassecret.com/us/ca/sacramento/bra-fitting-1643.html ; Nordstrom (30 min, walk-ins): https://www.nordstrom.com/browse/services/bra-fitting-services-and-guide |
-| **Bring-a-friend (double-sided reward)** | Existing customer brings a new friend; **both** get something small (e.g. ¥20 off / a free pair of panties / a loyalty punch). Friend must be new to the salon. | **Confetti & Cloth Boutique:** "Bring-a-Friend Friday" — bring a friend new to the store, both get a **$10 gift card**: https://www.threads.com/@confettiandclothboutique/post/DcBOkb0G4sK ; **Grail Bra Specialists:** refer-a-friend loyalty — new client gets **2 extra loyalty punches**, referrer gets **4 punches**: https://www.instagram.com/p/DYNZYJ5iclc/ ; **Feelingirl Give $20, Get $30**: https://feelingirl.com/pages/11 ; general double-sided model: https://rafflepress.com/refer-a-friend-promotion-ideas/ |
-| **Small gift with purchase / gift with fit-check** | A low-cost, useful gift (laundry bag for bras, a pair of cotton panties, a small sachet) — not a discount. Protects price and teaches care (a laundry bag is also a §3 teaching tool). | **LaBome:** eco-shopping bag as the trade-in gift: https://www.facebook.com/labomebra/posts/pfbid031HNYoxH2sBE2oniv8ENt4UhcQKWniHy8oR2JsoSFbfQHjYntdq4HTeWDBf9ZSB7il ; general "free gift on first order" referral mechanic: https://www.webtoffee.com/blog/referral-program-ideas/ |
-| **Photo check-in (clothed, at the display)** | Customer takes a photo **at the 3 sqm display** (not in the fitting room) and posts it to Xiaohongshu/WeChat Moments with the salon's tag, or emails it to the salon; gets a small gift or a lucky-draw entry. Salon reposts with consent. | **Aerie #AerieREAL:** customers share their own photos/stories with the hashtag: https://investors.ae.com/press-releases/news-details/2021/Aerie-Unveils-AerieREAL-Voices-Campaign-With-Aly-Raisman-Antonia-Gentry-Kelsea-Ballerini-Naenae-Twins-and-the-Rollettes-Taking-Center-Stage-to-Share-Their-Real-Selves/default.aspx ; **Feelingirl:** "Email us a photo of you wearing [it] and you may be featured": https://feelingirl.com/pages/11 ; **NEIWAI:** customers sharing stories on social media were recruited as campaign faces: https://radii.co/article/brandstorm-neiwai |
-| **Member day (one day a month)** | Members (WeChat group) get the hero style at member price + a free fit-check that day only. No event — a price + a service, announced in the group the day before. | **Soma Love Soma Rewards:** points per purchase, $5 rewards: https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma ; **Harper Wilde rewards:** 100 points = $10 off: https://harperwilde.com/pages/recycle |
-| **Trade-in day (monthly or quarterly)** | One Saturday a quarter: "Bring your oldest bra today" — the box, the voucher, the 5-sign check (§3E) done together at the counter. This is §2 run as a day, not a campaign. | **Aerie Bra Trade-In event (Aug 2026):** bring any brand, buy a new bra for $20: https://www.instagram.com/reel/DbycdI4NSWt/ (Instagram reel summary — secondary) ; **Soma** any-day donation: https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma |
-| **"Oldest bra" / replace-check** | Customer brings her oldest bra; staff do the band-pull test together (pull band >5 cm = replace). No purchase required. Turns §3E into a reason to visit. | Adore Me replace guide: https://www.adoreme.com/how-often-to-replace-bras |
+| **赫本（台湾定制塑身衣）** | “脂肪推移/移形换影”“搬运脂肪而非燃烧脂肪”“模具”“拨肉归位”“曲线记忆”；同时坦承不能燃脂、回弹必然、6~8小时为宜 | 品牌方页面，前半部分（暂时性）与医学常识一致；后半部分（长期定位、改吋、减重1.3kg）无独立研究支撑[现场核实] https://www.heben.com.tw/tw/recommendation/3893 |
+| **Spanx / Skims（美国）** | Spanx用PowerSlim™等专利面料与分区加压讲“平滑、塑形”；Skims讲“sculpting而非squeezing”、包容尺码与肤色 | 均为品牌自述；第三方比较文章指出：压缩等级不是跨品牌通用标尺，没有独立对照试验证明哪个品牌整体更好；“腰围减少1.5英寸”等说法来自品牌/实验室口径，需看测试条件[索引] https://macmyths.com/spanx-vs-skims-which-shapewear-is-right-for-you/ ；https://www.alibaba.com/product-insights/skims-vs-spanx-shapewear-does-kim-kardashians-brand-actually-hold-you-in-better.html |
+| **爱慕 / 婷美 / ubras / 蕉内 / 内外（中国）** | 电商功能词高度同质：大胸显小、小胸聚拢、收副乳、防下垂、上托、调整、定型、侧收 | 功能词是商品标注，不是疗效证明；京东指南把这些词归为“视觉目标”，并提醒价格不代表效果强弱[索引] https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1 |
+| **抖音白牌/新锐（润微、完美记忆、幸棉、舞青衣、曲线主义、Ufeel等）** | 大胸显小/提拉防下垂、前拉链全包副乳、21天换一个人、显瘦20斤、138斤穿到现在这么瘦、10A抑菌 | 有米报告指出其中“防下垂/防外扩/收副乳/矫正”类表述在抽样素材中约占六成，“显瘦20斤/强压塑形”等减重暗示约15%，“21天换一个人”式承诺违规风险高[现场核实] https://youcloud.com/report/s/R1s2qGx/ |
+| **依姿 / 伊洛缇（委托方品牌）** | **未找到公开可核实来源** | 搜索“依姿 内衣 轻塑形 伊洛缇 塑形”只见到无关的伊姿韵（汕头内衣公司，2004年）、依姿独秀等，没有与任务所述品牌对应的官网、产品页或检测报告。**本报告不对这两个品牌做任何产品评价；沙龙引用其宣称前，必须先拿到吊牌、成分标、执行标准号与检测报告原文。**[索引搜索，2026-12-09] |
 
-**What was deliberately left out:** evening galas, lingerie shows, on-stage customer testimonials, group classes, live-stream sales in the salon, and any format needing more than one staff member or an outside venue. All of those appear in the old Chinese salon templates and in brand flagship events (e.g. Lively ambassadors leading panels at store events) — they do not fit a small salon.
+### 5.2 独立批评与消费者保护视角
 
----
+- **天价塑形内衣案**：湖北胡女士在美容店被推荐塑形内衣，每套1万元，店员称可防下垂、穿出S形，“两套叠穿更好，花到30万会有明显效果”；消费29万后除勒痕外身材无变化。[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html ——这是沙龙最应引以为戒的反面案例：不要做疗程式、叠穿式、金额递进式承诺。
+- **塑身衣只是暂时效果**：武汉纺织大学钟安华教授的表述已被多家媒体引用，见§4.3。[现场核实] 同上。
+- **没有科学依据的“挤脂肪”**：南京妇幼专家称靠“勒/挤”改变脂肪的做法目前没有科学依据，见§2.1。[索引] https://www.99.com.cn/baike/nv/335089.htm
 
-## Ranked list — simplest formats that fit the constraints
+### 5.3 广告法与平台红线（沙龙现场必须遵守）
 
-Ranked by **(a) lowest burden on the salon, (b) proven by a named brand, (c) brings a new customer or a purchase, not just attention.**
+依据有米有数整理的抖音女士内衣合规表（该表本身是行业合规梳理，不是法律条文原文，但其引用的法条编号与平台规则方向与公开法条一致）[现场核实] https://youcloud.com/report/s/R1s2qGx/ ：
 
-| Rank | Format | Why it ranks here | One-line run-book |
+| 禁用表述 | 风险 | 触碰规则 | 安全替代 |
 |---|---|---|---|
-| 1 | **Free 5-minute fit-check (walk-in, over clothes)** | Proven by VS, Nordstrom, M&S; needs only a tape measure; it is the only format that *must* end in a try-on. | Tape + size card; "no appointment, 5 minutes". |
-| 2 | **Trade-in box (bring an old bra → voucher)** | Proven by Soma, Aerie, Intimissimi, LaBome; Intimissimi 30–40% of sales used the bonus; a box + voucher pad is the whole setup. | Labelled box, washed items only, voucher ¥20–50 off a new bra, brand collects monthly. |
-| 3 | **3 sqm monthly display + one A5 education card** | Rotates the story (red → pastel → breathable → thermal) with zero labour after setup; the card does the teaching. | One hero style, one mirror, one card (5 fit checks + wash + replace). |
-| 4 | **Bring-a-friend, both rewarded** | Proven by Confetti & Cloth ($10+$10), Grail Bra (loyalty punches), Feelingirl ($20/$30); brings a *new* customer, not just a repeat visit. | "Bring a friend new to us — you both get [small gift / ¥20 off]". |
-| 5 | **Monthly member day (WeChat group only)** | One price + one service, announced the day before; no footfall cost. | First Saturday: member price on hero style + free fit-check. |
-| 6 | **"Oldest bra" replace-check day (quarterly)** | Same mechanics as #2, but the check itself is the draw; teaches §3E in 2 minutes. | Band-pull test at the counter; replace if >5 cm pull on loosest hook. |
-| 7 | **Photo check-in at the display** | Free content + social proof (Aerie/NEIWAI model); cost is one small gift. Must be clothed, at the display, with written consent. | Photo at display + tag → small gift; repost with consent. |
-| 8 | **Customer ambassador — 10 per salon** | Lively/Little Bra Company model at salon scale; early access + personal code + product reward. Needs light management, so it ranks below the walk-in formats. | Invite 10 happy fit-check customers; early access + code; one story a month. |
-| 9 | **Small gift with a set (laundry bag / panties)** | Protects price, teaches care; but a gift alone does not bring anyone in — it only converts a visit. | Gift only with a bra + fit-check, not for walk-ins. |
-| 10 | **Seasonal gift-set display (Valentine's / Qixi / Mother's Day)** | The display swap is cheap, but on its own it is passive; it works only when paired with #1–#4. | Gift-box + card on the 3 sqm display for 7 days around the date. |
+| 丰胸、增大、升杯、小胸穿出C杯、二次发育 | 极高 | 广告法第17条（非医疗、药品、医疗器械广告不得涉及疾病治疗功能、不得宣称保健功效）、第28条虚假广告 | 上身承托更稳，穿修身衣服线条更顺，视觉上更饱满，脱下就是自然状态 |
+| 矫正胸型、纠正下垂、聚拢定型不反弹、永久不跑杯、穿出事业线 | 极高 | 第17条+第28条；“永久”触第9条绝对化用语 | 日常穿有稳定承托，抬手弯腰不容易跑杯，靠的是版型和肩带结构 |
+| 抗菌、抑菌、杀菌、除螨、99%抑菌、抗菌内裤 | 极高 | 《消毒管理办法》、广告法第17条；需卫生安全评价报告与检测报告 | 面料透气干爽，久坐也不容易闷，洗后不易发硬，底裆亲肤 |
+| 消炎、缓解乳腺增生、治疗妇科炎症、改善宫寒痛经、预防乳腺结节 | 极高 | 第17条疾病治疗功能 | 经期前后换洗更安心，纯棉底裆亲肤透气，减少闷热黏腻感 |
+| 减肥、燃脂、暴汗瘦身、躺瘦、穿出小蛮腰、瘦肚子 | 极高 | 第28条虚假宣传；平台塑身类服饰宣传规范 | 外穿内搭都能收一收线条，穿紧身裙更平整；脱下就恢复，真正瘦身还得靠吃和动 |
+| 第一、最、顶级、永久、100%、绝对、全网销量第一、唯一 | 高 | 第9条第（三）项绝对化用语；销量第一需可查证第三方数据并标注来源与周期 | 我们店里回购比较多的一款；引用销量须标注来源与统计周期 |
+| 医用级、械字号、医院同款、医生推荐、术后专用、临床验证（无资质） | 极高 | 《医疗器械监督管理条例》、广告法第16条 | 软支撑、无钢圈，日常穿不压胸；术后或敏感期建议先咨询医生再选款 |
+| 零甲醛、零刺激、零风险、A类母婴级、孕妇婴儿都能穿、无副作用 | 中高 | 第9条、第28条；GB 18401安全类别标注规范 | 面料按GB 18401 B类（可直接接触皮肤）执行，检测报告在详情页；孕期建议选大一码，并先咨询医生 |
 
-**Recommended starter kit for January 2027 (first month):** #1 + #2 + #3 only. Add #4 in March (Goddess Festival week) and #8 in May (Mother's Day, when you have three months of happy fit-check customers to invite).
+**执法案例（非内衣专案，但法条适用逻辑相同，供沙龙理解处罚尺度）**：
+- 胸部按摩仪宣传“丰胸仪”“丰满挺拔，拒绝平胸”，违反广告法第17条。[索引] https://www.ganhuoku.cn/archives/23044
+- 普通商品宣传“治疗/预防膝关节受伤”等医疗功能，违反第17条，罚款14,064元；床垫宣传“有效缓解睡眠烦恼、腰痛”等，违反第17条，罚款19万元；使用虚假医疗器械注册号并宣传“防癌抗癌”，违反第17条与第4条，罚款20万元。[索引] 同上。
+- **结论**：内衣是普通服饰，没有任何功效资质。凡是改变胸部体积、改变身体结构、治疗疾病、减脂减重的承诺，举证责任在商家，无法举证即可能被认定虚假。沙龙现场口播、PPT、海报、朋友圈文案都应按上表自查。
 
 ---
 
-## Could not verify / open questions
+## 6. 面料安全与皮肤：材质、透气、过敏、洗护、更换
 
-1. **Mainland-China lingerie trade-in at scale:** only Aimer (294 people, 2,833 items, 2024) was verified from a primary source. No verified mainland programme from NEIWAI, Ubras, Bananain, Embry Form, Gujin or Maniform was found in search. A salon should **not** claim a national recycling partner exists — run the Soma/Aerie donation-box model and let the brand arrange the downstream partner.
-2. **Chinese sales figures:** cnlingeriehub.com pages give conflicting figures for the same events (e.g. Double 11 lingerie at ¥2.8bn in 24h vs ¥4.8bn vs ¥9.2bn for the Nov 11 blitz; Q4 at 42% vs 22% of annual sales). The site looks AI-generated and is **not** treated as a reliable source; only its directional seasonality (Valentine's / Qixi / Spring Festival peaks; summer breathable; winter thermal) is used, and that is corroborated by JD listings and the seasonal guides.
-3. **Qixi 2027 date:** Wikipedia, China Highlights, TravelChinaGuide and several others say **Sun 8 Aug 2027**; a few Alibaba party pages say 3, 7, 9, 10, 11 or 12 Aug, and one says 26 Aug (which is the 2028 date). Use 8 Aug and confirm on a current lunar calendar before printing.
-4. **I Support the Girls status:** reported "on sabbatical as of Oct 2023" by Green Matters. Do not name it as a live partner without checking.
-5. **Aerie bra-donation partner and reward:** sources differ (I Support the Girls vs Free the Girls; $5 off vs 15% off; $20 trade-in event in Aug 2026). The mechanic is confirmed; the current amount is not.
-6. **520 (20 May) as a lingerie date:** widely used in Chinese retail, but no lingerie-specific source was found — treat as a display-swap day only.
-7. **Mid-Autumn Festival 2027 date and National Day holiday arrangement:** not verified in this research — omitted from the calendar rather than guessed.
-8. **No live verification:** all findings are from web-search index results read 7 Dec 2026. No salon, brand store or trade-in box was checked in a live browser; no current prices, voucher amounts in RMB, or programme availability in a specific Chinese city were confirmed. The RMB voucher suggestions (¥20–50) are proposals, not sourced prices.
-9. **"Fat shift / repositioning" claims:** the permanent-reshaping promise common in Chinese adjusting-bra (调整型) marketing was **not** verified as a medical fact. The report uses only the defensible wording in §3C.
-10. **Old salon gala template:** the 3.8 plan found (https://www.ybwyl.com/shiyongwen/huodongfangan/48218.html) is undated and template-like; it is cited as an example of the format to avoid, not as a current brand programme.
+### 6.1 什么面料更安全
 
-## Sources
+- **安全底线是标准，不是“天然”两个字。** GB 18401-2010《国家纺织产品基本安全技术规范》把纺织品分A（婴幼儿用品）、B（直接接触皮肤）、C（非直接接触皮肤）三类；成人内裤一般执行B类，企业按A类指标生产属于自我加严，应有报告支撑。GB/T 8878-2023《针织内衣》是现行产品标准；纤维含量按GB/T 29862-2013如实标注，实测与标注偏差超允差即不合格。[索引] https://www.cnblogs.com/L7Rain/p/23613696
+- **看标签比看宣传语有用**：纤维含量、执行标准号、安全类别、洗涤方法、制造者名称地址、合格证明。苏州市监2024年抽查的消费提示亦强调：不要选购无使用说明或信息不全的产品，可向商家索看质量检验检测报告，新买内衣先水洗以减少残留碱性物质与染料浮色。[索引] https://finance.sina.cn/2024-04-26/detail-inatcshy6823071.d.html
+- **纯棉 vs 莫代尔 vs 合成**：
+  - 纯棉：吸湿亲肤、低致敏、耐水洗；短板是干得慢、大量出汗后易闷黏、洗后变硬缩水。[索引] https://jingmu.net/html/baike/c7i3s0gyytm.html
+  - 莫代尔：丝滑、高弹、吸湿透气速率优于普通纯棉、出汗不贴身、干得快；短板是偏薄、耐磨弱、反复水洗易松垮变形、支撑差，低价品工艺参差、可能残留加工助剂，对极度敏感肌有刺激风险。[索引] 同上。
+  - 合成（锦纶/氨纶）：耐磨快干、提供弹性，贴身内裤氨纶比例通常在5%上下；但不透气时易 trap 热量与湿气。[索引] https://www.cnblogs.com/L7Rain/p/23613696 ；克利夫兰诊所指出合成面料不透气、易致酵母菌滋生环境。[索引] https://health.clevelandclinic.org/best-material-for-underwear
+  - **裆部建议用天然纤维**：裆部是湿度与微生物集中位置，天然纤维更稳妥；大身可用莫代尔或锦纶混纺，干得快、不易变形。[索引] https://www.cnblogs.com/L7Rain/p/23613696
 
-- Victoria's Secret stores / free bra fitting: https://stores.victoriassecret.com/ ; https://stores.victoriassecret.com/us/ca/sacramento/bra-fitting-1643.html
-- Nordstrom bra fitting: https://www.nordstrom.com/browse/services/bra-fitting-services-and-guide
-- M&S Singapore Lingerie Fitting Room: https://sgmagazine.com/lifestyle/wear-it-right-with-a-bra-fitting-service-at-marks-spencers-new-lingerie-fitting-room/
-- NEIWAI vs Ubras (Totem): https://www.talktototem.com/insights/reports/neiwai-vs-ubras
-- China lingerie market / Double 11 2025 (Fashion China Agency): https://fashionchinaagency.com/understanding-the-chinese-lingerie-market/
-- Ubras Double 11 2020 (Campaign Asia): https://beta.campaignasia.com/article/7-luxury-sectors-chinese-consumers-love-post-covid/468314
-- Harper Wilde Recycle, Bra: https://harperwilde.com/pages/recycle ; https://harperwilde.gorgias.help/en-US/how-do-i-recycle-my-bras-andor-underwear-355017
-- Parade / TerraCycle Second Life: https://www.terracycle.com/en-US/about-terracycle/news/74938
-- Subset recycling: https://wearsubset.com/pages/recycle?sv1=affiliate&sv_campaign_id=1203224&sscid=86665_1795694446_cbf0433c031ce5cdef78f2f3fd01382a&awc=86665_1795694446_cbf0433c031ce5cdef78f2f3fd01382a
-- Intimissimi 2010: https://www.italymagazine.com/featured-story/italian-lingerie-goes-green ; 2013 I:CO: https://www.drapersonline.com/companies/multiples-and-etailers/intimissimi-launches-underwear-recycling-scheme
-- Soma bra donation: https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma
-- Aerie / Soma roundup: https://www.tmj4.com/how-to-recycle-or-donate-your-gently-used-bras
-- Bra Recyclers / I Support the Girls: https://www.greenmatters.com/p/donate-bras ; https://www.gilbertaz.gov/Home/Components/News/News/6244/352?npage=3
-- LaBome Taiwan trade-in (Facebook): https://www.facebook.com/labomebra/posts/pfbid031HNYoxH2sBE2oniv8ENt4UhcQKWniHy8oR2JsoSFbfQHjYntdq4HTeWDBf9ZSB7il
-- Aimer 2024 Sustainability Report (PDF): http://static.cninfo.com.cn/finalpage/2025-04-25/1223280216.PDF
-- Bra Fit Guide (NBCC / Dillard's, PDF): https://www.nationalbreastcancer.org/wp-content/uploads/Bra-Fit-Guide.pdf
-- How to wear a bra: https://www.shopscoopstudio.com/blogs/real-talk/how-to-wear-a-bra
-- Chinese fitting steps: http://health.ce.cn/news/201707/04/t20170704_5395992.shtml ; https://www.360doc.cn/article/4153217_583898300.html
-- Replace / care: https://www.adoreme.com/how-often-to-replace-bras ; https://conturve.com/blogs/news/how-to-care-for-your-bras-washing-drying-storage ; https://www.womanandhome.com/fashion/how-often-should-you-change-your-bra/
-- Lively ambassador programme: https://staging.glossy.co/fashion/how-livelys-100000-member-customer-ambassador-program-has-fueled-its-growth/
-- Little Bra Company A-Team: https://www.thelittlebracompany.com/pages/ambassador-program
-- Feelingirl ambassador / referral: https://feelingirl.com/pages/11
-- Aerie Role Models 2019: https://investors.ae.com/press-releases/news-details/2019/Aerie-Continues-to-Accelerate-Growth-Expands-AerieREAL-Role-Model-Family/default.aspx
-- AerieREAL Voices 2021: https://investors.ae.com/press-releases/news-details/2021/Aerie-Unveils-AerieREAL-Voices-Campaign-With-Aly-Raisman-Antonia-Gentry-Kelsea-Ballerini-Naenae-Twins-and-the-Rollettes-Taking-Center-Stage-to-Share-Their-Real-Selves/default.aspx
-- NEIWAI No Body Is Nobody: https://radii.co/article/brandstorm-neiwai ; https://jingdaily.com/posts/lingerie-neiwai-chinese-women-body-diversity ; https://www.ebrun.com/20230311/513466.shtml
-- Savage X Fenty casting (secondary): https://artlawnetwork.org/tyco-fast/savage-x-fenty-ambassador-program
-- Spring Festival 2027: https://www.trip.com/blog/chinese-new-year-calendar/
-- Mother's Day 2027: https://en.wikipedia.org/wiki/Mother's_Day_(United_States)
-- Qixi 2027: https://en.wikipedia.org/wiki/Qi_Xi ; https://proxy-www.chinahighlights.com/festivals/double-seventh-festival.htm
-- JD red / Mother's Day lingerie listings: https://www.jd.com/brand/13151bc3bdfacb88c1f8.html
-- Seasonal guides: https://marelia.co/blogs/the-boudoir/lingerie-for-every-season-summer-to-winter?_pos=36&_sid=a9b5e99e4&_ss=r ; https://cougarmetropolis.com/journal/seasonal-lingerie-guide
-- Old salon 3.8 gala template (format to avoid): https://www.ybwyl.com/shiyongwen/huodongfangan/48218.html
-- Bring-a-friend: https://www.threads.com/@confettiandclothboutique/post/DcBOkb0G4sK ; https://www.instagram.com/p/DYNZYJ5iclc/ ; https://rafflepress.com/refer-a-friend-promotion-ideas/ ; https://www.webtoffee.com/blog/referral-program-ideas/
-- Aerie Bra Trade-In event (Instagram reel, Aug 2026): https://www.instagram.com/reel/DbycdI4NSWt/
+### 6.2 透气、过敏与妇科健康
+
+- 克利夫兰诊所（妇产科医生）：**100%纯棉是内裤最佳面料**，透气、吸湿、不易过敏；棉能吸走多余汗液与分泌物，而细菌与酵母菌正喜欢潮湿环境；合成面料（尼龙/氨纶）不透气。建议内裤每日更换，夜间可不穿以透气；丁字裤研究未发现增加酵母菌感染、细菌性阴道病或尿路感染的风险，但反复出现阴道/外阴问题者建议选更宽松透气的款式。[索引] https://health.clevelandclinic.org/best-material-for-underwear
+- Healthline引述妇产科医生：棉透气吸湿，有助预防酵母菌感染；合成面料 trap 热量与湿气，创造酵母菌滋生的温床。[索引] https://www.healthline.com/health/womens-health/underwear-hygiene?from=article_link
+- **过敏/刺激的常见来源**：化纤、厚海绵不透气、TDI等成分可能降解出致癌物质（163文引述的说法，证据为“可能”，不是定论）、可分解芳香胺染料（掉色文胸可能含有，有潜在致癌可能）、甲醛与pH超标、荧光剂与后整理助剂。选购时看GB 18401类别与检测报告，比听“零甲醛”“零刺激”更可靠。[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html
+
+### 6.3 抗菌宣称：最容易踩的坑
+
+- 上海市监2025-06-27消费提示[现场核实] https://scjgj.sh.gov.cn/1072/20250627/2c984ad697a6779a0197aed159e115b1.html ：
+  - 优先选合格证标注GB/T 20944.3、FZ/T 73023或团体标准的产品；
+  - **国标最高等级是3A级**，团体标准另有5A/6A/7A/10A级，不同菌种效果不同，内裤/内衣应关注白色念珠菌（真菌）；
+  - 洗涤用中性洗衣液温水轻柔水洗，高温漂洗/强碱可能破坏抗菌成分；即使长效抗菌产品，建议1~2年更换，避免抗菌性能衰减；
+  - 产品说明应如实，不应夸大虚假。
+- 专家解读：所谓“7A、10A甚至100A抑菌”多为企业自定标准，不能与国标3A直接画等号；新修订的《抗菌针织品》行业标准（2028年实施）新增4A与5A等级，水洗次数仍为50次；抗菌剂过量添加会干扰皮肤正常菌群，行业标准有限制抑菌圈宽度不超过5mm的指标。[索引] https://www.sohu.com/a/1104089842_404215
+- 普通人群只要买符合国家基本安全标准的合格贴身衣物、坚持每天换洗晾晒干燥，即可满足健康需求；只有部分特殊场景才需按需选购合格抗菌纺织品。[索引] 同上（东南大学附属中大医院皮肤科医生口径）。
+
+### 6.4 洗护与更换（可直接用作沙龙教学）
+
+- **洗**：水温30°C以下，手洗或装洗衣袋轻柔档；不用柔顺剂（会在纤维表面留膜，弹性纤维很快疲劳）；不用强碱性洗涤剂；洗完不拧，用毛巾压干，阴凉处晾，别暴晒，别烘干机。[索引] https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html ；抗菌品另按洗唛用中性洗衣液温水轻柔水洗。[现场核实] 上海市监。
+- **收**：不要对折罩杯，把两个罩杯叠在一起平放或单独放一格，压扁再穿回不来。[索引] https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html
+- **换**：内裤每日更换；文胸不要连续两天穿同一件（轮换让弹性恢复）；更换周期见§3.4，以变形/松垮/异味等信号为准，不要只记月份。
+- **塑身衣**：建议每天清洗、至少2件轮替；每天穿约6~12个月弹性疲乏后汰换或修改。[现场核实] https://www.heben.com.tw/tw/recommendation/3893
+
+---
+
+## 7. 对比宣称：30件便宜文胸 vs 1件合身轻塑形
+
+**委托方命题**：“30件便宜日常线/地摊文胸，不如1件合身、能管理脂肪、贴合曲线的轻塑形文胸。”
+
+### 7.1 逐项核查
+
+| 命题拆解 | 核查结果 |
+|---|---|
+| “30件”这个数字 | **没有找到任何来源支持30这个具体倍数。** 它不是抽检数据、不是消费者测试结论、不是品牌对照试验结果。在报告中应明确标注为“沙龙修辞/价值主张”，不能当作实测数据讲。 |
+| 便宜文胸一定不合格 | **不成立。** 苏州市监2024年抽查40批次，不合格5批（12.5%），均为纤维含量问题，不是“便宜就全不合格”；广东2016年网购抽检不合格率41.9%是旧数据，且主因是纤维成分、标识、色牢度，与单价没有一一对应关系。[索引] https://finance.sina.cn/2024-04-26/detail-inatcshy6823071.d.html ；[现场核实] https://www.163.com/news/article/D7KIDGGE000181TI.html |
+| 贵文胸一定合身、一定有效 | **不成立。** 京东指南明说“价格从低到高不代表效果强弱，先按胸型和调节需求筛”；爱慕等高价品牌在抖音素材层亦被指出“版型偏瘦、大杯大码覆盖少、高价退换门槛带来决策阻力”。[索引] https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1 ；[现场核实] https://youcloud.com/report/s/R1s2qGx/ |
+| 便宜货的真实风险是什么 | ①纤维含量与标识不符（消费者无法从手感判断）；②色牢度差、掉色，可能含可分解芳香胺染料；③无检测报告、无执行标准、无退换；④均码/通杯设计，无法匹配下围与罩杯两个维度；⑤洗两次就松、钢圈顶出、杯型塌（抖音用户差评高频词）。[现场核实] 163文；[索引] 苏州抽查；[现场核实] 有米报告 §3-4 |
+| 好文胸的真实价值是什么 | ①合身：下围+罩杯双维度匹配，可调肩带与多排扣；②结构：宽肩带、加宽侧比、全罩杯/3/4杯按需选择；③面料与检测：成分透明、GB 18401类别明确、有检测报告；④耐穿：洗后回弹保持、固定杯不跑位；⑤服务：一对一选码、换码通道、退换保障。——这些都与“脂肪管理”无关，与“穿着时承托与线条”有关。 |
+| 价格带参考（有来源、非实时报价） | 抖音2026-09-26~10-26素材层：文胸主流成交锚39.9元，红利区间59.9~119元；塑身衣99~119.9元才有毛利空间；<39元走量毛利极薄。京东指南参考价（非实时）：完美记忆¥66.6、婷美¥109.9、千奈美¥129、ubras 2件¥177、爱慕¥379。**以上价格均为“当时素材/页面标称”，不是2026-12-09实时价，沙龙引用时必须加注“参考价，以实际页面为准”，不要当作本品牌定价依据。**[现场核实] https://youcloud.com/report/s/R1s2qGx/ ；[索引] https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1 |
+
+### 7.2 沙龙可用的安全改写
+
+不要讲：“30件地摊货不如我这一件，买了就升杯、就定型、就瘦了。”
+
+可以讲（均有来源支撑）：
+- “便宜文胸的问题往往不是‘便宜’本身，而是‘不知道自己尺码、买回去不合身、洗两次就松、没有检测报告’。一件合身的文胸，贵在‘量对了、结构对了、洗后不变形’，穿着时肩不勒、背不勒、杯不空不溢、外衣线条顺。”
+- “轻塑形不是让你‘穿一次就变瘦’，是让你‘穿着这8小时，脂肪被版型收顺了，线条好看了；脱下后还是你自己，真正的改变要靠饮食、运动与坚持’。”
+- “算账要算‘单次穿着成本’：一件能穿6~12个月、每周轮换3~4件的合身文胸，和一件穿两次就松、只能压箱底的文胸，哪个更贵？答案不在吊牌上，在洗后回弹与合身度上。”
+
+### 7.3 未找到的证据
+
+- 没有找到“30件 vs 1件”的消费者对照测试、第三方实验室比较或学术研究。
+- 没有找到“轻塑形内衣比普通文胸更能‘管理脂肪’”的独立医学证据；“管理脂肪”在现有来源中只等于“穿着时把软组织收顺、推移到版型设计的位置”。
+- 没有找到依姿/伊洛缇两个品牌的价格、检测报告或产品对照数据，无法为其定价或功效背书。
+
+---
+
+## 分类总表（按委托方要求）
+
+### A. 已验证事实（有较强来源支撑）
+
+| # | 事实 | 来源 |
+|---|---|---|
+| A1 | 内衣的核心功能是遮盖、支撑保护、减少震荡与摩擦 | [现场核实] 163文 |
+| A2 | 真副乳是先天乳腺始基退化不全，发生率约2%~6%，内衣不能纠正 | [现场核实] 163文 |
+| A3 | 目前无证据表明穿文胸与乳腺癌有直接因果关系 | [现场核实] 163文 |
+| A4 | 下垂主因是皮肤与韧带松弛；协和专家称一般需手术纠正，乳罩托起作用不大 | [现场核实] 163文 |
+| A5 | 塑形内衣的效果是暂时物理定型，脱下恢复原样 | [现场核实] 163文（钟安华）；[现场核实] 赫本 |
+| A6 | 脂肪细胞可缩小不可“移位定居”；腹部脂肪挤不进乳房（横膈膜与乳房下皱襞分隔） | [现场核实] 赫本；[索引] The Nest |
+| A7 | 塑身衣不能燃脂减重；减脂需热量赤字+运动；出汗失水不是减脂 | [现场核实] 赫本；[索引] Beyoungaholic |
+| A8 | 下围承担大部分支撑，肩带只是微调；底围水平不爬、罩杯不空不溢、肩带留一指是合身标准 | [索引] 健康第一线 |
+| A9 | 罩杯=上胸围-下胸围差值，A≈10cm，每+2.5cm升一杯；姐妹码杯容相近 | [索引] 沐霖；UBBRA |
+| A10 | 100%纯棉透气吸湿、不易过敏，是内裤较稳妥的选择；合成面料不透气易致潮湿环境 | [索引] 克利夫兰诊所；Healthline |
+| A11 | GB 18401分A/B/C类，成人贴身衣物一般执行B类；抗菌国标最高3A级，7A/10A为团体/企业标准 | [现场核实] 上海市监；[索引] 宋立丹/搜狐 |
+| A12 | 广告法第17条禁普通商品宣称疾病治疗/保健功效，第28条禁虚假广告，第9条禁绝对化用语 | [现场核实] 有米报告 §5.1；[索引] 案例汇编 |
+| A13 | “妈妈臀”非医学诊断，主因是孕产后姿势、臀肌失用、体重与脂肪分布变化 | [索引] Healthline；Acibadem；Legion |
+
+### B. 合理穿戴建议（plausible fitting advice，无统一医学标准，但多方一致、风险低）
+
+| # | 建议 | 来源 |
+|---|---|---|
+| B1 | 前倾45°量上胸围、呼气末量下胸围，重复2~3次取平均；新内衣从最外侧背扣开始 | [索引] 健康第一线；沐霖 |
+| B2 | 大胸选宽肩带、全罩杯、承托力好款；运动换专业运动内衣 | [索引] 博禾医生（钱瑾） |
+| B3 | 小胸显大选1/2或3/4聚拢款，不要选大罩杯硬撑 | [索引] 京东指南；沐霖 |
+| B4 | 体重明显变化、孕产/哺乳后重新量体；出现跑杯/空杯/勒痕即复测 | [索引] 健康第一线；[现场核实] 有米报告 |
+| B5 | 文胸30°C以下手洗/洗衣袋轻柔洗，不用柔顺剂，不拧不暴晒不烘干；罩杯叠放不折 | [索引] 健康第一线 |
+| B6 | 内裤每日更换；塑身衣每日6~8小时为宜，不超12小时，睡觉与剧烈运动时脱下 | [现场核实] 赫本；[索引] 克利夫兰诊所 |
+| B7 | 出现变形、松垮、钢圈戳出、异味洗不掉即更换，不要只记月份 | [索引] 健康第一线；Onmanorama |
+| B8 | 紧身、过小内衣不要天天穿、不要长时间穿；一次塑身不超过4小时（医院专家口径） | [索引] 99健康网（南京妇幼） |
+
+### C. 品牌宣称，无医学证据（沙龙可用作“品牌说法”，必须标注“未证实”）
+
+| # | 宣称 | 说明 |
+|---|---|---|
+| C1 | “脂肪跟着模具走，穿久就定型”“曲线记忆” | 赫本自己也承认无强医学证据；脱下通常回到原本状态 |
+| C2 | “长期穿+拨肉手法，产后/术后脂肪重新定位，1~3个月围度降1~2cm、改吋为证” | 品牌方说法，无可核查对照研究；术后加压须遵医嘱 |
+| C3 | “接触性抑制：持续加压阻碍脂肪生长” | 个人/品牌说法，无高质量人体证据 |
+| C4 | “收副乳、防下垂、矫正胸型、提拉定型不反弹” | 商品功能词，无疗效证明；抖音合规表列为极高风险 |
+| C5 | “显瘦20斤、138斤穿到现在这么瘦、21天换一个人” | 素材层高频夸大表述，无可验证数据 |
+| C6 | “7A/10A/100A抑菌、99%抑菌、杀菌治炎症” | 等级口径混乱或无检测报告支撑；国标最高3A |
+| C7 | “大胸显小/小胸聚拢=改变胸型” | 只是视觉与版型效果，脱下即恢复 |
+
+### D. 违规 / 误导宣称（不要在沙龙使用）
+
+| # | 宣称 | 风险 |
+|---|---|---|
+| D1 | 丰胸、升杯、增大、二次发育、小胸穿出C杯 | 广告法第17条+第28条，极高风险 |
+| D2 | 矫正胸型、纠正下垂、永久定型、永久不跑杯、穿出事业线 | 第17条+第28条；“永久”触第9条 |
+| D3 | 减肥、燃脂、暴汗瘦身、躺瘦、瘦肚子、穿出小蛮腰 | 第28条虚假宣传 |
+| D4 | 治疗副乳/乳腺增生/妇科炎症、改善宫寒痛经、预防乳腺结节、消炎 | 第17条疾病治疗功能 |
+| D5 | 医用级、械字号、医院同款、医生推荐、术后专用、临床验证（无资质） | 《医疗器械监督管理条例》、广告法第16条 |
+| D6 | 第一、最、顶级、100%、绝对、全网销量第一（无可查证来源与周期） | 第9条绝对化用语 |
+| D7 | 零甲醛、零刺激、零风险、A类母婴级、孕妇婴儿都能穿 | 第9条+第28条；超出普通服饰资质 |
+| D8 | 身材羞辱与焦虑营销：“飞机场没人要”“副乳太丢人”“不穿这个怎么见人” | 平台治理规则+广告法第9条违背良好风尚 |
+
+---
+
+## Could not verify / 未核实与缺口
+
+1. **依姿轻塑形、伊洛缇私定塑形**：公开搜索未找到与这两个品牌名直接对应的官网、产品页、价格、成分、执行标准或检测报告。无法核实其面料、版型、宣称与定价。需委托方提供吊牌、宣传册、检测报告原文后才能评价。
+2. **“30件 vs 1件”**：无任何消费者测试、实验室比较或学术研究支持该倍数；只能作为价值主张修辞，不能当数据。
+3. **“80%女性穿错尺码”**：溯源为小样本与零售商内部数据，不能推广到全体女性；沙龙不要引用该数字当事实。
+4. **文胸/内裤更换周期**：各来源说法为3个月、3~6个月、6~12个月、1~2年（抗菌品）不等，无统一标准；以弹性与变形信号为准更可靠。
+5. **“接触性抑制”“曲线记忆”“拨肉归位长期有效”**：无高质量人体对照研究；品牌方页面自相矛盾（既讲长期定位，又承认回弹必然、无强证据）。
+6. **价格**：本报告引用的价格均为2026年9~10月素材层或京东指南的参考价/标称价，非2026-12-09实时价；未对依姿/伊洛缇做任何定价核实。
+7. **部分英文来源为健康媒体与品牌比较文章**，非临床指南；中文健康网站（如99健康网、360doc）为转载/汇总类，证据等级低于医院官网与政府监管文件。报告已在每条后标注来源性质。
+
+---
+
+## Sources（按首次出现顺序，URL verbatim）
+
+**现场核实（2026-12-09，研究浏览器打开）：**
+- https://www.163.com/news/article/D7KIDGGE000181TI.html — 网易槽值《被捧上天的聚拢内衣，忽悠了多少中国女人》，2018-01-08。
+- https://youcloud.com/report/s/R1s2qGx/ — 有米有数《抖音女士内衣·近30天内容作战报告》，数据窗口2026-09-26~2026-10-26。
+- https://www.heben.com.tw/tw/recommendation/3893 — 赫本塑身衣《塑身衣会瘦吗？3分钟搞懂原理，穿得住才有效》（品牌方页面）。
+- https://scjgj.sh.gov.cn/1072/20250627/2c984ad697a6779a0197aed159e115b1.html — 上海市市场监督管理局《抗菌性针织品消费提示》，2025-06-27。
+
+**索引（2026-12-09，browser_search结果文本，未逐页浏览器打开）：**
+- https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html — 健康第一线《文胸尺码总不合：底围和罩杯怎么量，穿多久该换新的》
+- https://www.mulinlingerie.cn/cup-size-guide.html — 沐霖内衣《文胸罩杯尺码选择指南》
+- https://www.ubbra.com/zh-hans/sister-size-calculator/ — UBBRA《姐妹尺码计算器及对照表》
+- https://shopbrabar.com/blogs/lets-talk/80-percent-women-wrong-bra-size-statistic-fact-check — “80%穿错尺码”溯源
+- https://www.researchgate.net/publication/10662303_An_investigation_of_the_suitability_of_bra_fit_in_women_referred_for_reduction_mammaplasty — 缩乳转诊女性文胸合身研究
+- https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1 — 京东消费决策中心《2026新款女士文胸：胸型、支撑与场景怎么权衡》
+- http://iask.fh21.com.cn/question/10090678.html — 复禾健康问答，齐鲁医院徐建威谈副乳疼痛
+- https://www.360doc.cn/article/1484668_218830366.html — 《副乳是什么？产生副乳要怎么办？》（转载百科类）
+- https://www.bohe.cn/article/view/2nacv592yk0zblp.html — 博禾医生，中国医科院整形外科医院钱瑾《乳房特别大又下垂怎么办》
+- https://cont.jd.com/content/997383?hy_entry=SEO_HypOtherContent — 京东健康《4细节拯救胸部下垂和缩水》
+- https://woman.thenest.com/does-fat-shift-before-you-lose-it.html — Does Fat Shift Before You Lose It?
+- https://beyoungaholic.com/can-shapewear-reshape-your-body-permanently/ — Can Shapewear Reshape Your Body Permanently?
+- https://beyoungaholic.com/can-shapewear-help-you-lose-weight/ — Can Shapewear Help You Lose Weight?
+- https://uptogo.com.tw/%e6%99%82%e5%b0%9a/%e6%9c%8d%e9%a3%be%e6%99%82%e5%b0%9a/%e5%85%a7%e8%a1%a3%e8%a4%b2-%e7%9d%a1%e8%a1%a3-%e8%a5%aa%e5%ad%90/%e5%85%a7%e8%a1%a3/%e7%9c%8b%e7%b7%8a%e8%ba%ab%e8%a1%a3%e6%9c%83%e7%98%a6%e5%97%8e%ef%bc%9f/ — UpToGo《穿紧身衣会瘦吗？》
+- https://www.99.com.cn/baike/nv/335089.htm — 99健康网《穿塑身内衣为什么会导致妇科病》
+- https://www.99.com.cn/baike/nv/366809.htm — 99健康网《女性经常穿性感内裤有哪些危害》
+- https://www.healthline.com/health/pregnancy/mom-butt — Healthline《Transforming Your Mom Butt into a Stronger Booty》
+- https://v3.miaaesthetics.com/conditions/mom-butt/ — Mia Aesthetics《Mom Butt: What Causes It & What Can Be Done About It》
+- https://www.acibademhealthpoint.com/blog/mom-butt-after-pregnancy-causes-and-body-changes/ — Acibadem《Mom Butt After Pregnancy》
+- https://legionathletics.com/mom-butt/ — Legion《Mom Butt: Why It Happens—and How to Fix It》
+- https://uptogo.com.tw/%e6%99%82%e5%b0%9a/%e6%9c%8d%e9%a3%be%e6%99%82%e5%b0%9a/%e7%82%ba%e4%bb%80%e9%ba%bc%e5%a5%b3%e7%94%9f%e5%96%9c%e6%ad%a1%e7%a9%bf%e4%b8%81%e5%ad%97%e8%a4%b2%ef%bc%9f/ — UpToGo《为什么女生喜欢穿丁字裤？》（四瓣臀语境）
+- https://www.agulloplasticsurgery.com/blog/understanding-double-butt-crease-deformity-causes-concerns-and-solutions/ — Agullo《Double Butt Crease Correction》
+- https://clinicaalegre.pt/en/problemas/gordura-nas-costas-e-na-zona-do-sutia — Clínica Alegre《Back and bra-line fat》
+- https://health.clevelandclinic.org/best-material-for-underwear — Cleveland Clinic《How Underwear Impacts Vaginal Health》
+- https://www.healthline.com/health/womens-health/underwear-hygiene?from=article_link — Healthline《8 Underwear Tips for Vaginal Health》
+- https://www.onmanorama.com/lifestyle/health/2025/10/05/how-often-replace-innerwear-health-experts-advice.html — Onmanorama《How often should you replace your innerwear?》
+- https://nv.99.com.cn/nyk/576849.htm — 99健康网《女性多久要换一次文胸》
+- https://www.sunwz.cn/4981.html — 养生常识网《内衣多久换新》
+- https://jingmu.net/html/baike/c7i3s0gyytm.html — 敬慕百科《莫代尔内裤和纯棉内裤哪个好》
+- https://www.cnblogs.com/L7Rain/p/23613696 — 品牌测评网《2026年大码内裤的检测口径与选料思路：A类标准、抗菌方法与品牌取舍》
+- https://www.sohu.com/a/1104089842_404215 — 搜狐《快检查你的内衣！有几个“A”？》（宋立丹解读抗菌等级）
+- https://finance.sina.cn/2024-04-26/detail-inatcshy6823071.d.html — 新浪财经/苏州市监《这5批次女士内衣慎穿戴 纤维含量均不合格》（2024年抽查）
+- https://www.ganhuoku.cn/archives/23044 — 广告人干货库《2020新电商违规营销案例》（广告法第16/17/28条案例汇编）
+- https://macmyths.com/spanx-vs-skims-which-shapewear-is-right-for-you/ — Spanx vs Skims比较
+- https://www.alibaba.com/product-insights/skims-vs-spanx-shapewear-does-kim-kardashians-brand-actually-hold-you-in-better.html — Skims vs Spanx比较
+
+**未找到来源：** “依姿轻塑形内衣”“伊洛缇私定塑形”——2026-12-09公开搜索无直接对应官网/产品页，仅见无关品牌伊姿韵、依姿独秀（见notes/source-05-index-batch.md）。
