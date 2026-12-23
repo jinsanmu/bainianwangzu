@@ -30,7 +30,7 @@
 
 已做成果：
 - 2026-11-29定稿。Logo是极简YIZI加依姿轻塑，无人物。主广告语轻轻地塑，塑而不束。体验语轻若无物，自然有型。品牌语自在，自有姿态。五大标准是轻肤、轻托、轻贴、轻塑、轻享。渠道主张让日常内衣，成为美容院的日常生意。YIZI FIT五步是懂她、选她、试她、美她、悦她。
-- 定稿图在本地 workspace/goals/brand-introduction/files/依姿轻塑定稿-2026-11-29/，这个目录共181个文件。
+- 定稿图在本地 workspace/goals/brand-introduction/files/依姿轻塑定稿-2026-11-29/，这个目录共12个文件。181是上一级目标目录的文件数。
 - 八大人群店内话术已交付，海报分造势邀约、依姿产品、门票三类。
 - 杭州内衣展品牌调研做过，有Muse内空间，无公开链接。
 
@@ -765,7 +765,7 @@
 
 链接：
 - 百年望族·家风家训（Muse内空间，无公开链接）
-- 仓库目录 bainian-wangzu（占位目录，无网页）
+- 仓库目录 books/bainian-wangzu/（占位页）：https://jinsanmu.github.io/bainianwangzu/books/bainian-wangzu/
 
 待老大定的事：
 - 孟母样板味儿对不对。确认前不批量往下写。
@@ -774,7 +774,7 @@
 下一步：
 - 老大确认味儿，再按74节逐节做。
 
-接手先看：先读课程总纲和孟母v2。仓库 bainian-wangzu 目录目前是占位，成果在本地。
+接手先看：先读课程总纲和孟母v2。仓库 books/bainian-wangzu/ 目前是占位页，成果在本地。
 
 ### 圣贤之声小程序（待老大定）
 页面：https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/shengxian-zhisheng.html
@@ -1138,8 +1138,8 @@
 - github.io只留同步。给老大看的整页投进聊天加附文件，更新后重新投。
 
 已做成果：
-- 仓库公开，main分支。盘点时全仓36个文件。顶层有README、index、封面图和apps、assets、books、magazine、stills、studio、tuopin、yizi八个目录。
-- tuopin目录活着，15个文件，电子书12月23日晚更新到244页。金句库12月23日晚同步到60条。其余目录多是占位说明。根索引已滞后。
+- 仓库公开，main分支。顶层有README、index、封面图和apps、assets、books、magazine、stills、studio、tuopin、yizi、annual-summary-2026九个目录。apps/和stills/打开是404，stills里有3张图没网页入口。
+- tuopin目录活着，15个文件，电子书12月23日晚更新到244页。金句库12月23日晚同步到60条。其余目录多是占位说明。根目录index.html是百年望族工程官网页，进不了各项目目录，资料库索引看index.md。
 - 本总结站发布在 annual-summary-2026 目录，就是补这一课。
 
 现状：仓库已连，本总结站已发布。
@@ -1147,7 +1147,7 @@
 待完善什么：Ando工作区接入、索引补录。
 
 链接：
-- 公开站总入口：https://jinsanmu.github.io/bainianwangzu/
+- 资料库索引 index.md：https://jinsanmu.github.io/bainianwangzu/index.md
 - 本总结站：https://jinsanmu.github.io/bainianwangzu/annual-summary-2026/
 
 待老大定的事：
