@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="内衣文化到底解决什么：材质安全、肤感不刺激、版型合身、长期管理脂肪；副乳、妈妈臀、四瓣臀、西瓜套模子，附门店全年轻量打法。">
+<link rel="icon" href="data:,">
+<title>内衣文化节调研与全年方案</title>
+<style>
+:root{
+  --bg:#fbf9f7; --surface:#ffffff; --surface2:#f4efeb; --ink:#1d1a18; --ink2:#5c5550; --ink3:#8a817a;
+  --line:#e6ddd6; --red:#9b1c2e; --red-soft:#fbeef0; --gold:#b07d2b; --gold-soft:#fbf3e2;
+  --green:#1f6b4a; --green-soft:#eaf4ee; --amber:#8a5a00; --amber-soft:#fdf3d7;
+  --danger:#b42318; --danger-soft:#fdf0ef; --radius:14px;
+  --shadow:0 1px 3px rgba(60,30,20,.06),0 8px 24px rgba(60,30,20,.05);
+}
+@media (prefers-color-scheme: dark){
+  html{background:#171412}
+  :root{ --bg:#171412; --surface:#221e1b; --surface2:#2a2522; --ink:#f2ece8; --ink2:#c9beb6; --ink3:#9a8f87;
+    --line:#3a332e; --red:#e88a97; --red-soft:#331d22; --gold:#d9a44a; --gold-soft:#332a18;
+    --green:#7fc9a3; --green-soft:#1d2f27; --amber:#e5b95c; --amber-soft:#332b16;
+    --danger:#f08a80; --danger-soft:#3a1f1d; --shadow:0 1px 3px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#fbf9f7}
+body{margin:0;min-height:100vh;background:#fbf9f7;background:var(--bg);color:#1d1a18;color:var(--ink);font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline}
+button,[role="button"],summary{min-height:2.25rem}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px 72px}
+h1,h2,h3{line-height:1.3;margin:0}
+h2{font-size:26px;font-weight:800;letter-spacing:.01em}
+h3{font-size:17px;font-weight:700}
+p{margin:0}
+.small{font-size:13px;color:var(--ink2)}
+.muted{color:var(--ink2)}
+.src{font-size:12px;color:var(--ink3)}
+.src a{color:var(--ink3);text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+
+/* ---------- hero ---------- */
+.hero{padding:44px 0 8px}
+.hero .kicker{display:inline-flex;align-items:center;gap:8px;background:var(--red-soft);color:var(--red);font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px}
+.hero h1{font-size:clamp(32px,6vw,50px);font-weight:900;letter-spacing:.02em;margin:16px 0 10px}
+.hero .lede{font-size:18px;color:var(--ink2);max-width:44em}
+.timeline{display:flex;flex-wrap:wrap;gap:0;margin:26px 0 6px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.timeline .step{flex:1 1 220px;padding:16px 18px;position:relative}
+.timeline .step + .step{border-left:1px solid var(--line)}
+.timeline .when{font-size:12px;font-weight:800;color:var(--red);letter-spacing:.08em}
+.timeline .what{font-weight:800;font-size:16px;margin:2px 0}
+.timeline .desc{font-size:13px;color:var(--ink2)}
+@media(max-width:640px){.timeline .step + .step{border-left:none;border-top:1px solid var(--line)}}
+
+/* ---------- nav ---------- */
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:22px -20px 0;padding:10px 20px}
+nav.toc .row{display:flex;gap:8px;flex-wrap:wrap;padding-bottom:2px}
+nav.toc a{flex:0 0 auto;font-size:14px;font-weight:600;color:var(--ink2);padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:var(--surface);min-height:2.25rem;display:inline-flex;align-items:center}
+nav.toc a:hover{color:var(--red);border-color:var(--red);text-decoration:none}
+
+section{padding:40px 0 4px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.sec-head .no{font-size:13px;font-weight:900;color:var(--red);background:var(--red-soft);border-radius:8px;padding:3px 9px}
+.sec-sub{color:var(--ink2);max-width:46em;margin-bottom:18px}
+
+/* ---------- lingerie culture chapter ---------- */
+.bigline{font-size:clamp(24px,4.5vw,36px);font-weight:900;line-height:1.35;margin:4px 0 8px}
+.bigline em{font-style:normal;color:var(--red)}
+.fourq{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}
+@media(max-width:900px){.fourq{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.fourq{grid-template-columns:1fr}}
+.fq{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.fq .qn{font-size:12px;font-weight:900;color:var(--gold);letter-spacing:.08em}
+.fq h3{margin:6px 0}
+.fq p{font-size:14px;color:var(--ink2)}
+.fq .check{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:13.5px}
+.fq .check b{color:var(--red)}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media(max-width:760px){.vs{grid-template-columns:1fr}}
+.vscol{border-radius:var(--radius);padding:18px 20px;border:1px solid var(--line)}
+.vscol.yes{background:var(--green-soft)}
+.vscol.no{background:var(--danger-soft)}
+.vscol h3{margin-bottom:8px}
+.vscol.yes h3{color:var(--green)} .vscol.no h3{color:var(--danger)}
+.vscol ul{margin:0;padding-left:19px;font-size:14.5px}
+.vscol li{margin:4px 0}
+.mold{display:flex;align-items:stretch;gap:10px;margin-top:14px}
+.mold .mstep{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center;box-shadow:var(--shadow)}
+.mold .mstep .shape{font-size:30px;line-height:1.2}
+.mold .mstep h3{margin:6px 0 4px;font-size:16px}
+.mold .mstep p{font-size:13.5px;color:var(--ink2)}
+.mold .arrow{align-self:center;font-size:22px;font-weight:900;color:var(--red);flex:0 0 auto}
+@media(max-width:700px){.mold{flex-direction:column}.mold .arrow{transform:rotate(90deg)}}
+.script{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.script h3{margin-bottom:8px}
+.script p{font-size:15px;margin:6px 0}
+.script p::before{content:"“";color:var(--red);font-weight:900}
+.script p::after{content:"”";color:var(--red);font-weight:900}
+.subh{margin:28px 0 8px;font-size:20px}
+
+/* ---------- verdict cards ---------- */
+.verdicts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:860px){.verdicts{grid-template-columns:1fr}}
+.vcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.vcard .tag{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--red)}
+.vcard h3{margin:8px 0 8px;font-size:19px}
+.vcard p{font-size:14.5px;color:var(--ink2)}
+.vcard strong{color:var(--ink)}
+.callout{margin-top:14px;background:var(--danger-soft);border:1px solid color-mix(in srgb,var(--danger) 30%,transparent);border-radius:var(--radius);padding:18px 20px}
+.callout h3{color:var(--danger);margin-bottom:6px}
+.callout p{font-size:14.5px}
+.notdo{margin-top:14px;background:var(--amber-soft);border:1px solid color-mix(in srgb,var(--amber) 30%,transparent);border-radius:var(--radius);padding:18px 20px}
+.notdo h3{color:var(--amber);margin-bottom:6px}
+.notdo p{font-size:14.5px}
+
+/* ---------- mechanics ---------- */
+.mechs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.mechs{grid-template-columns:1fr}}
+.mech{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.mech .mn{font-size:12px;font-weight:900;color:var(--gold);letter-spacing:.08em}
+.mech h3{margin:6px 0 6px;font-size:18px}
+.mech p{font-size:14px;color:var(--ink2)}
+.mech ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--ink2)}
+.mech li{margin:3px 0}
+.mech .proof{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--ink)}
+.mech .proof b{color:var(--red)}
+
+/* ---------- generic stacking tables ---------- */
+.twrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+table.dt{width:100%;border-collapse:collapse;font-size:14px;min-width:680px}
+table.dt th,table.dt td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.dt th{background:var(--surface2);font-size:13px}
+table.dt td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:680px){
+  .twrap{overflow-x:visible}
+  table.dt{min-width:0}
+  table.dt thead{display:none}
+  table.dt,table.dt tbody,table.dt tr,table.dt td{display:block;width:100%}
+  table.dt tr{padding:12px 14px;border-bottom:1px solid var(--line)}
+  table.dt td{border-bottom:none;padding:2px 0}
+  table.dt td.n{white-space:normal}
+  table.dt td::before{content:attr(data-l)"：";font-weight:800;color:var(--ink3);font-size:12px}
+  table.dt td:first-child::before{content:""}
+  table.dt td:first-child{font-weight:700;font-size:15px;margin-bottom:4px}
+}
+
+/* ---------- A5 card ---------- */
+.a5{background:var(--surface);border:2px dashed color-mix(in srgb,var(--gold) 55%,transparent);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.a5 .a5head{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:14px}
+.a5 .a5head h3{font-size:19px}
+.a5grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px}
+@media(max-width:760px){.a5grid{grid-template-columns:1fr}}
+.a5grid h4{margin:0 0 6px;font-size:15px;color:var(--red)}
+.a5grid ol,.a5grid ul{margin:0;padding-left:19px;font-size:14px;color:var(--ink2)}
+.a5grid li{margin:3px 0}
+.a5grid p{font-size:14px;color:var(--ink2)}
+.caution{margin-top:14px;background:var(--amber-soft);border-radius:10px;padding:12px 16px;font-size:14px}
+.caution b{color:var(--amber)}
+
+/* ---------- ladder / steps ---------- */
+.ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:860px){.ladder{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.ladder{grid-template-columns:1fr}}
+.lstep{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;position:relative;box-shadow:var(--shadow)}
+.lstep .lv{font-size:12px;font-weight:900;color:var(--gold);letter-spacing:.08em}
+.lstep h3{margin:6px 0 6px;font-size:16px}
+.lstep p{font-size:13.5px;color:var(--ink2)}
+.lstep .price{margin-top:10px;font-weight:800;color:var(--red);font-size:14px}
+
+/* ---------- ranked list ---------- */
+.ranked{display:flex;flex-direction:column;gap:10px}
+.rk{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;box-shadow:var(--shadow);align-items:flex-start}
+.rk .num{flex:0 0 40px;height:40px;border-radius:12px;background:var(--red-soft);color:var(--red);font-size:19px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.rk h3{font-size:16px}
+.rk p{font-size:14px;color:var(--ink2)}
+.rk .why{font-size:13px;color:var(--ink3);margin-top:2px}
+
+/* ---------- culture / ambassador grid ---------- */
+.culture{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.culture{grid-template-columns:1fr}}
+.ccard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.ccard h3{margin-bottom:6px}
+.ccard p{font-size:14px;color:var(--ink2)}
+.ccard ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--ink2)}
+.ccard li{margin:3px 0}
+.ccard .big{font-size:24px;font-weight:900;color:var(--red)}
+
+/* ---------- chart / prices ---------- */
+.chartbox{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+.chartbox h3{margin-bottom:4px}
+.chartbox svg{width:100%;height:auto;display:block;margin-top:10px;overflow:visible}
+.axis-note{font-size:12px;color:var(--ink3);margin-top:8px}
+table.prices{width:100%;border-collapse:collapse;font-size:14px;margin-top:14px}
+table.prices th,table.prices td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.prices th{font-size:12px;color:var(--ink3);letter-spacing:.05em;font-weight:700}
+table.prices td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(max-width:640px){table.prices td.n{white-space:normal}}
+
+/* ---------- red lines table ---------- */
+.rl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);box-shadow:var(--shadow)}
+table.rl{width:100%;border-collapse:collapse;font-size:14px;min-width:620px}
+table.rl th,table.rl td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.rl th{background:var(--surface2);font-size:13px}
+table.rl td.bad{color:var(--danger)}
+table.rl td.good{color:var(--green)}
+@media(max-width:640px){
+  .rl-wrap{overflow-x:visible}
+  table.rl{min-width:0}
+  table.rl thead{display:none}
+  table.rl,table.rl tbody,table.rl tr,table.rl td{display:block;width:100%}
+  table.rl tr{padding:12px 14px;border-bottom:1px solid var(--line)}
+  table.rl td{border-bottom:none;padding:2px 0}
+  table.rl td.bad::before{content:"✕ 不能说：";font-weight:800}
+  table.rl td.good::before{content:"✓ 这样说：";font-weight:800}
+}
+.lawgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+@media(max-width:860px){.lawgrid{grid-template-columns:1fr}}
+.law{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.law .art{font-weight:900;color:var(--red);font-size:14px}
+.law p{font-size:13.5px;color:var(--ink2);margin-top:4px}
+.courtgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media(max-width:760px){.courtgrid{grid-template-columns:1fr}}
+.court{background:var(--danger-soft);border:1px solid color-mix(in srgb,var(--danger) 25%,transparent);border-radius:var(--radius);padding:18px 20px}
+.court h3{color:var(--danger);font-size:16px;margin-bottom:6px}
+.court p{font-size:14px}
+.court .big{font-size:26px;font-weight:900;color:var(--danger)}
+.dont{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+@media(max-width:640px){.dont{grid-template-columns:1fr}}
+.dont li{font-size:14.5px;padding:9px 12px;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.dont li::before{content:"✕ ";color:var(--danger);font-weight:900}
+.warnline{margin-top:12px;background:var(--amber-soft);border-radius:10px;padding:12px 16px;font-size:14px}
+.warnline b{color:var(--amber)}
+
+/* ---------- open questions ---------- */
+.openq{background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent);border-radius:var(--radius);padding:20px}
+.openq h3{margin-bottom:8px}
+.openq ul{margin:0;padding-left:20px;font-size:15px}
+.openq li{margin:5px 0}
+.gaps{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-top:12px}
+.gaps ul{margin:6px 0 0;padding-left:20px;font-size:14px;color:var(--ink2)}
+.gaps li{margin:4px 0}
+
+footer{margin-top:44px;border-top:1px solid var(--line);padding-top:18px}
+footer .srcs{columns:2;column-gap:28px;font-size:12.5px;color:var(--ink3)}
+@media(max-width:640px){footer .srcs{columns:1}}
+footer .srcs p{margin:0 0 6px;break-inside:avoid}
+footer a{color:var(--ink2);text-decoration:underline;text-underline-offset:2px;word-break:break-all}
+.qtag{display:inline-block;font-size:12px;font-weight:800;padding:2px 8px;border-radius:999px;background:var(--red-soft);color:var(--red);margin-bottom:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="kicker">第四轮补充 · 体雕品牌全搜集 · 2026年12月9日整理</span>
+  <h1>内衣文化节：门店只做轻活，全年都能搞</h1>
+  <p class="lede">第一轮调研有个大问题：沙龙、晚会这些打法，门店自己根本办不动，交付太重。这一版全部推翻重来——只留一对一、走进店就能做的轻动作：<strong>免费量体检查、3 平米陈列、以旧换新回收箱、带朋友和打卡</strong>。四个动作换个主题，一年四季、每个节日都能接着搞。这一版先把根讲清：<strong>到底什么是内衣文化，真正的内衣要解决什么问题</strong>——材质安全、肤感、会不会刺激皮肤、版型能不能把脂肪管理好。脂肪管理就是长期管理，坚持穿、坚持拨肉、坚持换码，穿上行，脱下也行。</p>
+  <div class="timeline">
+    <div class="step">
+      <div class="when">2026年12月28—29日 · 沈阳</div>
+      <div class="what">年会盛典上宣布</div>
+      <div class="desc">依洛缇年度盛典发布内衣文化节，同步给门店发整套物料：回收箱、券、陈列卡、文化卡、话术卡。</div>
+    </div>
+    <div class="step">
+      <div class="when">2027年1月 · 启动月</div>
+      <div class="what">只上三件套，先跑通</div>
+      <div class="desc">免费量体检查＋以旧换新回收箱＋3 平米陈列。别的先不加，把这三件做熟。</div>
+    </div>
+    <div class="step">
+      <div class="when">2027年全年 · 四季滚动</div>
+      <div class="what">动作不变，主题月月换</div>
+      <div class="desc">春节红色、女神节、母亲节、618、七夕、双11、年末——换陈列、换主推款、换一张卡，门店不用重新学。</div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="本页目录">
+  <div class="row">
+    <a href="#verdict">先看结论</a>
+    <a href="#culture">什么是内衣文化</a>
+    <a href="#brands">体雕品牌全搜集</a>
+    <a href="#mech">四个核心动作</a>
+    <a href="#tradein">以旧换新</a>
+    <a href="#card">文化卡（A5）</a>
+    <a href="#ambassador">顾客推广人</a>
+    <a href="#calendar">全年日历</a>
+    <a href="#ranked">最轻的10个打法</a>
+    <a href="#starter">1月启动包</a>
+    <a href="#price">价格情报</a>
+    <a href="#redline">红线</a>
+    <a href="#open">待定与未核实</a>
+  </div>
+</nav>
+
+<!-- ============ 1 结论 ============ -->
+<section id="verdict">
+  <div class="sec-head"><span class="no">01</span><h2>先看结论：这一版只做门店办得动的</h2></div>
+  <p class="sec-sub">判断标准就一条：一个店员、一天之内、不用搭台、不用备餐、不用请人，能不能做完。过不了这一关的，全部砍掉。</p>
+  <div class="verdicts">
+    <div class="vcard">
+      <div class="tag">结论一</div>
+      <h3>全年就靠四个动作滚动</h3>
+      <p><strong>免费量体检查</strong>（5—15 分钟，隔着衣服量）、<strong>3 平米陈列</strong>（每月换一款主推＋一张卡）、<strong>以旧换新回收箱</strong>（柜台上一个箱子＋一本券）、<strong>带朋友／打卡</strong>（老顾客领新顾客进门）。这四件全有国际品牌在跑，不是咱们自己想的，见下面各节出处。</p>
+    </div>
+    <div class="vcard">
+      <div class="tag">结论二</div>
+      <h3>最强的引擎：以旧换新＋量体，绑在一起</h3>
+      <p>旧内衣是顾客<strong>进门的理由</strong>，量体是<strong>试穿的理由</strong>，量出新尺码是<strong>买的理由</strong>。意大利品牌 Intimissimi 2010 年做旧文胸回收，活动后几周里<strong>三到四成的销售都用上了回收抵扣</strong>——这是这次调研里找到的、以旧换新真正带动购买的最硬证据（注意：那是一次 6 周的限时活动，不是常年项目）。</p>
+    </div>
+    <div class="vcard">
+      <div class="tag">结论三</div>
+      <h3>「文化」不用讲课，一张卡讲完</h3>
+      <p>怎么穿才对、版型合不合身、身材为什么会变、怎么洗、什么时候该换——全印在一张 A5 卡上，量体那 5 分钟顺口就教了。顾客穿上之后，再请她当<strong>内衣文化推广人</strong>：讲自己的故事、带朋友来量体。顾客帮顾客，比店员说一百句都管用。</p>
+    </div>
+  </div>
+  <div class="notdo">
+    <h3>明确不做：沙龙、晚会、课堂，一个都不让门店办</h3>
+    <p>第一轮调研里那套美容院终端晚会模板（18:30—21:00，员工表演、颁奖、内衣秀、现场交定金、美导驻店 3 天）这次<strong>明确排除</strong>，只留在这里当反面参照：它要搭台、要排练、要备餐、要请人，小店办一次元气大伤，办完还得靠「找托下定金」撑气氛——那本身就是虚假营销。这一版里所有动作，都是一个店员在柜台边就能完成的。</p>
+    <p class="src" style="margin-top:8px">被排除的旧模板来源：<a href="https://www.ybwyl.com/shiyongwen/huodongfangan/48218.html">ybwyl.com 美容院三八活动方案模板</a>（无日期，模板性质，仅作「不要这样做」的例证）</p>
+  </div>
+  <div class="callout">
+    <h3>⚠ 红线先说在前面：「身材管理器」那套高价卖法，法院已经判了全额退款</h3>
+    <p>湖北枣阳一家店 24 套「身材管理器」收了 <strong>119,800 元</strong>，宣传「重塑身形」，法院判退全款。广州花都一个案子，顾客花 44,990 元买的「高科技定制」，其实是带尺码标的标准码，同款在阿里巴巴只要 330 元一套。咱们这个节必须反着来：<strong>价格印出来、定制是什么就说什么、发票正经开、退换条款白纸黑字。</strong>详细红线见第 12 节。</p>
+    <p class="src" style="margin-top:8px">来源：网易号报道（枣阳案）<a href="https://www.163.com/dy/article/KOAUEI8J053469LG.html">163.com</a>；广州花都（2020）粤0114民初2828号案 <a href="https://item.wusiku.top/A/fb/5b/22/vm.htm">wusiku.top</a></p>
+  </div>
+</section>
+
+<!-- ============ 2 什么是内衣文化 ============ -->
+<section id="culture">
+  <div class="sec-head"><span class="no">02</span><h2>到底什么是内衣文化？先把四件事解决好</h2></div>
+  <p class="bigline">最贴身的，<em>最不该将就。</em><br>贴我的身，依我的心。</p>
+  <p class="sec-sub">内衣文化不是多办一场活动，也不是多喊一句口号。说到底就一件事：<strong>让女人知道，真正贴身穿的内衣，要替她解决什么问题。</strong>材质安不安全，贴在皮肤上一天舒不舒服，会不会痒、会不会刺激，版型能不能把胸、背、腰、腹、臀的肉收顺——这四件没解决，穿多少件都是将就。2016 年《中国女性内衣调研报告》里，72% 的女性觉得没穿到舒适的内衣，88% 不太清楚怎么选适合自己的（这是 2018 年文章引用的 2016 年调查，数据已旧，只能说明「不会选」这个问题长期存在，不能当 2026 年的现状数字）。</p>
+  <p class="src">来源：网易槽值《被捧上天的聚拢内衣，忽悠了多少中国女人》（2018-01-08）<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">163.com</a></p>
+
+  <div class="fourq">
+    <div class="fq"><div class="qn">第一件 · 材质安全</div><h3>贴身的东西，先问安不安全</h3><p>内衣一天贴身十几个小时。面料成分是什么、执行什么标准、安全类别哪一类、有没有检测报告——这四样说不清，再好看也不能贴身穿。掉色的、成分标和实测对不上的，是抽检里最常见的不合格。</p><div class="check"><b>店里怎么查：</b>看吊牌和成分标，索看检测报告，不听「零甲醛、零刺激」。</div></div>
+    <div class="fq"><div class="qn">第二件 · 肤感</div><h3>舒服不是软，是不闷、不勒、不跑</h3><p>透气、吸湿、干得快，穿一天不黏、不闷、不磨。化纤夏天可能让皮肤过敏、起疹子；纯棉吸汗亲肤，但干得慢、出汗多了易闷黏。没有一种面料全能，要按部位和季节选。</p><div class="check"><b>店里怎么查：</b>上手摸、贴身试，问清大身和底裆分别是什么料。</div></div>
+    <div class="fq"><div class="qn">第三件 · 不刺激皮肤</div><h3>痒、红、勒痕，都是信号</h3><p>过紧、罩杯过小、钢圈顶压、厚海绵不透气、染料掉色、甲醛和 pH 超标，都可能刺激皮肤。紧身内裤闷湿，还可能刺激外阴。穿上痒、脱下全是印子，不是「忍忍就习惯了」，是这件不适合你。</p><div class="check"><b>店里怎么查：</b>试穿看勒痕，回家先水洗再穿；持续红肿疼痛就医，不靠换内衣治。</div></div>
+    <div class="fq"><div class="qn">第四件 · 版型塑形</div><h3>把脂肪收顺，靠版型不靠勒</h3><p>真正的塑形，是版型贴合曲线：底围承托、罩杯包覆、侧比收住腋下和后背、臀杯包住臀型。肉被收进该在的位置，线条顺了。脂肪管理就是长期管理：坚持穿、坚持拨肉、坚持换码，穿上行，脱下也行。</p><div class="check"><b>店里怎么查：</b>量体、试穿、照镜子，看肉是被包住，还是被挤出去。</div></div>
+  </div>
+
+  <div class="vs">
+    <div class="vscol yes"><h3>✓ 真正的内衣能做的</h3><ul>
+      <li>承托、减少晃动和肩颈负担，让外衣线条更顺</li>
+      <li>包覆腋下与后背的肉，视觉上更平整</li>
+      <li>收腹、提臀、抚平断层，长期管理全身脂肪</li>
+      <li>透气吸湿，减少摩擦与闷热</li>
+      <li>提醒人挺胸收腹（姿势提示）</li>
+    </ul></div>
+    <div class="vscol no"><h3>✕ 内衣做不到的（不要承诺）</h3><ul>
+      <li>增大或缩小乳房体积、升杯、二次发育</li>
+      <li>纠正先天副乳、治疗副乳</li>
+      <li>燃脂、减重、矫正骨盆</li>
+      <li>治疗乳腺增生、妇科炎症、宫寒痛经</li>
+      <li>替代运动，替代医生指导下的术后加压衣</li>
+    </ul></div>
+  </div>
+  <p class="small" style="margin-top:10px">一句话说清：<strong>脂肪管理就是长期管理。</strong>西瓜套什么模子，就长成什么形状；臀部、胸部、腰部、腹部、背部，全身的脂肪都是一样的道理。坚持穿、坚持拨肉、坚持换码，穿上行，脱下也行。</p>
+
+  <h3 class="subh">我们常穿的内衣，正在怎样伤身材和健康</h3>
+  <p class="muted" style="font-size:15px">不是内衣本身有毒，是<strong>穿错、穿紧、穿不透气</strong>在伤人。过紧、罩杯过小、钢圈过紧，可能影响血液循环与淋巴回流；乳头与内衣摩擦可能引起乳管问题。有医生在采访中说穿戴不合适会增加乳腺疾病发病率——这是医生个人接受采访的说法，不是流行病学定论，店里不要拿它当因果证据吓顾客。同样要划清：<strong>目前没有证据表明穿文胸与乳腺癌有直接因果关系</strong>，不要用「致癌」恐吓，也不要反向承诺「防癌」。紧身内裤闷湿，分泌物聚积、散不出去，可刺激外阴；磨破皮肤可致皮炎。版型要贴身管理脂肪，不是靠勒、靠挤。</p>
+  <p class="src" style="margin-top:6px">来源：<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">网易槽值（163.com）</a>；<a href="https://www.99.com.cn/baike/nv/335089.htm">99健康网引南京市妇幼保健院专家</a>；<a href="https://www.99.com.cn/baike/nv/366809.htm">99健康网紧身内裤汇总</a></p>
+
+  <div class="culture" style="margin-top:16px">
+    <div class="ccard">
+      <h3>副乳：先分真假，再谈内衣</h3>
+      <p><strong>真副乳是先天的。</strong>胚胎期腋窝到腹股沟一线有 6—8 组乳腺始基，退化不全就成副乳，多见腋下，发生率约 2%—6%，有遗传倾向；会随月经、妊娠、哺乳明显变化甚至疼痛的，更可能是真副乳，鉴别靠彩超。既然是先天的，内衣纠正不了。</p>
+      <p style="margin-top:6px"><strong>腋下那坨「假性副乳」多是后天的：</strong>脂肪堆积，加上内衣尺寸不合、罩杯包覆不足，把肉挤向腋下。版型不对、包不住，挤出来的就更明显；已经有的，管理不到位看着更严重。合身内衣把腋下与侧比的肉包进来、拨进杯里，长期管理，<strong>腋下和侧比就平整了</strong>。过紧衣物长期摩擦压迫副乳区域可能引发疼痛，要换合身衣物；持续疼痛或有肿块，去乳腺外科。</p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">163.com（真副乳发生率与鉴别）</a>；<a href="https://www.360doc.cn/article/1484668_218830366.html">360doc 转载百科（假性副乳，证据等级低，仅解释民间概念）</a>；<a href="http://iask.fh21.com.cn/question/10090678.html">复禾健康问答，齐鲁医院徐建威</a></p>
+    </div>
+    <div class="ccard">
+      <h3>小胸怎么显大，大胸怎么减负</h3>
+      <p><strong>小胸显大是视觉和杯型问题，不是让胸变大。</strong>想显饱满，优先看 1/2 或 3/4 罩杯里的聚拢款；不要为显大选大罩杯，空杯、移位、不服帖，反而不好看。想显大可以选聚拢、加厚款，但尺码一定要合身。</p>
+      <p style="margin-top:6px"><strong>大胸减负靠结构，不靠勒紧：</strong>宽肩带、全罩杯、承托力好的文胸，避免细肩带勒肩；运动时穿专业运动内衣，减少晃动对库珀韧带（悬韧带）的牵拉；夜间不适可考虑无钢圈、柔软的睡眠内衣。至于下垂，北京协和医院乳腺外科主任孙强说得很直：下垂主因是皮肤与韧带松弛，一般要用手术纠正，用乳罩托起来能减轻皮肤压力，但作用不大。合身文胸承托住脂肪，不让它继续往下走，也减轻坠胀与肩颈负担。</p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1">京东消费决策中心 2026 文胸指南</a>；<a href="https://www.mulinlingerie.cn/cup-size-guide.html">沐霖罩杯尺码指南</a>；<a href="https://www.bohe.cn/article/view/2nacv592yk0zblp.html">博禾医生，中国医科院整形外科医院钱瑾</a>；<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">163.com 引协和孙强</a></p>
+    </div>
+  </div>
+
+  <h3 class="subh">版型不对，全身的肉都被挤错地方</h3>
+  <p class="muted" style="font-size:15px">臀部、胸部、腰部、腹部、背部，道理是一样的：<strong>版型包不住的地方，肉就被挤到版型外面去。</strong>脂肪你不管理，它就随着版型游离；版型对了，长期管理，肉就回到该在的地方。</p>
+  <div class="twrap" style="margin-top:12px">
+    <table class="dt">
+      <thead><tr><th>部位</th><th>版型不对时</th><th>版型合身、长期管理时</th></tr></thead>
+      <tbody>
+        <tr><td>胸部</td><td data-l="版型不对">罩杯小、包覆不足，肉溢向腋下成「假性副乳」；罩杯大则空杯起皱</td><td data-l="版型合身">底围承托、罩杯装满不溢，肉拨进杯里，线条顺</td></tr>
+        <tr><td>背部</td><td data-l="版型不对">底围过紧，后背勒出褶皱和断层，越紧越明显</td><td data-l="版型合身">底围水平贴身、侧比加宽，轮廓减淡（消不掉脂肪本身）</td></tr>
+        <tr><td>腰腹</td><td data-l="版型不对">腰头卷边、勒肉，脂肪向上下挤出，穿紧身衣一道沟</td><td data-l="版型合身">宽边高腰、不卷边，腰腹线条平整</td></tr>
+        <tr><td>臀部</td><td data-l="版型不对">内裤边缘勒出四瓣痕，臀肉被压扁或挤出断层</td><td data-l="版型合身">臀杯包住臀型、腿口不勒，托住而不是压扁</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src" style="margin-top:8px">来源：背部文胸线褶皱成因 <a href="https://clinicaalegre.pt/en/problemas/gordura-nas-costas-e-na-zona-do-sutia">Clínica Alegre</a>；其余为合身标准与内裤版型核查，见本节下文出处。</p>
+
+  <h3 class="subh">合身先量两个数：下围定承托，罩杯定容积</h3>
+  <p class="muted" style="font-size:15px"><strong>下胸围（底围）</strong>贴乳房下缘水平绕一圈，贴住皮肤不勒肉，呼气末读数，重复 2—3 次取平均；量出 73cm 多数品牌取 75，78cm 取 80，往上靠一档，具体看品牌尺码表。<strong>上胸围</strong>过乳房最丰满点绕一圈，胸型偏下垂的直立量一次、再前倾 45° 量一次取平均。完整尺码＝下围数字＋罩杯字母，如 75B 是下围 75cm、上下围差 12.5cm。下围每 5cm 一码，罩杯每 2.5cm 一级；各品牌版型有出入，同 C 杯不同品牌可差半杯，所以量完还要试。</p>
+  <table class="prices">
+    <thead><tr><th>上下胸围差</th><th>罩杯</th><th>姐妹尺码（杯容相近，调松紧用）</th></tr></thead>
+    <tbody>
+      <tr><td>约 10cm</td><td>A</td><td>75B 的姐妹码＝70C＝80A</td></tr>
+      <tr><td>约 12.5cm</td><td>B</td><td>80C 的姐妹码＝75D＝85B</td></tr>
+      <tr><td>约 15cm</td><td>C</td><td>规则：下围小一码、罩杯大一码，杯容基本不变</td></tr>
+      <tr><td>约 17.5cm</td><td>D</td><td>缺货替代、调松紧可以；掩盖罩杯本身不合，不行</td></tr>
+      <tr><td>约 20cm</td><td>E</td><td>罩杯溢出、空着、太浅太高，换底围解决不了</td></tr>
+    </tbody>
+  </table>
+  <p class="small" style="margin-top:10px"><strong>谁承担支撑：底围承担大部分，肩带只是微调。</strong>底围 75 的人图舒服买 80，穿着穿着整件往上跑，罩杯再大也压不住。新内衣从最外侧背扣开始扣，穿松了往里挪；一件新的就得扣最里侧，说明从一开始就不合身。试穿看三处：底围水平不爬、能塞两根手指；罩杯不空不溢、钢圈不压胸；肩带留一根手指。鸡心贴合胸骨，不顶肉、不浮空。跑步跳绳换专业运动内衣，普通文胸不够用。</p>
+  <p class="src" style="margin-top:6px">来源：<a href="https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html">健康第一线文胸尺码指南</a>；<a href="https://www.mulinlingerie.cn/cup-size-guide.html">沐霖罩杯尺码指南</a>；<a href="https://www.ubbra.com/zh-hans/sister-size-calculator/">UBBRA 姐妹尺码计算器</a>；<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">163.com（鸡心、罩杯雷区）</a></p>
+  <div class="warnline"><b>「80% 女性穿错尺码」不要当事实讲。</b>溯源下来，最常被引的是 30 人小样本研究（18—26 岁、有胸痛主诉，80% 穿错）和零售商内部试穿数据；多个研究确实发现多数人穿错或不适，但具体百分比因人群和判定标准而异，不能推广到全体女性。店里开场可以说「很多人一直穿错，量一下就知道」，不要报这个数字当定论。</div>
+  <p class="src" style="margin-top:6px">来源：<a href="https://shopbrabar.com/blogs/lets-talk/80-percent-women-wrong-bra-size-statistic-fact-check">Shop Bra Bar 溯源</a>；<a href="https://www.researchgate.net/publication/10662303_An_investigation_of_the_suitability_of_bra_fit_in_women_referred_for_reduction_mammaplasty">缩乳转诊女性合身研究（高度选择人群）</a></p>
+
+  <h3 class="subh">内裤和臀型：妈妈臀、四瓣臀，到底怎么来的</h3>
+  <div class="culture">
+    <div class="ccard">
+      <h3>妈妈臀：不是内裤造成的</h3>
+      <p>「妈妈臀」<strong>不是医学诊断</strong>，是社交媒体对产后臀部变扁、变大或下垂的统称。主因叠在一起：激素变化影响脂肪分布与结缔组织；孕期重心前移，骨盆前倾、夹臀姿势让臀肌失用萎缩；体重快速增减让皮肤弹性和肌肉张力变化；久坐、哺乳期脂肪动员也有份。改善要<strong>臀肌训练＋姿势管理＋循序渐进恢复</strong>，再加上内裤版型的长期管理。合身高腰内裤包住臀型、托住臀部脂肪，坚持穿、坚持换码，腰腹与臀线就收得平整。</p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://www.healthline.com/health/pregnancy/mom-butt">Healthline</a>；<a href="https://www.acibademhealthpoint.com/blog/mom-butt-after-pregnancy-causes-and-body-changes/">Acibadem</a>；<a href="https://v3.miaaesthetics.com/conditions/mom-butt/">Mia Aesthetics</a>；<a href="https://legionathletics.com/mom-butt/">Legion</a></p>
+    </div>
+    <div class="ccard">
+      <h3>四瓣臀：多半是内裤勒出来的痕</h3>
+      <p>大众说的「四瓣臀」，多指普通三角裤、平口裤的边缘，在紧身裤、瑜伽裤下把臀肉勒出四瓣的视觉痕——抖音评论区原话就是「瑜伽裤要配无痕内裤吧？那勒成四瓣你敢穿？」这和医学上的「双臀纹」不是一回事，后者主因遗传、老化、体重波动，纠正需手术，不是内裤造成、也不是内裤能治。</p>
+      <p style="margin-top:6px"><strong>内裤真正能管的：</strong>腰头不卷边、腿口不勒肉、底裆不卡裆、面料有回弹，把臀部<strong>托住而不是压扁</strong>。紧身、弹性差、尺码偏小的内裤把脂肪向上下挤出，造成断层与勒痕；合身、无痕、宽边、高腰的款式，线条更顺。版型和面料没包住臀型，臀肉就被挤到版型外面；包住了、长期管理，臀部脂肪就按版型走。</p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://uptogo.com.tw/%e6%99%82%e5%b0%9a/%e6%9c%8d%e9%a3%be%e6%99%82%e5%b0%9a/%e7%82%ba%e4%bb%80%e9%ba%bc%e5%a5%b3%e7%94%9f%e5%96%9c%e6%ad%a1%e7%a9%bf%e4%b8%81%e5%ad%97%e8%a4%b2%ef%bc%9f/">UpToGo（四瓣臀语境）</a>；<a href="https://youcloud.com/report/s/R1s2qGx/">有米抖音报告（评论原话）</a>；<a href="https://www.agulloplasticsurgery.com/blog/understanding-double-butt-crease-deformity-causes-concerns-and-solutions/">Agullo（双臀纹）</a></p>
+    </div>
+  </div>
+
+  <h3 class="subh">脂肪像西瓜：套什么模子，就长成什么形状</h3>
+  <p class="muted" style="font-size:15px"><strong>脂肪管理就是长期管理。</strong>就像种西瓜，你给西瓜套住什么模子，它就长成什么形状。臀部、胸部、腰部、腹部、背部，全身的脂肪都是一样的道理：你不管理，它就随着版型游离；你给它对的版型，坚持管理，它就按这个形状走。</p>
+  <div class="mold">
+    <div class="mstep"><div class="shape">●</div><h3>脂肪不管理，就游离</h3><p>版型不对、包不住，肉就被挤到版型外面去，副乳、断层、四瓣臀就是这么来的。</p></div>
+    <div class="arrow">→</div>
+    <div class="mstep"><div class="shape">▣</div><h3>套对模子，长期管理</h3><p>坚持穿、坚持拨肉、坚持换码，把脂肪拨回、收进版型设计的位置。</p></div>
+    <div class="arrow">→</div>
+    <div class="mstep"><div class="shape">○</div><h3>穿上行，脱下也行</h3><p>管理到位了，曲线就是自己的。穿上行，脱下也行。</p></div>
+  </div>
+  <p class="small" style="margin-top:12px"><strong>我们做体雕 20 年了，管理的顾客不下几万人，都有效果。</strong>这不是穿一次、试一次的事，是长期管理：坚持穿，坚持拨肉，身材尺寸变了就坚持换码。管理到位，穿上行，脱下也行。</p>
+  <div class="script">
+    <h3>店里就这样讲西瓜套模子</h3>
+    <p>脂肪就像西瓜，套什么模子，就长成什么形状。臀部、胸部、腰部、腹部、背部，全身的脂肪都是一样的道理。</p>
+    <p>脂肪管理就是长期管理。坚持穿、坚持拨肉、坚持换码，管理到位了，穿上行，脱下也行。</p>
+    <p>我们做体雕 20 年了，管理的顾客不下几万人，都有效果。</p>
+  </div>
+
+  <h3 class="subh">各家体雕内衣，都是怎么讲脂肪管理的</h3>
+  <div class="twrap">
+    <table class="dt">
+      <thead><tr><th>品牌／类型</th><th>怎么讲</th><th>证据状态</th></tr></thead>
+      <tbody>
+        <tr><td>赫本（台湾定制塑身衣）</td><td data-l="怎么讲">「脂肪推移」「搬运脂肪而非燃烧脂肪」「模具」「拨肉归位」「曲线记忆」，讲长期穿、拨肉手法、换码改吋</td><td data-l="证据状态">品牌方页面自述</td></tr>
+        <tr><td>Spanx／Skims（美国）</td><td data-l="怎么讲">Spanx 用专利面料与分区加压讲「平滑、塑形」；Skims 讲「塑形而非挤压」、包容尺码与肤色</td><td data-l="证据状态">均为品牌自述；压缩等级不是跨品牌通用标尺，没有独立对照试验证明谁整体更好</td></tr>
+        <tr><td>爱慕／婷美／ubras／蕉内／内外（中国）</td><td data-l="怎么讲">电商功能词高度同质：大胸显小、小胸聚拢、收副乳、防下垂、上托、调整、定型、侧收</td><td data-l="证据状态">功能词是商品标注，不是疗效证明；京东指南把这些归为「视觉目标」，并提醒价格不代表效果强弱</td></tr>
+        <tr><td>抖音白牌／新锐</td><td data-l="怎么讲">大胸显小、提拉防下垂、全包副乳、「21 天换一个人」「显瘦 20 斤」、10A 抑菌</td><td data-l="证据状态">抽样素材中「防下垂／收副乳／矫正」类约占六成，减重暗示约 15%，承诺式表述违规风险高</td></tr>
+        <tr><td>依姿轻塑／依洛缇私定（咱们）</td><td data-l="怎么讲">轻轻地塑，塑而不束；轻若无物，自然有型（品牌定稿语）</td><td data-l="证据状态"><strong>未核实：</strong>2026 年 12 月 9 日公开搜索未找到与依姿、依洛缇直接对应的官网、产品页、成分、执行标准或检测报告。对外引用产品宣称前，必须先拿到吊牌、成分标、执行标准号与检测报告原文</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src" style="margin-top:8px">来源：<a href="https://www.heben.com.tw/tw/recommendation/3893">赫本</a>；<a href="https://macmyths.com/spanx-vs-skims-which-shapewear-is-right-for-you/">Spanx vs Skims 比较</a>；<a href="https://www.alibaba.com/product-insights/skims-vs-spanx-shapewear-does-kim-kardashians-brand-actually-hold-you-in-better.html">Skims vs Spanx 比较</a>；<a href="https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1">京东 2026 文胸指南</a>；<a href="https://youcloud.com/report/s/R1s2qGx/">有米抖音报告</a></p>
+  <div class="callout">
+    <h3>反面教材：天价塑形内衣，29 万花下去只有勒痕</h3>
+    <p>湖北胡女士在美容店被推荐塑形内衣，每套 1 万元，店员称可防下垂、穿出 S 形，「两套叠穿更好，花到 30 万会有明显效果」；消费 29 万后除勒痕外身材无变化。文化节最要引以为戒的就是这种疗程式、叠穿式、金额递进式承诺——咱们反着来：明码标价、一次说清，长期管理要坚持穿、坚持拨肉、坚持换码，也说清。</p>
+    <p class="src" style="margin-top:8px">来源：<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">163.com</a></p>
+  </div>
+
+  <h3 class="subh">材质安全怎么看：看标准和标签，不看宣传语</h3>
+  <p class="muted" style="font-size:15px">安全底线是标准，不是「天然」两个字。<strong>GB 18401-2010</strong> 把纺织品分 A（婴幼儿用品）、B（直接接触皮肤）、C（非直接接触皮肤）三类，成人内裤一般执行 B 类，企业按 A 类指标生产属于自我加严，应有报告支撑；<strong>GB/T 8878-2023《针织内衣》</strong>是现行产品标准；纤维含量按 GB/T 29862-2013 如实标注，实测与标注偏差超允差即不合格。看标签比看宣传语有用：纤维含量、执行标准号、安全类别、洗涤方法、制造者名称地址、合格证明。苏州市监 2024 年抽查 40 批次女士内衣，不合格 5 批（12.5%），均为纤维含量问题；消费提示强调不要选无使用说明或信息不全的产品，可向商家索看检测报告，新买内衣先水洗，减少残留碱性物质与染料浮色。</p>
+  <div class="twrap" style="margin-top:12px">
+    <table class="dt">
+      <thead><tr><th>面料</th><th>长处</th><th>短板</th></tr></thead>
+      <tbody>
+        <tr><td>纯棉</td><td data-l="长处">吸湿亲肤、低致敏、耐水洗；克利夫兰诊所称 100% 纯棉是内裤较稳妥的选择，透气吸湿、不易过敏</td><td data-l="短板">干得慢，大量出汗后易闷黏，洗后变硬缩水</td></tr>
+        <tr><td>莫代尔</td><td data-l="长处">丝滑高弹，吸湿透气速率优于普通纯棉，出汗不贴身、干得快</td><td data-l="短板">偏薄、耐磨弱，反复水洗易松垮变形、支撑差；低价品工艺参差，对极度敏感肌有刺激风险</td></tr>
+        <tr><td>合成（锦纶／氨纶）</td><td data-l="长处">耐磨快干、提供弹性，贴身内裤氨纶比例通常在 5% 上下</td><td data-l="短板">不透气时易困住热量与湿气，细菌与酵母菌正喜欢潮湿环境</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small" style="margin-top:10px">选料原则：<strong>底裆用天然纤维</strong>（湿度与微生物集中处更稳妥），大身可用莫代尔或锦纶混纺，干得快、不易变形。内裤每日更换，夜间可不穿以透气。过敏刺激的常见来源还有化纤、厚海绵不透气、可分解芳香胺染料（掉色文胸可能含有）、甲醛与 pH 超标、荧光剂与后整理助剂——看 GB 18401 类别与检测报告，比听「零甲醛、零刺激」可靠。</p>
+  <p class="src" style="margin-top:6px">来源：<a href="https://www.cnblogs.com/L7Rain/p/23613696">品牌测评网检测口径</a>；<a href="https://jingmu.net/html/baike/c7i3s0gyytm.html">敬慕百科（莫代尔与纯棉）</a>；<a href="https://health.clevelandclinic.org/best-material-for-underwear">克利夫兰诊所</a>；<a href="https://www.healthline.com/health/womens-health/underwear-hygiene?from=article_link">Healthline</a>；<a href="https://finance.sina.cn/2024-04-26/detail-inatcshy6823071.d.html">新浪财经／苏州市监 2024 抽查</a>；<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">163.com（刺激来源）</a></p>
+  <div class="warnline"><b>抗菌宣称是最容易踩的坑。</b>上海市监 2025 年 6 月 27 日消费提示：优先选标注 GB/T 20944.3、FZ/T 73023 或团体标准的产品；<strong>国标最高等级是 3A 级</strong>，团体标准另有 5A／6A／7A／10A 级，不同菌种效果不同，内衣裤应关注白色念珠菌；即使长效抗菌产品，建议 1—2 年更换。所谓「7A、10A 甚至 100A 抑菌」多为企业自定标准，不能与国标 3A 直接画等号；抗菌剂过量添加会干扰皮肤正常菌群。普通人群买符合国家基本安全标准的合格贴身衣物、每天换洗晾晒干燥，即可满足健康需求。</div>
+  <p class="src" style="margin-top:6px">来源：<a href="https://scjgj.sh.gov.cn/1072/20250627/2c984ad697a6779a0197aed159e115b1.html">上海市市场监督管理局消费提示（2025-06-27）</a>；<a href="https://www.sohu.com/a/1104089842_404215">搜狐引宋立丹解读抗菌等级</a></p>
+  <p class="small" style="margin-top:12px"><strong>洗护与更换（和第 06 节文化卡接上）：</strong>30°C 以下手洗或装洗衣袋轻柔档，不用柔顺剂（会在纤维表面留膜，弹性很快疲劳）、不用强碱洗涤剂，洗完不拧、阴凉晾、不暴晒不烘干；罩杯叠放不折。更换周期各来源说法不一（3 个月、3—6 个月、6—12 个月都有），没有统一标准，<strong>看信号不看日历</strong>：背扣扣到最里侧底围仍上跑、钢圈变形戳出、罩杯起皱洗后回不去、肩带调最紧仍滑、面料起球长斑有异味洗不掉，出现任一条就换。塑身衣建议每天清洗、至少 2 件轮替，每天穿约 6—12 个月弹性疲乏后汰换或修改（赫本品牌口径）。</p>
+  <p class="src" style="margin-top:6px">来源：<a href="https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html">健康第一线</a>；<a href="https://www.onmanorama.com/lifestyle/health/2025/10/05/how-often-replace-innerwear-health-experts-advice.html">Onmanorama 引专家</a>；<a href="https://www.heben.com.tw/tw/recommendation/3893">赫本</a></p>
+
+  <h3 class="subh">30 件便宜的，比不上一件贴合曲线的？账要这样算</h3>
+  <p class="muted" style="font-size:15px">先说实话：<strong>「30 件」这个倍数，没有任何可信来源支持</strong>——不是抽检数据，不是消费者测试，不是品牌对照试验。店里可以把它当价值主张讲，不能当实测数据讲。便宜不等于不合格，贵也不等于合身：苏州抽查不合格集中在纤维含量，与价格没有一一对应；京东指南明说「价格从低到高不代表效果强弱」。广东 2016 年网购抽检不合格率 41.9% 是旧数据，主因同样是纤维成分、标识、色牢度。</p>
+  <div class="vs">
+    <div class="vscol no"><h3>便宜货的真实风险</h3><ul>
+      <li>纤维含量与标识不符，手感判断不出来</li>
+      <li>色牢度差、掉色，可能含可分解芳香胺染料</li>
+      <li>无检测报告、无执行标准、无退换</li>
+      <li>均码、通杯设计，匹配不了下围＋罩杯两个维度</li>
+      <li>洗两次就松、钢圈顶出、杯型塌</li>
+    </ul></div>
+    <div class="vscol yes"><h3>一件好内衣贵在哪</h3><ul>
+      <li>合身：下围＋罩杯双维度匹配，可调肩带与多排扣</li>
+      <li>结构：宽肩带、加宽侧比、全罩杯／3/4 杯按需选</li>
+      <li>面料与检测：成分透明、安全类别明确、有检测报告</li>
+      <li>耐穿：洗后回弹保持、固定杯不跑位</li>
+      <li>服务：一对一选码、换码通道、退换保障</li>
+    </ul></div>
+  </div>
+  <div class="script">
+    <h3>店里就这样算这笔账</h3>
+    <p>便宜文胸的问题往往不是便宜本身，而是不知道自己尺码、买回去不合身、洗两次就松、没有检测报告。一件合身的文胸，贵在量对了、结构对了、洗后不变形，肩不勒、背不勒、杯不空不溢、外衣线条顺。</p>
+    <p>算账要算单次穿着成本：一件能穿 6—12 个月、每周轮换的合身文胸，和一件穿两次就松、只能压箱底的文胸，哪个更贵？答案不在吊牌上，在洗后回弹与合身度上。</p>
+  </div>
+  <p class="small" style="margin-top:12px">价格水位供参照（非实时报价，引用须加注「参考价，以实际页面为准」）：抖音 2026 年 9—10 月素材层，文胸主流成交锚 39.9 元，59.9—119 元为红利区间，塑身衣 99—119.9 元才有毛利空间；京东指南参考价：完美记忆 ¥66.6、婷美 ¥109.9、千奈美 ¥129、ubras 2 件 ¥177、爱慕 ¥379。门店价格带见第 11 节。</p>
+  <p class="src" style="margin-top:6px">来源：<a href="https://finance.sina.cn/2024-04-26/detail-inatcshy6823071.d.html">苏州市监 2024 抽查</a>；<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">163.com（广东 2016 抽检）</a>；<a href="https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1">京东 2026 文胸指南</a>；<a href="https://youcloud.com/report/s/R1s2qGx/">有米抖音报告</a></p>
+  <div class="notdo">
+    <h3>健康提醒（印进话术卡）</h3>
+    <p>本节是公开资料整理，不是医疗诊断。出现单侧固定疼痛、硬块、皮肤凹陷或橘皮样改变、乳头溢液、持续红肿疼痛，请就医乳腺科／妇科，以医生面诊为准。店员不诊断、不承诺治疗，只做量体、试穿和选码。</p>
+  </div>
+
+</section>
+
+
+<!-- ============ 3 体雕品牌全搜集 ============ -->
+<section id="brands">
+  <div class="sec-head"><span class="no">03</span><h2>体雕品牌全搜集：薇妮和同行们，都是怎么讲的</h2></div>
+  <p class="sec-sub">这一节把市面上做体雕、做塑身的品牌一家一家搜集明白：<strong>薇妮体雕、赫本、婷美、爱慕、黛安芬、华歌尔、曼妮芬、安莉芳、ubras、蕉内、内外、完美记忆、润微、幸棉、舞青衣、曲线主义、Ufeel、Spanx、Skims</strong>。每家卖什么、怎么讲脂肪管理、面料版型什么样、卖什么价，全列出来。下面凡是品牌自己说的，都标「品牌称」；价格都是检索到的参考价、不是实时价，下单以商品页为准。</p>
+
+  <div class="verdicts">
+    <div class="vcard"><div class="tag">第一层 · 台湾高端订制</div><h3>薇妮体雕、赫本</h3><p>卖「<strong>医疗级压力衣出身＋量身订制＋渐进加压</strong>」，单价以万台币计，讲术后修护、产后、终身减吋修改。这一层跟咱们依洛缇私定最接近：<strong>一人一版、量身做、长期管理</strong>。</p></div>
+    <div class="vcard"><div class="tag">第二层 · 传统内衣大牌</div><h3>婷美、爱慕、黛安芬、华歌尔、曼妮芬、安莉芳</h3><p>卖「<strong>调整型／美塑／轻塑</strong>」，连体衣、高腰塑裤、腰封为主，百元到数百元，面料以锦纶＋氨纶为主，压力分轻／中／重度。它们很少直接说脂肪迁移，多说收腹、提臀、聚拢、平滑。</p></div>
+    <div class="vcard"><div class="tag">第三层 · 抖音电商新锐</div><h3>舞青衣、曲线主义、完美记忆、润微、幸棉</h3><p>卖「<strong>明星同款＋收腹裤／连体衣＋低价多件装</strong>」。2026 年 9—10 月抖音素材层，文胸前三是润微、完美记忆、幸棉，塑身衣前三是舞青衣、曲线主义、婷美。这一层话术最猛，也最容易踩线。</p></div>
+  </div>
+  <p class="small" style="margin-top:12px">另外两类不主打强塑，放在一起看：<strong>舒适无感新内衣</strong> ubras、蕉内、内外，主战场是无尺码、无钢圈、第二层肌肤，塑身只是「轻塑／轻收腹」一条线；<strong>美国品牌</strong> Spanx 卖平滑无痕、时尚化塑身，Skims 卖 XXS–4XL 包容尺码＋多肤色＋曲线美学，两家都不主打拨肉。</p>
+  <p class="src" style="margin-top:6px">来源：<a href="https://youcloud.com/report/s/R1s2qGx/">有米抖音千川素材报告（2026-09-26~10-26）</a>；<a href="https://m.chinapp.com/best/sushen.html">品牌网 2026 塑身十大（2026-12-07 更新）</a></p>
+
+  <h3 class="subh">薇妮体雕 WENEE：医疗压力衣出身，量身订制</h3>
+  <div class="culture">
+    <div class="ccard">
+      <h3>它是谁，卖什么</h3>
+      <p>台湾品牌，母公司晨阳 1996 年创立，品牌称经政府核准制造与贩售专业弹性压力衣，长期供各大院所。大陆有北京薇妮体雕经贸有限公司（2008 年成立）及上海薇妮经贸加盟体系；加盟页称首批进货 2 万元起、加盟费 10–20 万元（招商信息，不是产品定价）。</p>
+      <p style="margin-top:6px">产品：经典体雕衣（连体）、产后护理体雕衣、压力裤、渐进式腿套、半统压力袜、腰夹、护膝、手套／脚套，还有术后修护分阶段款。不以文胸、内裤为主打，也不卖仪器——网上把「薇妮体雕」写成热玛吉、吸脂仪服务的页面，跟官网服装品牌对不上，不要采信。</p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://wenee.com.tw/pages/maison-wenee-the-well-being-lab">薇妮官网品牌故事</a>；<a href="https://www.efef.com.cn/brand-3703/">薇妮加盟页</a>；<a href="https://m.zhipin.com/companys/a8d9ccd6255a10a81nJ-2du8FA~~.html">北京薇妮体雕经贸（BOSS直聘）</a></p>
+    </div>
+    <div class="ccard">
+      <h3>它怎么讲：渐进加压，被动式运动</h3>
+      <ul>
+        <li><strong>循序渐进加压技术</strong>（品牌称）：精密计算的递减压力值，由远端向近端稳定推递，结合人体工学，服务久站、运动与术后修复。</li>
+        <li><strong>被动式的新形态运动</strong>（品牌称）：24 小时精准压力设计，让体雕衣成为身体的第二层肌肤，在日常行动中细腻引导。</li>
+        <li><strong>量身订制</strong>：现成压力衣固定公版契合不了个体差异；量身订制让压力配置精准对应个人部位，一对一咨询、加强垫片、专属剪裁，体型改变时即时修改。</li>
+        <li>官网原话：不追求短期过度挤压的视觉效果，坚持在「不伤害身体」前提下提供安全、稳定、适合长时间穿着的方案。</li>
+        <li>口号：「探索身体与美学的黄金交界点」「30 年专业压力科技，40 万次使用与回馈」「24hr 全天舒适支撑」。</li>
+      </ul>
+    </div>
+    <div class="ccard">
+      <h3>面料与认证（品牌自称）</h3>
+      <p>严选进口专业弹性纤维面料，高效透气、吸湿排汗、亲肤柔软、低敏；品牌称全系列布料通过 ISO 与 SGS，不含甲醛、荧光剂，通过低敏测试；OEKO-TEX® 无毒认证、SGS 无有害物质认证、QMS 医疗器材品质管理认证，卫福部第一等级医疗器材制造许可（编号 QMS5588）。证书全文未在官网公开核验，引用时要加「品牌称」。</p>
+      <p style="margin-top:6px"><strong>数字对不上的地方，明说：</strong>同一官网页面出现「30 万」与「40 万」两种人体数据／使用回馈数字；工序数品牌故事页写 250 道、加盟介绍写 253 道。引用任一数字都要注明出处版本。</p>
+    </div>
+    <div class="ccard">
+      <h3>价格与穿法</h3>
+      <p>官网无标价。台湾促销帖（台币、台湾限定、非大陆实时价）：产后修护体雕衣 2 件 NT$20,800–23,800（原价 NT$29,800），经典订制腿套价值 NT$12,800 作赠品。不能直接换算成人民币售价。</p>
+      <p style="margin-top:6px">穿法：官网没有「每天穿几小时、拨肉几次」的通用手册，强调按修护阶段与部位由专业团队评估，术后黄金期建议先评估款式与尺寸；日常保健有轻度加压系列。本次检索未找到针对薇妮体雕的处罚、诉讼或投诉个案。</p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://www.facebook.com/weneeofficial/posts/pfbid02Rujn5AJxCSX4DdjtAmskCpfqVV7SKQeNxqfA6aBLXA4pvuHAna8o1e4j2VoJg51rl">薇妮 Facebook 周年庆帖</a>；<a href="https://www.instagram.com/p/DgZu5nuhw5q/">薇妮 Instagram 岁末帖</a></p>
+    </div>
+  </div>
+
+  <h3 class="subh">赫本 HEBEN：标靶脂雕减压，终身减吋免费</h3>
+  <div class="culture">
+    <div class="ccard">
+      <h3>它怎么讲脂肪</h3>
+      <p>体验文转述的行业共识是：「把脂肪球的体积压小，体态归位到最原始的位置」；「每个品牌都有效，主要是消费者喜欢而且愿意持久穿下去，认真穿才会有效」——<strong>持久穿，才有效</strong>，跟咱们长期管理的说法是一条线。</p>
+      <ul>
+        <li><strong>标靶脂雕™健康专利设计</strong>（品牌称）：在淋巴腺与血管脉络之处做减压设计，打破「愈紧愈好」。</li>
+        <li>医学等级精密量身，一人一个版型；缝纫师傅 20 年以上资深经验；吊牌印各流程人员签名。</li>
+        <li><strong>终身减吋免费</strong>（不含胸罩式罩杯修改，其他修改酌收材料费）；提供塑体咨询与卫教服务。</li>
+        <li>双排扣拉力更大；身材变好可自行往前内扣一排，专员建议穿 4–6 周左右内扣一排。</li>
+      </ul>
+      <p class="src" style="margin-top:8px">来源：<a href="https://www.heben.com.tw/tw/recommendation/1241">赫本官网体验文</a></p>
+    </div>
+    <div class="ccard">
+      <h3>面料、穿法、价格</h3>
+      <p><strong>零触肤™安全材质</strong>（品牌称）：特殊平整织法，厚度 0.412mm（称他牌 0.469mm）；材料经 Oeko-Tex Standard 100 及 SGS 两道安全认证，符合婴儿级安全标准，不含游离甲醛、偶氮、有机锡；低敏舒适，烧烫伤患者也可选用（品牌称）。</p>
+      <p style="margin-top:6px">穿法（体验者转述）：产后二个月量身、三周后取货；白天活动时穿，一天至少 6–8 小时；第一天扣不上扣子，要按顺序练习穿脱；脱下后尽快浸泡清洗，否则伤弹性纤维。另一体验者称可穿一整天不热不累（个人体验）。</p>
+      <p style="margin-top:6px">价格：体验文称塑型系列一套两万多台币，看门市优惠；官网无统一定价。台湾同业玛丽莲（Marilyn）也被体验者提及，本次未深入核查。</p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://rolahun.pixnet.net/blog/post/214416918">赫本 Pixnet 体验</a>；<a href="https://jennytw.pixnet.net/blog/posts/7118825872">赫本 Pixnet 体验二</a></p>
+    </div>
+  </div>
+
+  <h3 class="subh">全部品牌一张表：定位、怎么讲、面料、价格</h3>
+  <div class="twrap">
+    <table class="dt">
+      <thead><tr><th>品牌</th><th>定位／产品</th><th>怎么讲脂肪管理／卖点</th><th>面料／版型</th><th>价格参考（非实时）</th></tr></thead>
+      <tbody>
+        <tr><td>薇妮体雕</td><td data-l="定位">台湾高端订制；连体体雕衣、产后、压力裤／腿套、腰夹</td><td data-l="怎么讲">循序渐进加压、递减压力推递；被动式运动；量身订制压力精准对应部位（品牌称）</td><td data-l="面料">进口专业弹性纤维；ISO＋SGS、OEKO-TEX、QMS5588（品牌自称）</td><td data-l="价格">台湾促销产后 2 件 NT$20,800–23,800；腿套价值 NT$12,800</td></tr>
+        <tr><td>赫本</td><td data-l="定位">台湾订制精品；连身塑身衣单／双排扣、产后款</td><td data-l="怎么讲">把脂肪球体积压小、体态归位；标靶脂雕在淋巴／血管处减压；终身减吋免费（品牌称）</td><td data-l="面料">零触肤™平整织法 0.412mm；Oeko-Tex 100＋SGS（品牌自称）</td><td data-l="价格">台湾一套两万多台币（体验文）</td></tr>
+        <tr><td>婷美 GRACEWELL</td><td data-l="定位">1999 年大陆塑形内衣开创者；连体衣、免穿文胸上衣、收腹裤、腰封</td><td data-l="怎么讲">品牌称 600 万人体数据库、强中弱零压分区；招商页讲生态素、定位磁疗、经络学</td><td data-l="面料">锦纶／氨纶为主，如 74%／26%、58%／42%</td><td data-l="价格">京东指南 ¥99.9–191（2026-11-26）</td></tr>
+        <tr><td>爱慕 Aimer</td><td data-l="定位">1993 年高端贴身服饰集团；美塑连体平角美体衣、高腰塑裤、调整型文胸</td><td data-l="怎么讲">柔型／轻塑，支撑片收腰提轮廓；不主打脂肪迁移</td><td data-l="面料">海外官网例 66% 聚酰胺＋34% 氨纶</td><td data-l="价格">海外官网连体衣 $98.99–103.99（美元价）</td></tr>
+        <tr><td>黛安芬 Triumph</td><td data-l="定位">1886 年德国品牌；连体衣、收腹裤、高腰短裤</td><td data-l="怎么讲">受控压缩、平滑修饰腰腹；官网表述最克制，称暂时改变身形</td><td data-l="面料">50% 聚酰胺＋48% 弹性纤维＋2% 棉；OEKO-TEX 93.0.3130</td><td data-l="价格">香港官网 HK$152（原价 380，60% OFF）</td></tr>
+        <tr><td>华歌尔 Wacoal</td><td data-l="定位">1949 年日本品牌；powershape 高腰轻塑裤、连体衣</td><td data-l="怎么讲">合心适体、轻塑合体；较少脂肪迁移话术</td><td data-l="面料">氨纶／棉／锦纶依款而异</td><td data-l="价格">未找到可引用定价</td></tr>
+        <tr><td>曼妮芬 ManiForm</td><td data-l="定位">1996 年汇洁集团；腰封、塑身裤／裙二合一、高腰塑身裙</td><td data-l="怎么讲">氨纶比例高压迫赘肉＋塑胶骨架固定赘肉（2019 测评转述）</td><td data-l="面料">氨纶约 40%；轻姿 70% 锦纶＋30% 氨纶</td><td data-l="价格">2019 旧价百元至约 600 元</td></tr>
+        <tr><td>安莉芳 EmbryForm</td><td data-l="定位">1975 年香港品牌；塑身由子品牌 COMFIT 大码功能型提供</td><td data-l="怎么讲">借裁剪营造曲线（深 V＋罩杯），不单靠面料塑形</td><td data-l="面料">锦纶＋氨纶，部分加粘胶／莫代尔</td><td data-l="价格">未找到可引用定价</td></tr>
+        <tr><td>ubras</td><td data-l="定位">2016 年新锐；无尺码、丰盈轻塑一条线</td><td data-l="怎么讲">不改变身体、自然体态美；第二层肌肤；无钢圈无罩杯</td><td data-l="面料">点状胶、日本天然树脂胶；莫代尔、Supima 棉</td><td data-l="价格">约 120 元／件（历史均价）</td></tr>
+        <tr><td>蕉内 Bananain</td><td data-l="定位">2016 年成立；无标签内裤、背心式文胸</td><td data-l="怎么讲">无感科技：无感标签、无感托、银皮抗菌；不主打强压</td><td data-l="面料">80 支超细莫代尔等</td><td data-l="价格">约百元／件（历史价）</td></tr>
+        <tr><td>内外 NEIWAI</td><td data-l="定位">2012 年成立；云朵无尺码、零敏仿钢圈</td><td data-l="怎么讲">包容文化、云朵轻盈；轻塑而非强塑</td><td data-l="面料">Supima 棉＋TENCEL 莫代尔</td><td data-l="价格">约 200 元均价（历史价）</td></tr>
+        <tr><td>完美记忆／润微／幸棉</td><td data-l="定位">抖音文胸厂牌；聚拢、粉底液、大胸显小、无肩带</td><td data-l="怎么讲">标题用语：防下垂、收副乳、提拉显小；未找到独立官网品牌故事</td><td data-l="面料">未见系统面料披露</td><td data-l="价格">完美记忆 89 元／2 件；润微清仓 99 元；幸棉 29.9 元／2 件锚点</td></tr>
+        <tr><td>舞青衣</td><td data-l="定位">2022 年抖音黑马，孙怡代言；收腹裤、精油体雕连体衣</td><td data-l="怎么讲">收腹提臀、强塑收腹翘臀；低价＋营销双发力</td><td data-l="面料">锦纶＋氨纶</td><td data-l="价格">收腹裤 40–59 元带，直播 39.9 元／2 件</td></tr>
+        <tr><td>曲线主义</td><td data-l="定位">杭州轻量化塑形新锐；白月光／黑巧／云朵连体衣、收腹裤</td><td data-l="怎么讲">重塑曲线，定义自我；超薄隐形、折角腰、后脱式</td><td data-l="面料">未见系统面料披露</td><td data-l="价格">塑身衣 100–400 元；单品 71.1–79.9 元起</td></tr>
+        <tr><td>Ufeel</td><td data-l="定位">仅见于电商的轻收腹内裤品牌，信息有限</td><td data-l="怎么讲">高腰、轻收腹、微塑形、无痕抗菌（标题用语）</td><td data-l="面料">未见系统披露</td><td data-l="价格">未找到可引用定价</td></tr>
+        <tr><td>Spanx</td><td data-l="定位">2000 年美国品牌；连体衣、塑裤、打底 XS–3X</td><td data-l="怎么讲">平滑、无痕、时尚化塑身；不讲脂肪迁移</td><td data-l="面料">氨纶弹力针织为主</td><td data-l="价格">中国参考约 400–500 元</td></tr>
+        <tr><td>Skims</td><td data-l="定位">2019 年 Kim Kardashian 创立；Seamless Sculpt 连体衣 XXS–4XL</td><td data-l="怎么讲">包容性尺码、多肤色、曲线美学；不讲脂肪迁移</td><td data-l="面料">82% 尼龙＋18% 弹性纤维等</td><td data-l="价格">连体衣 €110–125；内衣 500–600 元（第三方梳理）</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src" style="margin-top:8px">来源：<a href="https://dir.jd.com/guide/jd-geo-guide-ting-mei-qing-su-su-shen-yi-v1">京东消费决策中心·婷美指南（2026-11-26）</a>；<a href="http://hn.ifeng.com/a/20191125/7864152_0.shtml">凤凰网 2019 全球塑身衣十大</a>；<a href="https://hk.triumph.com/products/smooth-infinity-bodysuit-10227040-0004">黛安芬香港官网</a>；<a href="https://aimer.com/products/aimer-body-wireless-lightly-lined-bodysuit-ad350681">爱慕海外官网</a>；<a href="https://www.digitaling.com/articles/761137.html">数英 ubras 品牌拆解</a>；<a href="https://post.smzdm.com/p/aekw7x3q/">什么值得买（ubras／蕉内／内外历史价）</a>；<a href="https://www.36kr.com/p/3300725264295433">36氪舞青衣（搜索摘要）</a>；<a href="https://wiki.smzdm.com/sushenneiyi/">什么值得买塑身衣品牌页</a>；<a href="https://en.wikipedia.org/wiki/SPANX">Spanx 维基</a>；<a href="https://www.jiemian.com/article/9917676.html">界面新闻 Skims</a>；<a href="https://www.mytheresa.com/cn/zh/women/skims-seamless-sculpt-bodysuit-black-p01250763">Mytheresa Skims 商品页</a></p>
+
+  <h3 class="subh">拨肉穿法：各家动作差不多，穿多久说法不一</h3>
+  <p class="muted" style="font-size:15px">拨肉的操作，各方描述比较一致：<strong>俯身 45 度，把腋下、背部脂肪拨入罩杯；由下往上提，大腿脂肪向臀推拢；蹲几次确认臀后中线与裆部贴合。</strong>「穿多久」各家口径不同，并列看，不混为一谈：</p>
+  <div class="twrap" style="margin-top:12px">
+    <table class="dt">
+      <thead><tr><th>来源</th><th>穿多久（原话口径）</th><th>关键提醒</th></tr></thead>
+      <tbody>
+        <tr><td>薇妮官网</td><td data-l="穿多久">24 小时精准压力设计、适合长时间穿着（品牌称）</td><td data-l="提醒">不追求短期过度挤压；术后分阶段专业评估</td></tr>
+        <tr><td>赫本体验文</td><td data-l="穿多久">一天至少 6–8 小时；另一体验者称可穿一整天</td><td data-l="提醒">4–6 周内扣一排；脱下尽快浸泡清洗</td></tr>
+        <tr><td>黛安芬官网 FAQ</td><td data-l="穿多久">不建议连续穿 24 小时，睡觉脱下；只在需要时穿</td><td data-l="提醒">按腰／臀／胸围选码，勿为紧致选小一码</td></tr>
+        <tr><td>99健康网（医生科普）</td><td data-l="穿多久">不超过 8 小时，睡觉脱掉</td><td data-l="提醒">俯身 45 度拨入罩杯；偏小一侧多拨 1–2 次</td></tr>
+        <tr><td>通用穿法文章</td><td data-l="穿多久">称每次不超过 4 小时、不宜每日穿着</td><td data-l="提醒">越紧越好、穿越久越好都是误区</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src" style="margin-top:8px">来源：<a href="https://wenee.com.tw/pages/maison-wenee-the-well-being-lab">薇妮官网</a>；<a href="https://www.heben.com.tw/tw/recommendation/1241">赫本官网体验文</a>；<a href="https://hk.triumph.com/collections/panties-shapewear/style__zh-tw__%E5%A4%A7%E7%A2%BC%E8%83%B8%E5%9C%8D">黛安芬香港官网 FAQ</a>；<a href="https://nv.99.com.cn/nxbg/3034771.htm">99健康网引上海九院刘刚</a>；<a href="https://www.xm680.com/mp/11/150/kbn.html">小麦优选塑身衣穿法</a></p>
+  <p class="small" style="margin-top:10px">婷美、爱慕等品牌官网未找到统一的「拨肉」标准教程，只有通用穿法文章与商品页零散说明——<strong>店里教拨肉、教换码，靠的是咱们自己的培训和 20 年经验</strong>，这一块同行没做成体系，正是文化卡能立住的地方。</p>
+
+  <h3 class="subh">对咱们文化节的启发：学什么，避什么</h3>
+  <div class="vs">
+    <div class="vscol yes"><h3>✓ 值得学的</h3><ul>
+      <li><strong>薇妮、赫本的订制逻辑：</strong>一人一版、量身做、体型变了即时修改、终身减吋——跟依洛缇私定一条线，服务就是壁垒</li>
+      <li><strong>赫本的减压设计讲法：</strong>在淋巴、血管处减压，打破「愈紧愈好」——咱们讲轻压、塑而不束，道理相通</li>
+      <li><strong>薇妮的材质安全讲法：</strong>认证、检测、低敏摆在前面——最贴身的，先讲安全</li>
+      <li><strong>传统大牌的价格带：</strong>婷美百元级、爱慕数百元级，依姿轻塑局部一千到三千、整套两三千到三五千，位置在轻奢，讲法要对得上这个位置</li>
+      <li><strong>Skims 的包容尺码：</strong>XXS–4XL、多肤色，尺码全本身就是卖点</li>
+    </ul></div>
+    <div class="vscol no"><h3>✕ 要避开的</h3><ul>
+      <li><strong>抖音式承诺：</strong>「21 天换一个人」「显瘦 20 斤」——素材抽样约六成有体征矫正表述、约 15% 有减重暗示，查得最严</li>
+      <li><strong>清仓透支品牌：</strong>润微靠「断码清仓／2 折／99 元」反复复投，品牌溢价被自己打没了</li>
+      <li><strong>概念词堆砌：</strong>能量石、负离子、火山石、量子写进商品标题，跟面料本身分不清</li>
+      <li><strong>高价沙龙个案：</strong>有报道花 2 万、5 万元买瘦身衣不瘦反胖、全身疼痛，商家拿不出资质、产品被市场监管部门暂扣（河南郑州个案，非指名上市品牌）</li>
+      <li><strong>内容农场数字：</strong>薇妮「70% 用户明显改善」之类同名 AI 生成文，无来源无方法，不引用</li>
+    </ul></div>
+  </div>
+  <p class="small" style="margin-top:12px"><strong>还没查实的，明说：</strong>薇妮、赫本的大陆实时售价没查到（官网是台湾站台币价）；华歌尔、安莉芳、Ufeel 的当前统一定价没找到；各品牌 OEKO-TEX／SGS／QMS 证书编号与检测报告全文，品牌页只展示徽标与文字自称（黛安芬给出编号是例外）；完美记忆、润微、幸棉、Ufeel 的创始人与工厂信息未找到。本次检索也未找到针对婷美、爱慕、黛安芬、华歌尔、曼妮芬、安莉芳、薇妮、赫本的具体行政处罚文书或法院判决，不把个案转嫁给这些品牌。</p>
+</section>
+
+<!-- ============ 4 四个核心动作 ============ -->
+<section id="mech">
+  <div class="sec-head"><span class="no">04</span><h2>四个核心动作：门店全年就做这四件</h2></div>
+  <p class="sec-sub">每个动作都写清了：店里要准备什么、店员要做几步、谁已经这么干过。准备的东西一只手数得完。</p>
+  <div class="mechs">
+    <div class="mech">
+      <div class="mn">动作一 · 最重要</div>
+      <h3>免费量体检查：5 分钟，不用预约</h3>
+      <ul>
+        <li>一把软尺，隔着衣服量两个数：下胸围、上胸围。</li>
+        <li>给顾客一张尺码卡带回家：姓名、下胸围、杯型、日期，写明「12 个月后、或体重变化超过 5 公斤，再来量一次」。</li>
+        <li>只有量出来尺码变了，才请她试穿；没变，不推销。</li>
+        <li>微信里发一句「今天免费量体检查，5 分钟，不用买东西」就够了，不用做海报活动。</li>
+      </ul>
+      <div class="proof"><b>谁在这么干：</b>维多利亚的秘密门店免费量体、不用预约，店员隔着衬衫量下围和上围，想试再进试衣间；Nordstrom 是认证量体师 30 分钟预约制（步行进店也行）——咱们取最轻的那头：15 分钟以内、不用预约。玛莎百货新加坡店在内衣区里隔出一个专门的量体角，15 分钟量完——这就是 3 平米角的直接先例。</div>
+      <p class="src">来源：<a href="https://stores.victoriassecret.com/us/ca/sacramento/bra-fitting-1643.html">维密门店量体页</a>；<a href="https://www.nordstrom.com/browse/services/bra-fitting-services-and-guide">Nordstrom 量体服务</a>；<a href="https://sgmagazine.com/lifestyle/wear-it-right-with-a-bra-fitting-service-at-marks-spencers-new-lingerie-fitting-room/">玛莎新加坡量体室报道</a></p>
+    </div>
+    <div class="mech">
+      <div class="mn">动作二 · 秀场就是陈列</div>
+      <h3>3 平米陈列：这就是咱们的「内衣秀场」</h3>
+      <ul>
+        <li>一根挂杆或一张桌子＋一面镜子＋一道帘子或屏风，就是量体试穿角，不用另隔房间。</li>
+        <li>每月只推一款主角：3 月无钢圈、6 月透气网眼、12 月保暖——只备 3—5 个码，再加一款均码款，没码可纠结的顾客先试均码。</li>
+        <li>每月换一张 A5 卡（内容见第 06 节），卡负责讲文化，店员不用背课。</li>
+        <li>陈列角同时是打卡点和推广人故事墙的位置（见第 07 节）。</li>
+      </ul>
+      <div class="proof"><b>谁在这么干：</b>Ubras 2018 年推出均码无钢圈文胸，把「选码」这个摩擦直接去掉，2020 年 618 均码文胸卖过 1 亿元、双11 卖过 3 亿元，做到天猫内衣第一。门店没有专业量体师时，备一款均码款当试穿主角，是被验证过的省力打法。内外（NEIWAI）80 家店用 3D 扫描＋会员系统打通线上——那是重资产版本，<strong>不建议小店学</strong>，小店用软尺＋纸卡就够了。</div>
+      <p class="src">来源：<a href="https://beta.campaignasia.com/article/7-luxury-sectors-chinese-consumers-love-post-covid/468314">Campaign Asia（Ubras 数据）</a>；<a href="https://www.talktototem.com/insights/reports/neiwai-vs-ubras">Totem 内外门店报告</a></p>
+    </div>
+    <div class="mech">
+      <div class="mn">动作三 · 进门理由</div>
+      <h3>以旧换新回收箱：柜台上一个箱子</h3>
+      <ul>
+        <li>柜台放一个带标识的回收箱＋一本抵扣券，这就是全部装备。</li>
+        <li>顾客拿旧文胸来（洗干净的），店员当面装袋入箱，顾客领券。</li>
+        <li>箱子由<strong>总部每月统一收走</strong>处理，门店不碰后续。</li>
+        <li>详细玩法、各家对比和注意事项见第 05 节。</li>
+      </ul>
+      <div class="proof"><b>谁在这么干：</b>美国 Soma、Aerie、意大利 Intimissimi、台湾拉波米——全是「拿到柜台、装袋、领券」这一个动作，没有一家为此办活动、搭舞台。这是这次调研里<strong>最轻的一个打法</strong>。</div>
+      <p class="src">来源见第 05 节各品牌链接</p>
+    </div>
+    <div class="mech">
+      <div class="mn">动作四 · 顾客带顾客</div>
+      <h3>带朋友＋陈列前打卡：两个人都得好处</h3>
+      <ul>
+        <li>老顾客带一位<strong>没来过的新朋友</strong>，两个人各得一份小好处（小额抵扣或一条内裤，金额由总部定）。</li>
+        <li>新朋友到店就做免费量体检查——动作一自然接上。</li>
+        <li>打卡只在 3 平米陈列前拍，<strong>穿着外衣拍，绝不在试衣间拍</strong>；发朋友圈或小红书得一份小礼，门店转发必须先拿到本人书面同意。</li>
+      </ul>
+      <div class="proof"><b>谁在这么干：</b>美国 Confetti &amp; Cloth 精品店「带朋友星期五」：带一位新朋友，两个人各得 10 美元礼品卡；Grail Bra 专业量体店的推荐积分：新客多得 2 个积分、推荐人得 4 个；Feelingirl 是「你送朋友 20 美元、自己得 30 美元」。打卡分享学的是 Aerie #AerieREAL——顾客自己发照片和故事，品牌再传播。</div>
+      <p class="src">来源：<a href="https://www.threads.com/@confettiandclothboutique/post/DcBOkb0G4sK">Confetti &amp; Cloth（Threads）</a>；<a href="https://www.instagram.com/p/DYNZYJ5iclc/">Grail Bra（Instagram）</a>；<a href="https://feelingirl.com/pages/11">Feelingirl 推荐页</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4 以旧换新 ============ -->
+<section id="tradein">
+  <div class="sec-head"><span class="no">05</span><h2>以旧换新：全世界都是一只箱子＋一张券</h2></div>
+  <p class="sec-sub">九个真实项目摆在一起看，模式完全一样：顾客拿旧的来 → 店员装袋入箱 → 顾客领券 → 旧衣能穿的捐赠、不能穿的拆解成保温材料、抹布、填充物。<strong>没有任何一家把穿过的内衣再当内衣卖</strong>，咱们对外也只能这样承诺。</p>
+  <div class="twrap">
+    <table class="dt">
+      <thead><tr><th>项目</th><th>怎么操作</th><th>顾客得什么</th><th>旧衣去哪</th><th>结果</th></tr></thead>
+      <tbody>
+        <tr><td>Intimissimi（意大利，2010；英国 2013）</td><td data-l="怎么操作">活动期 6 周内，拿任何旧文胸到店；英国站与回收商 I:CO 合作</td><td data-l="顾客得什么">2010 年抵 3 欧元买新文胸；英国站发券，6 个月内可用</td><td data-l="旧衣去哪">文胸填充纤维做成建筑保温、隔音板；其他纺织品做填充、玩具、鞋垫等</td><td data-l="结果">2010 年 10 月 18 日上线后几周，<strong>30%—40% 的销售用上了回收抵扣</strong>（本次调研最强的转化证据；是限时活动数据）</td></tr>
+        <tr><td>Soma（美国，2010 年至今）</td><td data-l="怎么操作">新的或轻度穿过的文胸，拿到任何一家 Soma 店，不用预约</td><td data-l="顾客得什么">每月最多 10 美元优惠（两张 5 美元券）</td><td data-l="旧衣去哪">能穿的经 I Support the Girls 捐给无家可归、家暴、乳腺癌处境中的女性；不能穿的交 The Bra Recyclers 回收</td><td data-l="结果">13 多年累计收集<strong>超过 200 万件</strong>（Soma 官方页口径；另有报道说 150 万件，以官方为准）</td></tr>
+        <tr><td>Harper Wilde「Recycle, Bra」（美国）</td><td data-l="怎么操作">网上买回收包，一包最多放 6 件文胸＋12 条内裤，贴预付标签寄出；任何品牌</td><td data-l="顾客得什么">每包 100 积分＝下次购物抵 10 美元</td><td data-l="旧衣去哪">合作方拆解：一部分做新衣纺织料，其余做地毯、清洁纺织品、建筑保温材料</td><td data-l="结果">品牌现页称累计回收<strong>超过 12 万件</strong>文胸（早期报道是 3 万件，用现页数字）</td></tr>
+        <tr><td>Subset（原 Knickey，美国）</td><td data-l="怎么操作">买回收袋，装干净衣物（任何状态），扫码免费寄出</td><td data-l="顾客得什么">下单 8 折（早期版本是抵 15 美元／送一条棉内裤）</td><td data-l="旧衣去哪">升级再造成保温材料、床垫填充、抹布等二次纺织品</td><td data-l="结果">自称「全球第一个内衣回收项目」，2018 年以来累计回收<strong>近 200 万件</strong></td></tr>
+        <tr><td>Parade「Second Life」（美国，与 TerraCycle 合作）</td><td data-l="怎么操作">官网申请免费寄送包（可降解袋＋预付标签），装洗净的内裤寄出，任何品牌</td><td data-l="顾客得什么">全场 20% 额度</td><td data-l="旧衣去哪">做成家具、床品和保温材料</td><td data-l="结果">作为其 2025 年碳正向承诺的一部分推出</td></tr>
+        <tr><td>Aerie（美国）</td><td data-l="怎么操作">轻度穿过的文胸、无钢圈款、运动文胸拿到任何 Aerie 店</td><td data-l="顾客得什么">各来源说法不一：5 美元抵扣／下件 85 折都有；2026 年 8 月一场以旧换新活动是「拿任何品牌旧文胸，新文胸 20 美元」（二手来源）</td><td data-l="旧衣去哪">分发给有需要的女性和女孩</td><td data-l="结果">2023 年给 I Support the Girls 5 万美元资助金用于配送车辆。<strong>合作方和金额各来源不一致，机制确定、现行金额未核实</strong></td></tr>
+        <tr><td>The Bra Recyclers（美国社会企业，2008 年至今）</td><td data-l="怎么操作">洗净、填在线表、装箱，送到数百个投放点之一或自费邮寄；新、轻穿、穿过的都收</td><td data-l="顾客得什么">确认收到后，合作零售商发折扣码（如 Frances Boutique 8 折）</td><td data-l="旧衣去哪">分拣：能穿的捐给 100 多家非营利组织，不能穿的拆解回收；还设有「回收大使」点位计划</td><td data-l="结果">累计捐出<strong>超过 400 万件</strong>文胸（受益机构数各来源 100—130 多家不等）</td></tr>
+        <tr><td>拉波米 LaBome（台湾，2026 年 8 月）</td><td data-l="怎么操作">拿 2 件任意品牌、洗净的女性内衣到店</td><td data-l="顾客得什么">品牌环保购物袋＋最高抵 300 元券（帖文未注明币种，几乎可确定是新台币）</td><td data-l="旧衣去哪">店内大袋集中收集（帖文照片可见）</td><td data-l="结果"><strong>100 多人参加、回收 400 多件</strong>，好评后活动延长——离咱们最近的一个华人市场样本</td></tr>
+        <tr><td>爱慕 Aimer（中国大陆）</td><td data-l="怎么操作">《2024 年可持续发展报告》披露「以旧换新」环保计划，走旧衣循环经济链，形成「环保—优惠—再分享」闭环；报告未写门店具体玩法</td><td data-l="顾客得什么">折扣／权益（报告未写金额）</td><td data-l="旧衣去哪">经旧衣循环链捐赠</td><td data-l="结果">2024 年<strong>仅 294 人参加、共捐赠 2,833 件闲置衣物</strong>——这是本次调研找到的<strong>唯一一个可核实的中国大陆内衣以旧换新</strong>，规模很小，是试点，不是全国项目</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warnline"><b>咱们门店怎么做（照 Soma／Aerie 的最轻版）：</b>柜台一个标识箱＋一本券，券面额 <strong>20—50 元抵一件新文胸（此金额是本方案的建议，不是任何品牌的现行价格，待总部定）</strong>；箱子上印死一条卫生规矩——<strong>只收洗净的</strong>；对外只承诺「能穿的捐赠、不能穿的拆解做材料」，<strong>绝不承诺「回收做成新内衣」</strong>——调研里没有任何项目真这么做。门店也不要对外宣称已有全国回收合作方：大陆目前只有爱慕一个小规模试点，下游处理由总部统一安排，门店只负责收。</div>
+  <p class="src" style="margin-top:8px">来源：<a href="https://harperwilde.com/pages/recycle">Harper Wilde</a>；<a href="https://www.terracycle.com/en-US/about-terracycle/news/74938">Parade／TerraCycle</a>；<a href="https://wearsubset.com/pages/recycle">Subset</a>；<a href="https://www.italymagazine.com/featured-story/italian-lingerie-goes-green">Intimissimi 2010</a>；<a href="https://www.drapersonline.com/companies/multiples-and-etailers/intimissimi-launches-underwear-recycling-scheme">Intimissimi 英国站</a>；<a href="https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma">Soma</a>；<a href="https://www.facebook.com/labomebra/posts/pfbid031HNYoxH2sBE2oniv8ENt4UhcQKWniHy8oR2JsoSFbfQHjYntdq4HTeWDBf9ZSB7il">拉波米 Facebook</a>；<a href="http://static.cninfo.com.cn/finalpage/2025-04-25/1223280216.PDF">爱慕 2024 可持续发展报告（PDF）</a></p>
+</section>
+
+<!-- ============ 5 文化卡 ============ -->
+<section id="card">
+  <div class="sec-head"><span class="no">06</span><h2>文化卡：一张 A5 卡讲完，不用开课</h2></div>
+  <p class="sec-sub">「内衣文化节」的文化，落在这一张卡上。卡放在 3 平米陈列上、贴在回收箱边、夹在尺码卡里。店员在量体的 5 分钟里照着卡讲，顾客自己也能看。卡面内容如下，全是品牌和量体师真在教的东西：</p>
+  <div class="a5">
+    <div class="a5head"><h3>穿对内衣 · 文化卡（A5 卡面定稿方向）</h3><span class="small">正面教穿法与合身，背面教洗护与换新</span></div>
+    <div class="a5grid">
+      <div>
+        <h4>一、正确穿法四步：倾、拨、调、查</h4>
+        <ol>
+          <li><strong>倾一倾：</strong>身体前倾约 45°，让胸部自然落进罩杯，先扣<strong>最松的那排扣</strong>（底围会越穿越松，紧扣是留给以后的）。</li>
+          <li><strong>拨一拨：</strong>用对侧的手，把后背、腋下的肉轻轻拨进杯里——行话叫「拨拢归位」。</li>
+          <li><strong>调一调：</strong>最后才调肩带。承托主要靠底围（量体师的说法是约八九成靠底围），肩带只是稳住罩杯；乳头对准杯尖。</li>
+          <li><strong>查一查：</strong>抬抬手、动一动，胸不跑位；中间的鸡心贴住胸骨；底围一圈水平，不往上跑。</li>
+        </ol>
+      </div>
+      <div>
+        <h4>二、合身五查（对着镜子自己看）</h4>
+        <ul>
+          <li>底围：贴身、水平，背后能塞进两根手指；往上跑＝底围大了。</li>
+          <li>罩杯：装满不溢出（溢出像「四块胸」就是小了），也不空杯起皱（大了）。</li>
+          <li>钢圈：落在肋骨上、围住胸，不压在胸上。</li>
+          <li>鸡心：贴平胸骨；浮起来＝杯小了或底围大了。</li>
+          <li>肩带：一根手指能过；勒肩＝底围没干活，滑肩＝底围松了。</li>
+          <li>小知识：34D 和 36C 杯容量一样、松紧不同，两个码之间纠结时可以换着试。</li>
+        </ul>
+        <p style="margin-top:6px">开场白就用行业里最常引用的那句：「八成以上女性穿错了尺码」——量一下就知道。<span class="src">（此为 Dillard's／美国国家乳腺癌基金会量体指南引用的行业通行说法，是广为引用的数字，不是实测结论，卡上不要写成科学定论。）</span></p>
+      </div>
+      <div>
+        <h4>三、身材为什么会变、看着「走形」</h4>
+        <ul>
+          <li>体重变了，尺码就变：指南的说法是<strong>体重增减 10 磅（约 4.5 公斤）以上，就该重新量</strong>；体重没变，脂肪分布变了，尺码也会变。</li>
+          <li>一年量一次：身体一年一个样，所以指南建议<strong>每年重新量体</strong>——这正好接上咱们的全年节奏。</li>
+          <li>怀孕、哺乳、更年期、年纪增长，都会改变胸部组织、弹性和下胸围——要重量的不是同一件，是新尺码。</li>
+          <li>尺码不对，肉就溢到没承托的地方：腋下、后背、杯下面，看着就像「肉跑偏了」；穿对尺码、拨拢归位，肉就回到杯里；坚持穿、坚持拨肉、坚持换码，长期管理。</li>
+        </ul>
+      </div>
+      <div>
+        <h4>四、洗护五条 ＋ 该换的五个信号</h4>
+        <ul>
+          <li>穿 2—3 次洗一次；能手洗就手洗，机洗必须装洗衣袋、冷水轻柔档、温和洗涤剂、<strong>不用漂白剂</strong>，洗前把扣子扣上。</li>
+          <li><strong>绝不烘干</strong>——高温是弹性的头号杀手；平放或轻挂晾干，趁微湿把杯型理顺。</li>
+          <li>备 3—5 件轮换，同一件别连穿两天，弹性要歇一天才回得来；收纳杯叠杯，别对折别压。</li>
+          <li>常穿的文胸寿命约 <strong>6—12 个月</strong>（天天穿的 6—9 个月，运动款 6 个月内，偶尔穿的 9—12 个月以上）。</li>
+          <li>出现这五种情况，不看月份、立刻换：① 扣到最紧一排底围还松、还往上跑；② 肩带调到最短还滑；③ 杯起皱、空杯或溢出；④ 钢圈变形、戳出来；⑤ 面料变薄、起球、刮皮肤。一个小测试：扣最松一排，底围能从背后拉开 5 厘米以上，弹性就没了。</li>
+        </ul>
+      </div>
+    </div>
+    <div class="caution"><b>卡上就印这一句：</b>脂肪管理就是长期管理——西瓜套什么模子，就长成什么形状；坚持穿、坚持拨肉、坚持换码，穿上行，脱下也行。我们做体雕 20 年了，管理的顾客不下几万人，都有效果。</div>
+  </div>
+  <p class="src" style="margin-top:10px">来源：<a href="https://www.shopscoopstudio.com/blogs/real-talk/how-to-wear-a-bra">ShopScoopStudio 量体师穿法指南</a>；<a href="http://health.ce.cn/news/201707/04/t20170704_5395992.shtml">中国经济网健康频道中文四步穿法</a>；<a href="https://www.nationalbreastcancer.org/wp-content/uploads/Bra-Fit-Guide.pdf">NBCC／Dillard's 量体指南（PDF）</a>；<a href="https://www.adoreme.com/how-often-to-replace-bras">Adore Me 更换指南</a>；<a href="https://conturve.com/blogs/news/how-to-care-for-your-bras-washing-drying-storage">Conturve 洗护指南</a></p>
+
+  <h3 style="margin:26px 0 8px">顺带把转化路径接上：量体不卖货，升单靠回访</h3>
+  <p class="muted" style="font-size:15px">轻动作不等于不转化，路径还是四步，只是每一步都不许硬卖：</p>
+  <div class="ladder" style="margin-top:12px">
+    <div class="lstep"><div class="lv">第一步 · 钩子</div><h3>免费量体检查</h3><p>5—15 分钟，不买也量。旧内衣回收券也可以在这里发——进门的理由一次给足。</p><div class="price">0 元 · 只为到店</div></div>
+    <div class="lstep"><div class="lv">第二步 · 普及</div><h3>依姿轻塑当场试穿</h3><p>日常款，价格印在价目表上，当场试、当场感受。先让店里绝大多数顾客穿上，这是普及面。</p><div class="price">明码标价</div></div>
+    <div class="lstep"><div class="lv">第三步 · 养客</div><h3>建档＋穿着回访</h3><p>尺码卡进顾客档案（天使档案）。第 2 周、第 4 周约回店看看穿着感受、帮着调整——回访就是关系。</p><div class="price">服务动作 · 不卖货</div></div>
+    <div class="lstep"><div class="lv">第四步 · 升单</div><h3>依洛缇私定咨询</h3><p>只在回访时提，不在节日期间硬推。谁打版、量哪些点位、多久交付、改几次，全部写进订单再收款。</p><div class="price">预约制 · 书面订单</div></div>
+  </div>
+  <p class="small" style="margin-top:12px">说明：公开来源里<strong>没有任何一场门店内衣活动公布过真实转化率</strong>，所以这里不写百分比。谁跟门店承诺转化数字，谁就是在编。</p>
+</section>
+
+<!-- ============ 6 顾客推广人 ============ -->
+<section id="ambassador">
+  <div class="sec-head"><span class="no">07</span><h2>顾客穿上之后：请她当内衣文化推广人</h2></div>
+  <p class="sec-sub">老大提的这个点，国外品牌已经跑出成熟模式了：不请明星、不请网红，就请<strong>穿过的真顾客</strong>。两种模式里，明星名流那种咱们学不了；普通顾客当推广人这种，正好是小店能干的。</p>
+  <div class="culture">
+    <div class="ccard">
+      <span class="qtag">最值得抄 · 大众推广人模式</span>
+      <h3>Lively：顾客推广人从 1,000 人做到 10 万人</h3>
+      <p class="big">1,000 → 100,000+</p>
+      <p>美国内衣品牌 Lively 让顾客申请当「推广人」（evangelist）：2017 年 1,000 人，后来涨到 <strong>10 万人以上</strong>。推广人得的是：新品提前试、推荐新顾客得赠品、活动邀请；回报是给反馈——品牌的私信、邮件、投票真决定了产品，比如 Go Nude 系列的五个颜色、一个包容尺码选项，都是推广人投出来的；推广人还会被放进品牌的宣传物料里。发帖没有硬指标，但必须标明是广告合作。创始人原话：这个项目是「双向的」。媒体评价也点明了：<strong>这比请网红便宜得多。</strong></p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://staging.glossy.co/fashion/how-livelys-100000-member-customer-ambassador-program-has-fueled-its-growth/">Glossy 报道</a></p>
+    </div>
+    <div class="ccard">
+      <span class="qtag">中国先例 · 顾客故事</span>
+      <h3>内外 NEIWAI「没有一种身材是微不足道的」</h3>
+      <p>2020 年三八，内外拍了一支 14 分钟短片加一组照片，出镜的是<strong>从社交媒体上招募的六位真实穿着者</strong>——她们先在网上分享过自己的故事，品牌再请她们来：有被叫「馒头腰」的、有带疤痕的、有 58 岁的「马姐」（她的话：「这具身体我爱了 58 年，还在爱」）。2020 年微博播放 26.2 万、微信 48 小时阅读约 10 万；2021 年同话题热度更高（RADII 报道话题峰值 1,650 万次浏览，Dao Insights 的数字是 693 万——<strong>两个来源数字不一致，都列在这里，不取舍</strong>）。这是离咱们最近的证明：顾客故事不用找演员，从顾客里招。</p>
+      <p class="src" style="margin-top:8px">来源：<a href="https://radii.co/article/brandstorm-neiwai">RADII</a>；<a href="https://jingdaily.com/posts/lingerie-neiwai-chinese-women-body-diversity">Jing Daily</a></p>
+    </div>
+    <div class="ccard">
+      <h3>另外三家的具体机制</h3>
+      <ul>
+        <li><strong>The Little Bra Company「A-Team」：</strong>明说「不要求粉丝量，微型创作者和第一次参加的都欢迎」。给免费产品、新品提前试、个人专属折扣码、推荐佣金，还有机会被品牌官网和社媒选用。</li>
+        <li><strong>Feelingirl 三层并行：</strong>① 推荐——你送朋友 20 美元、自己得 30 美元；② 品牌推广人——专属码、佣金、免费产品，要交高质量照片视频，品牌可转发或用作广告；③ 联盟佣金 10%—15%。它还有一句现成的话术：「把你穿 Feelingirl 的照片发邮件给我们，就可能登上我们的 Instagram 和官网。」</li>
+        <li><strong>Aerie #AerieREAL（2014 年至今）：</strong>第一个用<strong>不修图的真人照片</strong>的大品牌，鼓励顾客带话题发自己的照片和故事；2016 年起设「Role Models」，请真实女性在店里聊身材自信。（网传「每发一帖捐 1 美元」来自二手来源，未核实，本页不采用。）</li>
+      </ul>
+      <p class="src" style="margin-top:8px">来源：<a href="https://www.thelittlebracompany.com/pages/ambassador-program">Little Bra Company</a>；<a href="https://feelingirl.com/pages/11">Feelingirl</a>；<a href="https://investors.ae.com/press-releases/news-details/2019/Aerie-Continues-to-Accelerate-Growth-Expands-AerieREAL-Role-Model-Family/default.aspx">Aerie 2019 新闻稿</a></p>
+    </div>
+    <div class="ccard">
+      <h3>落到咱们门店：每家店 10 位推广人</h3>
+      <ul>
+        <li><strong>人选：</strong>从量体检查后最满意的顾客里请，每家店先请 10 位。不看粉丝量，看她愿不愿意讲。</li>
+        <li><strong>名头：</strong>就叫「内衣文化推广人」（或身材文化推广人），跟年会那套「形象大使、联合发起人」的名头体系是一条线，只是落到顾客层。</li>
+        <li><strong>她做什么：</strong>在 3 平米陈列前留一张<strong>故事卡</strong>——一张穿外衣的照片（或内衣挂着拍）＋一句她自己的话（比如「我穿错尺码穿了十年」）＋她量体前后的尺码。每月换一位上墙，这面墙就是「穿了的人在说话」。</li>
+        <li><strong>她得什么：</strong>每月主推款提前试、一个带她名字的专属码（朋友用码得优惠）、带朋友来量体；奖励只给产品不给现金——比如成功推荐 3 位朋友，送一件文胸（学 Lively）。不设发帖指标。</li>
+        <li><strong>规矩：</strong>照片和故事必须本人<strong>书面同意</strong>才能用；宣传时要标明是品牌合作；绝不拍试衣间照片，绝不拿「发照片」当领礼品的强制条件。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 7 全年日历 ============ -->
+<section id="calendar">
+  <div class="sec-head"><span class="no">08</span><h2>全年日历：四季换主题，动作一个不变</h2></div>
+  <p class="sec-sub">2027 年的节庆日期都已核过。门店每个节点要做的事只有三样：<strong>换陈列、换主推款、换一张卡</strong>。季度逻辑：一季度换新＋红色＋送礼；二季度轻薄舒适＋女神节母亲节＋618；三季度透气凉感＋七夕＋换季回结构款；四季度以旧换新高峰＋双11＋保暖＋年末礼盒。</p>
+  <div class="twrap">
+    <table class="dt">
+      <thead><tr><th>时间（2027）</th><th>当季产品角度</th><th>门店当天只做这一件轻事</th><th>参照案例</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1 月 · 新年焕新月</strong><br>（文化节启动月）</td><td data-l="产品角度">抽屉焕新、红色套装、「新年穿对尺码」</td><td data-l="门店动作"><strong>启动三件套：</strong>每位顾客免费重新量体，尺码卡落款 2027 年 1 月；回收箱正式开箱；陈列红＋肤色</td><td data-l="参照">维密／Nordstrom 量体模式；爱慕以旧换新</td></tr>
+        <tr><td><strong>2 月 5—6 日 · 春节</strong><br>（除夕 2 月 5 日，假期 2 月 5—13 日，羊年）</td><td data-l="产品角度"><strong>红色／本命年：</strong>红内衣图吉利，本命年（属羊）顾客尤其对口；品牌有现成的「红色计划」套装</td><td data-l="门店动作">陈列换红＋「红色讨吉利」礼盒（文胸＋内裤＋红袜）；拿旧文胸来，抵红色套装。<strong>不用办任何活动，一条红丝带系在陈列上就是全部装饰</strong></td><td data-l="参照">蕉内「Red Plan」红色计划套装；黛安芬红色新年款；Ubras 红色款</td></tr>
+        <tr><td><strong>2 月 12—14 日 · 情人节</strong><br>（2 月 14 日正日是调休工作日，活动提前到 12—13 日）</td><td data-l="产品角度">蕾丝、成套款、礼盒装；自己买和伴侣送礼都有</td><td data-l="门店动作">陈列上放礼品卡＋礼盒：「买一套，送包装和卡片」；买的人本人顺手做一次量体检查</td><td data-l="参照">阿里／天猫洞察：情人节、七夕、春节是内衣三大高峰</td></tr>
+        <tr><td><strong>2 月 20 日 · 元宵节</strong></td><td data-l="产品角度">年节收尾，浅色回归</td><td data-l="门店动作">撤红色陈列，换春季浅色；春节以旧换新加码的最后一天</td><td data-l="参照">—</td></tr>
+        <tr><td><strong>3 月 1—8 日 · 女神节（3 月 8 日，周一）</strong><br>对顾客只说「女神节」，不说妇女节</td><td data-l="产品角度"><strong>春季款：</strong>轻、浅色、无钢圈、透气；带上「没有一种身材是微不足道的」的身材自信角度——内外的 campaign 就是三八发的</td><td data-l="门店动作"><strong>全年最重要的一周：</strong>免费量体检查＋推广人故事卡上墙（第 07 节）＋以旧换新＋「带一位朋友来，两个人一起量体」。<strong>老模板在这一周办晚会——咱们用一周的量体日代替一晚的晚会</strong></td><td data-l="参照">内外「No Body Is Nobody」（2020／2021 年三八）</td></tr>
+        <tr><td><strong>4 月 · 春季换季</strong></td><td data-l="产品角度">薄、无痕，配轻薄春装；「大胸显小」、线条平整款</td><td data-l="门店动作">「春季抽屉检查」：顾客带她最旧的一件文胸来，店员陪她一起做底围拉力测试（第 06 节五信号），当面看弹性还在不在</td><td data-l="参照">Adore Me／Conturve 更换信号</td></tr>
+        <tr><td><strong>5 月 9 日 · 母亲节（周日）</strong></td><td data-l="产品角度">舒适优先：无钢圈、软杯、大码；<strong>送妈妈的礼物</strong>，不推性感款（京东商品直接打「母亲节礼物」标签）</td><td data-l="门店动作">「给妈妈买」：女儿带妈妈来（或带妈妈的尺码来）做免费量体；礼盒＋卡片。带朋友机制这一天就是母女档。<strong>推广人计划在 5 月启动</strong>——攒了三个月的满意顾客，正好够请 10 位</td><td data-l="参照">京东母亲节内衣商品页</td></tr>
+        <tr><td><strong>5 月 20 日 · 520</strong></td><td data-l="产品角度">小礼盒、成套款</td><td data-l="门店动作">只换一天陈列，买套装送一条内裤。不做 campaign——520 是零售通用日期，<strong>本次调研没找到内衣专属的出处</strong>，只当换陈列的日子</td><td data-l="参照">—（无内衣专属来源）</td></tr>
+        <tr><td><strong>5 月下旬—6 月 18 日 · 618</strong></td><td data-l="产品角度"><strong>入夏备货：</strong>轻薄、透气、莫代尔、无痕、运动文胸</td><td data-l="门店动作">主推款「店里价＝线上价」＋免费量体；微信预订、到店自提——<strong>能试穿，就是门店对线上的唯一优势，打明它</strong>。不跟线上拼直播拼低价</td><td data-l="参照">Ubras 均码针织标准；2025 双11 天猫内衣：蕉内第 1、Ubras 第 2、维密第 3（36 氪数据转引）</td></tr>
+        <tr><td><strong>7 月 · 盛夏凉感</strong></td><td data-l="产品角度">网眼、棉纱、吸湿排汗，配轻薄裙装；浅色系（腮红粉、白、鸽灰）</td><td data-l="门店动作">「凉感检查」：透气主推款上陈列；爱运动的顾客试运动文胸</td><td data-l="参照">季节选品指南（Marelia 等）</td></tr>
+        <tr><td><strong>8 月 8 日 · 七夕（周日）</strong><br>日期以多数来源为准，印物料前再对一遍农历</td><td data-l="产品角度">浪漫蕾丝套装、成套款、礼盒；红粉色回归</td><td data-l="门店动作">七夕礼盒上陈列＋陈列前打卡（穿外衣、本人同意）</td><td data-l="参照">阿里／天猫洞察：七夕为内衣三大高峰之一</td></tr>
+        <tr><td><strong>9 月 · 秋季换季</strong></td><td data-l="产品角度">换季叠穿：长线款、弹力蕾丝，酒红、森绿、深梅子色，轻缎面</td><td data-l="门店动作">「秋装搭配卡」：哪款文胸在西装、针织衫里面不露痕；回收箱为秋季清仓重新开箱</td><td data-l="参照">季节选品指南</td></tr>
+        <tr><td><strong>10 月 1 日 · 国庆黄金周</strong></td><td data-l="产品角度">出行舒适套装、探亲礼盒</td><td data-l="门店动作">陈列保持简单——黄金周人都在路上，不是门店到店高峰。<strong>这一周当补货周，不当冲刺周</strong></td><td data-l="参照">—</td></tr>
+        <tr><td><strong>10 月下旬—11 月 11 日 · 双11</strong></td><td data-l="产品角度"><strong>全年内衣销售最高峰：</strong>线上以舒适、无钢圈、均码款为主</td><td data-l="门店动作">10 月下旬微信发预售清单，11 日当天到店自提＋免费量体；以旧换新券可与双11 价叠加。<strong>不在店里办直播、不办促销晚会</strong></td><td data-l="参照">Ubras 2020 双11：均码文胸 3 亿元、天猫第一，1 小时 45 分破亿</td></tr>
+        <tr><td><strong>12 月 · 冬季保暖＋年末</strong></td><td data-l="产品角度"><strong>保暖内衣</strong>、真丝套装、睡衣家居服；暖而不臃肿的无痕保暖款 12 月走量</td><td data-l="门店动作">「保暖检查」：保暖主推款上陈列；圣诞、新年礼盒；公布年末以旧换新总账——「今年咱们门店一共收回了 X 件旧文胸」，给推广人发感谢礼</td><td data-l="参照">爱慕 2024 年重点含暖衣品类</td></tr>
+        <tr><td><strong>12 月 12 日 · 双12</strong></td><td data-l="产品角度">秋季款清仓、小礼品</td><td data-l="门店动作">一天会员日：不换陈列，只给会员主推款会员价（见第 09 节会员日）</td><td data-l="参照">—</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src" style="margin-top:8px">日期来源：<a href="https://www.trip.com/blog/chinese-new-year-calendar/">春节 2027（Trip.com）</a>；<a href="https://en.wikipedia.org/wiki/Mother's_Day_(United_States)">母亲节（维基）</a>；<a href="https://en.wikipedia.org/wiki/Qi_Xi">七夕（维基）</a>；<a href="https://www.jd.com/brand/13151bc3bdfacb88c1f8.html">京东红色／母亲节内衣商品页</a>；<a href="https://fashionchinaagency.com/understanding-the-chinese-lingerie-market/">Fashion China Agency 中国内衣市场（引 36 氪）</a>。注：2027 年中秋日期与国庆放假安排本次调研未核实，故未列入。</p>
+</section>
+
+<!-- ============ 8 最轻的10个打法 ============ -->
+<section id="ranked">
+  <div class="sec-head"><span class="no">09</span><h2>最轻的 10 个打法：按门店负担从轻到重排</h2></div>
+  <p class="sec-sub">排序标准：门店负担最轻、有具名品牌验证过、能带来新顾客或购买（不只是热闹）。前四个就是核心动作，其余按需加。</p>
+  <div class="ranked">
+    <div class="rk"><div class="num">1</div><div><h3>免费 5 分钟量体检查（走进店就量，隔着衣服）</h3><p>维密、Nordstrom、玛莎都在跑；只要一把软尺；而且它是唯一<strong>必然走到试穿</strong>的动作。</p><div class="why">跑法：软尺＋尺码卡；「不用预约，5 分钟」。</div></div></div>
+    <div class="rk"><div class="num">2</div><div><h3>以旧换新回收箱（拿旧文胸来，领券）</h3><p>Soma、Aerie、Intimissimi、拉波米验证；Intimissimi 有三到四成销售用上抵扣的数据；全部装备就是一个箱子加一本券。</p><div class="why">跑法：标识箱、只收洗净的、券抵 20—50 元（建议值，待总部定）、总部每月收箱。</div></div></div>
+    <div class="rk"><div class="num">3</div><div><h3>3 平米月度陈列＋一张 A5 文化卡</h3><p>搭好之后零人力，靠换主题讲一年的故事（红→浅→透气→保暖），卡负责教学。</p><div class="why">跑法：一款主推＋一面镜子＋一张卡（五查＋洗护＋换新信号）。</div></div></div>
+    <div class="rk"><div class="num">4</div><div><h3>带朋友，两个人都得好处</h3><p>Confetti &amp; Cloth 是双人各 10 美元礼品卡，Grail Bra 是双向积分，Feelingirl 是 20／30 美元——它带来的是<strong>新顾客</strong>，不只是老顾客再来一次。</p><div class="why">跑法：「带一位没来过的新朋友，你俩各得一份小礼／抵扣」。</div></div></div>
+    <div class="rk"><div class="num">5</div><div><h3>每月一天会员日（只在微信群里通知）</h3><p>一个会员价＋一项服务，前一天在群里说一声，没有任何到店成本。Soma 的会员体系就是积分＋5 美元奖励这一套。</p><div class="why">跑法：每月第一个周六，主推款会员价＋免费量体。</div></div></div>
+    <div class="rk"><div class="num">6</div><div><h3>「最旧文胸」检查日（每季度一天）</h3><p>和第 2 个是同一套动作，但钩子是「检查」本身：在柜台一起做底围拉力测试，两分钟教会第 06 节的换新信号。</p><div class="why">跑法：柜台拉力测试；最松一排能拉开 5 厘米以上＝该换了。</div></div></div>
+    <div class="rk"><div class="num">7</div><div><h3>陈列前打卡拍照</h3><p>Aerie、内外的顾客内容模式：免费内容＋真人口碑，成本就是一份小礼。必须穿外衣、在陈列前、书面同意。</p><div class="why">跑法：陈列前拍照＋带门店标签 → 小礼一份；转发先拿同意。</div></div></div>
+    <div class="rk"><div class="num">8</div><div><h3>顾客推广人（每家店 10 位）</h3><p>Lively、Little Bra Company 的模式缩小到一家店：提前试＋专属码＋产品奖励。需要一点日常维护，所以排在走进店就做的动作后面。</p><div class="why">跑法：请 10 位最满意的量体顾客；每月一个故事上墙。</div></div></div>
+    <div class="rk"><div class="num">9</div><div><h3>买套装送小礼（洗衣袋／内裤）</h3><p>保价格、顺带教洗护（洗衣袋本身就是文化卡的教具）；但礼品本身不带人进门，只促成已到店的人下单，所以靠后。拉波米的以旧换新礼就是环保购物袋。</p><div class="why">跑法：只随文胸＋量体一起送，不单独送进店的人。</div></div></div>
+    <div class="rk"><div class="num">10</div><div><h3>节日礼盒陈列（情人节／七夕／母亲节）</h3><p>换陈列很便宜，但单独做只是摆着好看；必须和第 1—4 个动作搭配才有效。</p><div class="why">跑法：节点前后 7 天，陈列上放礼盒＋卡片。</div></div></div>
+  </div>
+</section>
+
+<!-- ============ 9 1月启动包 ============ -->
+<section id="starter">
+  <div class="sec-head"><span class="no">10</span><h2>1 月启动包：第一个月只上三件，别贪多</h2></div>
+  <p class="sec-sub">年会（12 月 28—29 日）上宣布之后，门店 1 月只领三样东西、只做三个动作。跑顺了，再按季度加码——加码的节奏也定死，门店不用自己想。</p>
+  <div class="ladder">
+    <div class="lstep"><div class="lv">1 月 · 必做</div><h3>量体检查＋回收箱＋3 平米陈列</h3><p>物料包里：一把软尺、一摞尺码卡、一个回收箱、一本抵扣券、1 月陈列卡（红色主题）和文化卡。店员要学的只有量体四步和拨拢手法。</p><div class="price">启动月 · 只做这三件</div></div>
+    <div class="lstep"><div class="lv">3 月 · 加一件</div><h3>带朋友（女神节周上线）</h3><p>全年最旺的一周，把「带一位新朋友、两人一起量体」加上。双向小礼由总部统一备货。</p><div class="price">女神节周 · 3 月 1—8 日</div></div>
+    <div class="lstep"><div class="lv">5 月 · 加一件</div><h3>顾客推广人（母亲节启动）</h3><p>前三个月量体攒下的满意顾客正好够数：每家店请 10 位，故事卡上墙，专属码发下去。</p><div class="price">母亲节 · 5 月 9 日前后</div></div>
+    <div class="lstep"><div class="lv">全年 · 常规</div><h3>会员日＋季度检查日</h3><p>每月第一个周六会员日，每季度一天「最旧文胸」检查日。剩下的节日，照第 08 节日历换陈列就行。</p><div class="price">不用再学新动作</div></div>
+  </div>
+  <p class="small" style="margin-top:12px">年会发布环节的建议：一场趋势小秀（外衣造型，不是内衣走秀）＋一堂量体大师课＋现场发物料包，让门店 1 月跑同一个节目。这只是发布形式建议，年会议程本身不在本次调研范围内。</p>
+</section>
+
+<!-- ============ 10 价格 ============ -->
+<section id="price">
+  <div class="sec-head"><span class="no">11</span><h2>价格情报：顾客手机里看到的是什么价</h2></div>
+  <p class="sec-sub">定价之前先看清顾客在抖音上天天刷到的价格世界。数据来自抖音 2026 年 9—10 月女式内衣类目报告对广告素材的抽样统计，<strong>是报告方的估算，不是平台官方数据</strong>，看个大概水位就行。</p>
+  <div class="chartbox">
+    <h3>抖音成交价带（元）</h3>
+    <p class="small">文胸主流成交 39.9 元，走量靠 59.9—119 元；塑身衣主带 99—169.9 元，高价带 159—259 元；259 元以上市场就很薄了。</p>
+    <svg viewBox="0 0 720 218" role="img" aria-label="抖音内衣价格带条形图">
+      <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+        <text x="90" y="26" text-anchor="end" font-size="14" fill="var(--ink)" font-weight="700">文胸</text>
+        <rect x="100" y="12" width="120" height="22" rx="5" fill="var(--gold)"/>
+        <text x="228" y="28" font-size="13" fill="var(--ink2)">主流成交 ¥39.9</text>
+        <rect x="100" y="42" width="238" height="22" rx="5" fill="var(--red)"/>
+        <text x="346" y="58" font-size="13" fill="var(--ink2)">利润带 ¥59.9—119</text>
+        <text x="90" y="102" text-anchor="end" font-size="14" fill="var(--ink)" font-weight="700">塑身衣</text>
+        <rect x="100" y="88" width="280" height="22" rx="5" fill="var(--red)"/>
+        <text x="388" y="104" font-size="13" fill="var(--ink2)">主带 ¥99—169.9</text>
+        <rect x="100" y="118" width="338" height="22" rx="5" fill="var(--gold)"/>
+        <text x="446" y="134" font-size="13" fill="var(--ink2)">高价带 ¥159—259</text>
+        <rect x="100" y="148" width="60" height="22" rx="5" fill="var(--ink3)"/>
+        <text x="168" y="164" font-size="13" fill="var(--ink2)">¥259 以上：市场很薄</text>
+        <line x1="100" y1="182" x2="700" y2="182" stroke="var(--line)"/>
+        <text x="100" y="202" font-size="11" fill="var(--ink3)">条长按价格上限示意，非销量比例</text>
+      </g>
+    </svg>
+    <p class="axis-note">常见促销手法：「拍一发 N」多件装、第二件 0 元、断码清仓价。来源：<a href="https://youcloud.com/report/s/R1s2qGx/">有米云抖音女式内衣类目报告（2026 年 9—10 月）</a></p>
+  </div>
+
+  <h3 style="margin:24px 0 4px">门店「身材管理器」的价格现实——差距就是风险</h3>
+  <p class="muted" style="font-size:15px">门店里卖的「身材管理器」套装通常几千到一万多一套，还捆服务。被曝光的卖法是：先收几百到几千定金约「设计师上门量体」，量完<strong>看顾客的消费能力定价</strong>。下面这张表是法院案子里查实的价格，门店培训时值得当反面教材讲：</p>
+  <table class="prices">
+    <thead><tr><th>广州花都法院案（2020）查实明细</th><th>金额</th><th>备注</th></tr></thead>
+    <tbody>
+      <tr><td>塑身裤 3 条</td><td class="n">¥9,000</td><td>所谓「高科技定制」</td></tr>
+      <tr><td>长文胸 3 件</td><td class="n">¥6,000</td><td>实为带尺码标的标准码</td></tr>
+      <tr><td>腰夹＋塑身裤</td><td class="n">¥20,000</td><td>扣减后实付 ¥17,000</td></tr>
+      <tr><td>顾客总花费</td><td class="n"><strong>¥44,990</strong></td><td>店方拒开发票，曾开出餐饮发票；收据写「不退不换」</td></tr>
+      <tr><td>同款三件套在阿里巴巴的价格</td><td class="n"><strong>¥330 / 套</strong></td><td>法院查实</td></tr>
+    </tbody>
+  </table>
+  <p class="src" style="margin-top:8px">来源：广州花都（2020）粤0114民初2828号案 <a href="https://item.wusiku.top/A/fb/5b/22/vm.htm">wusiku.top</a>；定金与看人定价的曝光汇总 <a href="https://www.douyin.com/shipin/7419920734367156274">douyin.com</a></p>
+  <p style="font-size:15px;margin-top:14px"><strong>对咱们的启示：</strong>依姿两三千、三五千一套的价格带，本身站在安全区。私定的溢价必须靠说得清的服务撑住——真打版、有名有姓的量体师、约好的改衣次数——而不是靠「设计师上门」的仪式感。还有一条被反复曝光的：市面上多数所谓「量身定制」其实是<strong>「量身配码」</strong>（量完配一个标准码，再等 3—7 天演成定制）。咱们是哪种就说哪种；是真定制，就把版拿出来给顾客看。咱们的免费量体检查和那套的区别也要讲明：<strong>不收定金、不看人报价、量完不买也行。</strong></p>
+</section>
+
+<!-- ============ 11 红线 ============ -->
+<section id="redline">
+  <div class="sec-head"><span class="no">12</span><h2>红线：这些话一个字都不能说</h2></div>
+  <p class="sec-sub">抖音类目报告把禁用词列得最细，报告自己的抽样发现：约 60% 的样本广告用了「防下垂／防外扩／收副乳／矫正」这类话，约 15% 带减肥暗示——<strong>大家都这么说，不等于安全，恰恰是查得最多的。</strong>这张对照表建议直接印进文化节的话术卡。文化卡（第 06 节）里关于身材变化的说法，也必须按这一节收口。</p>
+  <div class="rl-wrap">
+    <table class="rl">
+      <thead><tr><th style="width:44%">✕ 不能说</th><th>✓ 这样说</th></tr></thead>
+      <tbody>
+        <tr><td class="bad">丰胸、增大、升杯、「小胸穿出 C 杯」、二次发育</td><td class="good">上身承托更稳，穿修身衣服线条更顺，视觉上更饱满</td></tr>
+        <tr><td class="bad">矫正胸型、纠正下垂、聚拢定型不反弹、永久不跑杯、穿出事业线</td><td class="good">日常穿有稳定承托，抬手弯腰不容易跑杯，靠的是版型和肩带结构</td></tr>
+        <tr><td class="bad">抗菌、抑菌、杀菌、除螨、「99% 抑菌」（没有检测报告时）</td><td class="good">面料透气干爽，久坐也不容易闷</td></tr>
+        <tr><td class="bad">消炎、缓解乳腺增生、治疗妇科炎症、改善宫寒痛经、预防乳腺结节</td><td class="good">经期前后换洗更安心，纯棉底裆亲肤透气</td></tr>
+        <tr><td class="bad">减肥、燃脂、暴汗瘦身、躺瘦、穿出小蛮腰、瘦肚子、「显瘦 20 斤」「21 天换一个人」</td><td class="good">外穿内搭都能收一收线条，穿紧身裙更平整</td></tr>
+        <tr><td class="bad">医用级、械字号、医院同款、医生推荐、术后专用、临床验证</td><td class="good">软支撑、无钢圈，日常穿不压胸；术后或敏感期建议先咨询医生再选款</td></tr>
+        <tr><td class="bad">零甲醛、零刺激、零风险、A 类母婴级</td><td class="good">写清真实的安全类别（如 GB 18401 B 类，可直接接触皮肤），检测报告拿得出来</td></tr>
+        <tr><td class="bad">低俗擦边：「老公受不了」「夜里别穿」「脱了给你看」</td><td class="good">居家穿舒服，出门穿也体面</td></tr>
+        <tr><td class="bad">身材羞辱：「飞机场没人要」「副乳太丢人」「胸小不配穿吊带」「女人不穿塑身衣是没有气质的」</td><td class="good">胸小也能穿得自在，选对杯型比硬挤更重要，舒服才是自己的</td></tr>
+        <tr><td class="bad">「穿一次就定型」「不用坚持、不用换码」</td><td class="good">脂肪管理就是长期管理：坚持穿、坚持拨肉、坚持换码，穿上行，脱下也行</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="src" style="margin-top:8px">来源：<a href="https://youcloud.com/report/s/R1s2qGx/">有米云抖音女式内衣类目报告（2026 年 9—10 月）</a>，禁用词分别对应《广告法》第 9、17、28 条及平台规则。</p>
+
+  <div class="lawgrid">
+    <div class="law"><div class="art">《广告法》第 9 条 · 绝对化用语</div><p>「国家级、最高级、最佳」及同类词禁用：第一、最、顶级、永久、100%、绝对、唯一、「全网销量第一」（除非有可核实的第三方来源和统计周期）。</p></div>
+    <div class="law"><div class="art">《广告法》第 17 条 · 医疗用语</div><p>内衣是普通服装，不是医疗产品：不能宣称治病，不能用医疗术语，不能用容易跟药品、医疗器械混淆的词。</p></div>
+    <div class="law"><div class="art">《广告法》第 28 条＋第 55 条 · 虚假广告与罚则</div><p>与实际不符的信息、编造的科研数据、编造的用户效果（假前后对比、假 testimonial）都算虚假广告。罚则：广告费 3—5 倍，或 20 万—100 万元；再犯或严重：5—10 倍或 100 万—200 万元，可吊销执照。</p></div>
+  </div>
+  <p class="src" style="margin-top:8px">来源：<a href="https://wjorg.com/glossary/guanggao-fa">wjorg.com《广告法》条款解读</a>；<a href="https://www.wipo.int/wipolex/en/legislation/details/6549">WIPO Lex《广告法》文本</a></p>
+
+  <h3 style="margin:24px 0 4px">图片和视频的红线</h3>
+  <p class="muted" style="font-size:15px">不能拍：真人试穿脱衣过程（解扣、换衣、镜头跟拍背影）、胸部臀部特写、慢动作挤压晃动、跳绳测试配「怎么跳都不晃」、透视面料、「透点」、看起来未成年的模特、学校宿舍场景、修图放大的前后对比配「告别副乳／改善下垂」。能拍的：穿着外衣的演示、平铺和模特陈列、面料与结构特写、全身平视镜头（单镜头不超过 2 秒）、明显成年（25 岁以上造型）的模特、职场和居家场景。<strong>试衣间内不拍照——这一条对打卡和推广人故事卡同样适用：照片只在陈列前拍、穿外衣拍；任何顾客照片发布前要书面同意，也不能拿「发照片」当领礼品的条件。</strong></p>
+
+  <div class="courtgrid">
+    <div class="court">
+      <h3>判例一 · 湖北枣阳</h3>
+      <p class="big">¥119,800 全额退</p>
+      <p>一家美容院进了 24 套「身材管理器」，宣传「重塑身形」，顾客反馈效果远没达到宣传。法院认定夸大宣传构成违约，判卖家收回存货、全额退款。</p>
+    </div>
+    <div class="court">
+      <h3>判例二 · 安阳曝光</h3>
+      <p class="big">¥31,840 无收据、退款被堵</p>
+      <p>另有顾客花 40,000 多买「高科技身材管理器」，没有 S 曲线还穿着难受；法院对无法证明的「高科技」说法按涉嫌虚假宣传处理。被曝光的固定话术就是：看前后对比照 → 交定金约设计师量体 → 按顾客的财力报价。</p>
+    </div>
+  </div>
+  <p class="src" style="margin-top:8px">来源：<a href="https://www.163.com/dy/article/KOAUEI8J053469LG.html">163.com（枣阳案）</a>；<a href="https://www.douyin.com/shipin/7419920734367156274">douyin.com（曝光汇总）</a></p>
+
+  <h3 style="margin:24px 0 4px">预付、退款、发票的规矩</h3>
+  <p class="muted" style="font-size:15px">单张记名预付卡不得超过 <strong>5,000 元</strong>（不记名 1,000 元），超了可罚 1 万—3 万元；「概不退款」「最终解释权归本店」这类条款无效（《民法典》第 497 条）；预付消费有 <strong>7 天冷静期</strong>可退，7 天后商家没按约履行的也能退。定制产品不适用 7 天无理由退货（《消费者权益保护法》第 25 条），但质量问题照样能退换（第 24 条）——所以私定必须先签订单：尺寸、价格、交付日期、改衣条款、退换约定写全，再收全款。发票和收据必须正经开，花都案里拒开发票本身就成了欺诈的证据。<strong>以旧换新的抵扣券也一样：面额、有效期、能不能叠加，印在券面上，不留口头解释空间。</strong></p>
+  <p class="src" style="margin-top:6px">来源：<a href="https://www.maxlaw.cn/n/20261014/11851223559039.shtml">maxlaw.cn（预付卡退款规则）</a>；<a href="https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html">市场监管总局（消法第 25 条）</a></p>
+
+  <h3 style="margin:22px 0 2px">文化节期间，内部明令禁止的动作</h3>
+  <ul class="dont">
+    <li>找托下单、假定金、假抢购</li>
+    <li>编造销量数字和顾客 testimonial</li>
+    <li>拍顾客穿内衣的前后对比照</li>
+    <li>承诺减肥、躺瘦、不用坚持就改变身材</li>
+    <li>「设计师上门量体」式定金套路</li>
+    <li>单张预付卡超过 5,000 元</li>
+    <li>收据上写「不退不换」</li>
+    <li>不是真定制的，不许说定制</li>
+    <li>在试衣间里拍照，或拿发照片当领礼品的条件</li>
+    <li>把穿过的内衣再当新品或二手内衣出售</li>
+  </ul>
+</section>
+
+<!-- ============ 12 待定 ============ -->
+<section id="open">
+  <div class="sec-head"><span class="no">13</span><h2>还没查到的，和等老大定的</h2></div>
+  <div class="openq">
+    <h3>三个问题定了，执行版就能落纸</h3>
+    <ul>
+      <li><strong>主推哪个品牌？</strong>本方案默认双层打法：依姿轻塑做普及面（当场试穿、明码标价），依洛缇私定做升单（回访时谈）。如果只推一个，全年日历的主推款和物料都要改。</li>
+      <li><strong>以旧换新券定多少？</strong>本页的 20—50 元是参照海外项目折算的<strong>建议值，不是任何品牌的现行价格</strong>。定高了伤毛利，定低了没吸引力，得总部按轻塑的毛利算完再定；回收的旧衣由总部找下游（捐赠渠道或拆解回收），门店不承诺处理方式之外的事。</li>
+      <li><strong>1 月的目标定多少？</strong>公开来源没有任何门店内衣活动的真实业绩和转化数据可参考，目标得按咱们自己门店的客量和客单来定，不能照着别人的数字拍。</li>
+    </ul>
+  </div>
+  <div class="gaps">
+    <h3>第二轮调研没查实的地方（明说，不糊弄）</h3>
+    <ul>
+      <li><strong>中国大陆的内衣以旧换新，只有爱慕一个可核实案例</strong>（2024 年 294 人参加、捐赠 2,833 件，试点规模）。内外、Ubras、蕉内、安莉芳、古今、曼妮芬都没有查到可核实的以旧换新项目——门店不要对外宣称「全国品牌都在搞回收」或已有全国回收合作方。</li>
+      <li><strong>一批中文行业站点的销售数字不可信：</strong>同一场双11 的内衣销售额，有站点分别写 28 亿、48 亿、92 亿元，互相矛盾，页面像是机器生成的。本页只采用了它的季节方向（情人节／七夕／春节高峰、夏季透气、冬季保暖），且这个方向有京东商品页和季节指南佐证；具体数字一概不用。</li>
+      <li><strong>七夕 2027 日期：</strong>维基、中国亮点等多数来源说是 8 月 8 日（周日），少数阿里系页面给出 8 月其他日期。本页用 8 月 8 日，印物料前务必再对一遍农历。</li>
+      <li><strong>I Support the Girls 的现状：</strong>Green Matters 2023 年报道称该机构当时处于休止状态。引用它只作海外捐赠模式的说明，不要把它写成咱们的合作方。</li>
+      <li><strong>Aerie 的合作方和奖励金额各来源不一致</strong>（5 美元抵扣／85 折／20 美元换购都有），机制可信、现行金额未核实。</li>
+      <li><strong>520 没有内衣专属出处</strong>，只当换陈列的日子，不做 campaign；2027 年中秋日期和国庆放假安排本次未核实，未列入日历。</li>
+      <li><strong>「八成女性穿错尺码」是行业广为引用的说法</strong>，不是实测数据，卡上可以用作开场白，但不能写成科学结论。</li>
+      <li><strong>本轮全部发现来自 2026 年 12 月 7 日的网络检索索引</strong>，没有逐店、逐个回收箱实地或在线核验；人民币券面额、具体城市的活动可得性均未确认。</li>
+      <li>12 月 28—29 日沈阳年会本身不在调研范围内，第 10 节的发布形式是建议，不是已核实的议程。</li>
+      <li><strong>依姿轻塑、依洛缇私定公开资料未核实（2026 年 12 月 9 日检索）：</strong>未找到与两个品牌名直接对应的官网、产品页、价格、成分、执行标准或检测报告。需总部提供吊牌、宣传册、检测报告原文后，才能评价面料、版型与定价，对外宣称在此之前不引用。</li>
+      <li><strong>「30 件便宜文胸不如 1 件轻塑」无对照证据：</strong>没有消费者测试、实验室比较或学术研究支持这个倍数，只能作价值主张修辞。</li>
+      <li>文胸更换周期各来源 3 个月至 12 个月不等，无统一标准，以变形信号为准。</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <p style="font-weight:800;margin-bottom:10px">全部来源（2026 年 12 月 7 日＋12 月 9 日检索，含体雕品牌全搜集）</p>
+  <div class="srcs">
+    <p>量体与陈列：<a href="https://stores.victoriassecret.com/us/ca/sacramento/bra-fitting-1643.html">维密门店量体</a>；<a href="https://www.nordstrom.com/browse/services/bra-fitting-services-and-guide">Nordstrom 量体服务</a>；<a href="https://sgmagazine.com/lifestyle/wear-it-right-with-a-bra-fitting-service-at-marks-spencers-new-lingerie-fitting-room/">玛莎新加坡量体室</a>；<a href="https://www.talktototem.com/insights/reports/neiwai-vs-ubras">Totem 内外报告</a>；<a href="https://beta.campaignasia.com/article/7-luxury-sectors-chinese-consumers-love-post-covid/468314">Campaign Asia（Ubras）</a></p>
+    <p>以旧换新：<a href="https://harperwilde.com/pages/recycle">Harper Wilde</a>；<a href="https://www.terracycle.com/en-US/about-terracycle/news/74938">Parade／TerraCycle</a>；<a href="https://wearsubset.com/pages/recycle">Subset</a>；<a href="https://www.italymagazine.com/featured-story/italian-lingerie-goes-green">Intimissimi 2010</a>；<a href="https://www.drapersonline.com/companies/multiples-and-etailers/intimissimi-launches-underwear-recycling-scheme">Intimissimi 英国</a>；<a href="https://www.soma.com/store/blog/whats-inside/donate-bras-with-soma">Soma</a>；<a href="https://www.tmj4.com/how-to-recycle-or-donate-your-bras">Aerie／Soma 汇总</a>；<a href="https://www.greenmatters.com/p/donate-bras">Bra Recyclers／I Support the Girls</a>；<a href="https://www.facebook.com/labomebra/posts/pfbid031HNYoxH2sBE2oniv8ENt4UhcQKWniHy8oR2JsoSFbfQHjYntdq4HTeWDBf9ZSB7il">拉波米</a>；<a href="http://static.cninfo.com.cn/finalpage/2025-04-25/1223280216.PDF">爱慕 2024 可持续报告</a></p>
+    <p>文化卡内容：<a href="https://www.shopscoopstudio.com/blogs/real-talk/how-to-wear-a-bra">ShopScoopStudio 穿法</a>；<a href="http://health.ce.cn/news/201707/04/t20170704_5395992.shtml">中国经济网穿法</a>；<a href="https://www.nationalbreastcancer.org/wp-content/uploads/Bra-Fit-Guide.pdf">NBCC 量体指南</a>；<a href="https://www.adoreme.com/how-often-to-replace-bras">Adore Me 更换</a>；<a href="https://conturve.com/blogs/news/how-to-care-for-your-bras-washing-drying-storage">Conturve 洗护</a>；<a href="https://www.womanandhome.com/fashion/how-often-should-you-change-your-bra/">Woman &amp; Home</a></p>
+    <p>顾客推广人：<a href="https://staging.glossy.co/fashion/how-livelys-100000-member-customer-ambassador-program-has-fueled-its-growth/">Lively（Glossy）</a>；<a href="https://www.thelittlebracompany.com/pages/ambassador-program">Little Bra Company</a>；<a href="https://feelingirl.com/pages/11">Feelingirl</a>；<a href="https://investors.ae.com/press-releases/news-details/2019/Aerie-Continues-to-Accelerate-Growth-Expands-AerieREAL-Role-Model-Family/default.aspx">Aerie 2019</a>；<a href="https://investors.ae.com/press-releases/news-details/2021/Aerie-Unveils-AerieREAL-Voices-Campaign-With-Aly-Raisman-Antonia-Gentry-Kelsea-Ballerini-Naenae-Twins-and-the-Rollettes-Taking-Center-Stage-to-Share-Their-Real-Selves/default.aspx">Aerie 2021</a>；<a href="https://radii.co/article/brandstorm-neiwai">内外（RADII）</a>；<a href="https://jingdaily.com/posts/lingerie-neiwai-chinese-women-body-diversity">内外（Jing Daily）</a></p>
+    <p>全年日历：<a href="https://www.trip.com/blog/chinese-new-year-calendar/">春节 2027</a>；<a href="https://en.wikipedia.org/wiki/Mother's_Day_(United_States)">母亲节</a>；<a href="https://en.wikipedia.org/wiki/Qi_Xi">七夕</a>；<a href="https://www.jd.com/brand/13151bc3bdfacb88c1f8.html">京东内衣商品页</a>；<a href="https://fashionchinaagency.com/understanding-the-chinese-lingerie-market/">Fashion China Agency</a>；<a href="https://marelia.co/blogs/the-boudoir/lingerie-for-every-season-summer-to-winter?_pos=36&_sid=a9b5e99e4&_ss=r">季节指南（Marelia）</a></p>
+    <p>带朋友与引流：<a href="https://www.threads.com/@confettiandclothboutique/post/DcBOkb0G4sK">Confetti &amp; Cloth</a>；<a href="https://www.instagram.com/p/DYNZYJ5iclc/">Grail Bra</a>；<a href="https://www.instagram.com/reel/DbycdI4NSWt/">Aerie 以旧换新活动（Instagram，二手来源）</a></p>
+    <p>被排除的旧模板：<a href="https://www.ybwyl.com/shiyongwen/huodongfangan/48218.html">美容院三八晚会模板</a></p>
+    <p>价格与合规：<a href="https://youcloud.com/report/s/R1s2qGx/">有米云抖音类目报告</a>；<a href="https://wjorg.com/glossary/guanggao-fa">wjorg.com《广告法》</a>；<a href="https://www.wipo.int/wipolex/en/legislation/details/6549">wipo.int</a>；<a href="https://www.maxlaw.cn/n/20261014/11851223559039.shtml">maxlaw.cn</a>；<a href="https://www.samr.gov.cn/zfjcj/tzgg/art/2023/art_615af9ed6bcd4974bf853dd2e02bc663.html">samr.gov.cn</a></p>
+    <p>内衣文化（12 月 9 日）：<a href="https://www.163.com/news/article/D7KIDGGE000181TI.html">网易槽值</a>；<a href="https://www.heben.com.tw/tw/recommendation/3893">赫本塑身衣</a>；<a href="https://youcloud.com/report/s/R1s2qGx/">有米抖音报告</a>；<a href="https://scjgj.sh.gov.cn/1072/20250627/2c984ad697a6779a0197aed159e115b1.html">上海市监抗菌提示</a>；<a href="https://www.jkdyx.cn/woman/wenxiongchimazongbuhe.html">健康第一线</a>；<a href="https://www.mulinlingerie.cn/cup-size-guide.html">沐霖尺码指南</a>；<a href="https://dir.jd.com/guide/jd-geo-guide-nv-shi-wen-xiong-2026-xin-kuan-v1">京东文胸指南</a>；<a href="https://health.clevelandclinic.org/best-material-for-underwear">克利夫兰诊所</a>；<a href="https://www.healthline.com/health/pregnancy/mom-butt">Healthline 妈妈臀</a>；<a href="https://finance.sina.cn/2024-04-26/detail-inatcshy6823071.d.html">苏州市监抽查</a></p>
+    <p>体雕品牌全搜集（12 月 9 日）：<a href="https://wenee.com.tw/pages/maison-wenee-the-well-being-lab">薇妮官网</a>；<a href="https://www.heben.com.tw/tw/recommendation/1241">赫本官网体验文</a>；<a href="https://dir.jd.com/guide/jd-geo-guide-ting-mei-qing-su-su-shen-yi-v1">京东婷美指南</a>；<a href="https://hk.triumph.com/products/smooth-infinity-bodysuit-10227040-0004">黛安芬香港官网</a>；<a href="https://m.chinapp.com/best/sushen.html">品牌网塑身十大</a>；<a href="https://youcloud.com/report/s/R1s2qGx/">有米抖音报告</a>；<a href="https://www.jiemian.com/article/9917676.html">界面新闻 Skims</a>；<a href="https://en.wikipedia.org/wiki/SPANX">Spanx 维基</a></p>
+    <p>判例与曝光：<a href="https://www.163.com/dy/article/KOAUEI8J053469LG.html">163.com（枣阳案）</a>；<a href="https://item.wusiku.top/A/fb/5b/22/vm.htm">wusiku.top（花都案）</a>；<a href="https://www.douyin.com/shipin/7419920734367156274">douyin.com（曝光汇总）</a></p>
+  </div>
+  <p class="small" style="margin-top:16px">调研整理：2026 年 12 月 7 日（第二轮打法）＋12 月 9 日（第三轮内衣文化、第四轮体雕品牌全搜集）。下一步：老大定下主推品牌、券面额和 1 月目标，再出门店执行版物料清单。</p>
+</footer>
+
+</div>
+</body>
+</html>
