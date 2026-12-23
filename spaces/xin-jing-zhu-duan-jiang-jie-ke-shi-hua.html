@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>心经逐段讲解 · 按大段分 · 逐句逐词翻成人话</title>
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+
+      :root {
+        --paper: #f6f1e7;
+        --card: #fffdf8;
+        --ink: #2c2620;
+        --ink-soft: #5c5347;
+        --ink-faint: #8a7f6f;
+        --line: #ddd2bf;
+        --cinnabar: #a03a2a;
+        --cinnabar-soft: #f7e8e2;
+        --teal: #3d6b5e;
+        --teal-soft: #e6efe9;
+        --gold: #96762f;
+        --gold-soft: #f4ecd7;
+        --shadow: 0 1px 2px rgba(60, 48, 30, .06), 0 10px 28px rgba(60, 48, 30, .07);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --paper: #191613;
+          --card: #23201b;
+          --ink: #ece3d2;
+          --ink-soft: #c4b9a5;
+          --ink-faint: #978a76;
+          --line: #3d372d;
+          --cinnabar: #e08a76;
+          --cinnabar-soft: #38251f;
+          --teal: #8fc0ae;
+          --teal-soft: #22322c;
+          --gold: #d3b26a;
+          --gold-soft: #332c1d;
+          --shadow: 0 1px 2px rgba(0,0,0,.35), 0 10px 28px rgba(0,0,0,.3);
+        }
+      }
+
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", sans-serif;
+        font-size: 16px;
+        line-height: 1.75;
+        -webkit-font-smoothing: antialiased;
+      }
+      .wrap { max-width: 780px; margin: 0 auto; padding: 0 18px 64px; }
+
+      /* ---------- 页头 ---------- */
+      header.top { padding: 40px 0 8px; text-align: center; }
+      .top .series { font-size: 13px; letter-spacing: .35em; color: var(--ink-faint); }
+      .top h1 {
+        margin: 14px 0 6px;
+        font-family: "KaiTi", "STKaiti", "Kaiti SC", "Microsoft YaHei", serif;
+        font-size: clamp(32px, 8vw, 44px);
+        font-weight: 700;
+        letter-spacing: .05em;
+      }
+      .top .sub { color: var(--ink-soft); font-size: 15px; margin: 0; }
+      .top .meta { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+      .top .meta span {
+        font-size: 12.5px; color: var(--ink-soft);
+        border: 1px solid var(--line); border-radius: 999px; padding: 3px 12px;
+        background: var(--card);
+      }
+      .rule { display: flex; align-items: center; gap: 14px; margin: 26px auto 4px; max-width: 420px; }
+      .rule::before, .rule::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+      .rule i { width: 7px; height: 7px; border-radius: 50%; background: var(--cinnabar); display: block; }
+
+      .panel {
+        margin: 22px 0 6px; background: var(--card); border: 1px solid var(--line);
+        border-radius: 14px; box-shadow: var(--shadow); padding: 18px 20px;
+      }
+      .panel h2 { margin: 0 0 8px; font-size: 16.5px; }
+      .panel p { margin: 0 0 8px; color: var(--ink-soft); font-size: 14.5px; }
+      .panel p:last-child { margin-bottom: 0; }
+      .panel b { color: var(--ink); }
+
+      /* 大段地图 */
+      .map { display: grid; gap: 8px; margin-top: 12px; }
+      .map a {
+        display: flex; gap: 12px; align-items: baseline; text-decoration: none; color: var(--ink);
+        border: 1px solid var(--line); border-radius: 10px; padding: 9px 14px; background: var(--paper);
+      }
+      .map a .n { font-weight: 700; color: var(--cinnabar); white-space: nowrap; font-size: 14px; }
+      .map a .t { font-weight: 700; white-space: nowrap; }
+      .map a .s { color: var(--ink-soft); font-size: 13.5px; }
+      @media (max-width: 560px) { .map a { flex-wrap: wrap; gap: 2px 10px; } .map a .s { flex-basis: 100%; } }
+
+      /* 反复用的词 */
+      .base { margin-top: 12px; display: grid; gap: 8px; }
+      .base .item { display: flex; gap: 12px; align-items: baseline; background: var(--teal-soft); border-radius: 10px; padding: 8px 14px; }
+      .base .w { font-weight: 700; white-space: nowrap; color: var(--ink); }
+      .base .d { color: var(--ink-soft); font-size: 14.5px; }
+
+      /* ---------- 大段 ---------- */
+      section.big { margin: 34px 0 0; scroll-margin-top: 14px; }
+      .big-head {
+        border-radius: 14px; padding: 16px 20px 14px; margin-bottom: 14px;
+        background: var(--teal); color: #fff;
+      }
+      @media (prefers-color-scheme: dark) { .big-head { color: #14201b; } }
+      .big-head .bno { font-size: 12.5px; font-weight: 700; letter-spacing: .22em; opacity: .85; }
+      .big-head h2 { margin: 2px 0 4px; font-size: 21px; line-height: 1.45; }
+      .big-head p { margin: 0; font-size: 14px; opacity: .92; }
+      .big-head p b { font-weight: 700; }
+
+      section.card {
+        background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+        box-shadow: var(--shadow); padding: 24px 24px 22px; margin: 0 0 18px;
+        scroll-margin-top: 16px;
+      }
+
+      /* ---------- 句子块 ---------- */
+      .sent + .sent { margin-top: 26px; padding-top: 24px; border-top: 1px dashed var(--line); }
+      .sent-no { font-size: 12.5px; font-weight: 700; letter-spacing: .18em; color: var(--cinnabar); }
+      .yuan {
+        font-family: "KaiTi", "STKaiti", "Kaiti SC", "Microsoft YaHei", serif;
+        font-size: clamp(20px, 5.4vw, 24px); line-height: 1.65; font-weight: 700;
+        margin: 8px 0 4px; letter-spacing: .02em;
+      }
+      .plain {
+        margin-top: 10px; background: var(--gold-soft); border-radius: 10px; padding: 11px 16px;
+        font-size: 15.5px; color: var(--ink);
+      }
+      .plain .plab { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: .18em; color: var(--gold); margin-bottom: 2px; }
+      .wlab { display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: .18em; color: var(--teal); margin: 16px 0 6px; }
+      .words { display: grid; gap: 6px; }
+      .words .wr { display: flex; gap: 12px; align-items: baseline; border: 1px solid var(--line); border-radius: 9px; padding: 6px 13px; }
+      .words .ww { font-weight: 700; white-space: nowrap; color: var(--ink); min-width: 4.5em; }
+      .words .ww.long { min-width: 7.5em; }
+      .words .wd { color: var(--ink-soft); font-size: 14.5px; }
+      .words .wd b { color: var(--ink); }
+
+      /* ---------- 讲透框 ---------- */
+      .deep {
+        margin-top: 18px; border: 1.5px solid var(--teal); border-radius: 14px; padding: 16px 18px 14px;
+        background: var(--teal-soft);
+      }
+      .deep > .dtitle { font-size: 16px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+      .deep > p { margin: 0 0 10px; color: var(--ink-soft); font-size: 14.5px; }
+      .deep > p b { color: var(--ink); }
+      .deep .rowline { display: flex; gap: 12px; align-items: baseline; background: var(--card); border-radius: 9px; padding: 8px 13px; margin-top: 6px; }
+      .deep .rowline b.k {
+        font-family: "KaiTi", "STKaiti", "Kaiti SC", serif; font-size: 18px; color: var(--cinnabar);
+        white-space: nowrap; min-width: 2.6em; text-align: center;
+      }
+      .deep .rowline span { color: var(--ink-soft); font-size: 14.5px; }
+      .deep .rowline span b { color: var(--ink); }
+      .deep .sum { margin-top: 12px; font-size: 14.5px; color: var(--ink); background: var(--card); border-radius: 9px; padding: 9px 13px; }
+
+      /* 十二因缘链 */
+      .chain { display: grid; gap: 0; margin-top: 6px; }
+      .chain .cl { display: flex; gap: 12px; align-items: baseline; background: var(--card); border-radius: 9px; padding: 8px 13px; }
+      .chain .cl b.k {
+        font-family: "KaiTi", "STKaiti", "Kaiti SC", serif; font-size: 18px; color: var(--cinnabar);
+        white-space: nowrap; min-width: 3.4em; text-align: center;
+      }
+      .chain .cl span { color: var(--ink-soft); font-size: 14.5px; }
+      .chain .cl span b { color: var(--ink); }
+      .chain .arr { text-align: center; color: var(--teal); font-size: 13px; line-height: 1.5; }
+
+      .note {
+        margin-top: 16px; border-radius: 10px; padding: 12px 16px;
+        border: 1px dashed var(--cinnabar); color: var(--ink-soft); font-size: 14.5px;
+      }
+      .note b { color: var(--cinnabar); }
+      .lizi { margin-top: 16px; background: var(--gold-soft); border-radius: 10px; padding: 12px 16px; }
+      .lizi .lab2 { display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: .18em; color: var(--gold); margin-bottom: 4px; }
+      .lizi p { margin: 0; color: var(--ink-soft); font-size: 15px; }
+      .lizi p b { color: var(--ink); }
+      .keyline {
+        margin-top: 18px; border: 1px solid var(--cinnabar); border-radius: 12px;
+        padding: 14px 18px 12px; background: var(--cinnabar-soft);
+      }
+      .keyline .lab { font-size: 12.5px; font-weight: 700; letter-spacing: .2em; color: var(--cinnabar); margin-bottom: 4px; }
+      .keyline .txt { font-size: 16px; line-height: 1.8; }
+      .keyline .txt em { font-style: normal; font-weight: 700; color: var(--cinnabar); }
+
+      section.card.zhou { text-align: center; }
+      section.card.zhou .yuan { font-size: clamp(21px, 5.8vw, 26px); }
+      section.card.zhou .plain, section.card.zhou .words { text-align: left; }
+
+      footer.end { text-align: center; color: var(--ink-faint); font-size: 13px; margin-top: 44px; line-height: 2; }
+      footer.end .big {
+        font-family: "KaiTi", "STKaiti", "Kaiti SC", serif; font-size: 19px; color: var(--ink-soft);
+        letter-spacing: .1em;
+      }
+
+      @media (max-width: 480px) {
+        section.card { padding: 20px 16px 18px; }
+        .words .wr { flex-direction: column; gap: 0; }
+        .words .ww, .words .ww.long { min-width: 0; }
+        .deep .rowline, .chain .cl { flex-direction: column; gap: 0; }
+        .deep .rowline b.k, .chain .cl b.k { text-align: left; }
+        .base .item { flex-direction: column; gap: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+
+      <header class="top">
+        <div class="series">中华文化经典 · 共读与精讲</div>
+        <h1>《心经》逐段讲解</h1>
+        <p class="sub">先按大段分，再一句一句讲，每一句里每个字、每个词，都翻成最简单的人话。</p>
+        <div class="meta">
+          <span>唐三藏法师玄奘 译</span>
+          <span>全文 260 字</span>
+          <span>经题 + 七大段 + 咒语</span>
+          <span>不需要任何佛学基础</span>
+        </div>
+        <div class="rule"><i></i></div>
+      </header>
+
+      <!-- 怎么分大段 -->
+      <div class="panel">
+        <h2>一、260 字是怎么分成大段的</h2>
+        <p>《心经》没有章节号，大段是按<b>它讲事的顺序</b>分的。整部经就做四件事：<b>先一句话把结论说完，再一步一步解释这句话，再说照着做会怎么样，最后把全部意思收成一句咒。</b>照这个顺序，全文分成七大段，前面加经题，后面以咒语收尾：</p>
+        <div class="map">
+          <a href="#d0"><span class="n">经题</span><span class="t">般若波罗蜜多心经</span><span class="s">这部经叫什么名字，名字每个词是什么意思</span></a>
+          <a href="#b1"><span class="n">第一大段</span><span class="t">先把结论一句话说完</span><span class="s">观自在菩萨修到深处，看清五样东西都是空的，一切苦就过去了</span></a>
+          <a href="#b2"><span class="n">第二大段</span><span class="t">解释什么叫「空」</span><span class="s">有形的东西和空不是两回事，它本身就是空，空就在它里面</span></a>
+          <a href="#b3"><span class="n">第三大段</span><span class="t">空的样子是什么样</span><span class="s">不生不灭、不垢不净、不增不减</span></a>
+          <a href="#b4"><span class="n">第四大段</span><span class="t">一连串的「无」</span><span class="s">把人认识世界的全套东西、苦的来路、修行的方法，一样一样说：都没有固定不变的实体</span></a>
+          <a href="#b5"><span class="n">第五大段</span><span class="t">看懂了，人会怎么样</span><span class="s">心里不挂着东西，就不害怕，最后得到彻底的安稳</span></a>
+          <a href="#b6"><span class="n">第六大段</span><span class="t">这条路谁走过</span><span class="s">过去、现在、未来一切佛，都是靠这个智慧成的</span></a>
+          <a href="#b7"><span class="n">第七大段</span><span class="t">总结，加上咒语收尾</span><span class="s">这个智慧能除一切苦，真实不虚；最后一句咒，把全经收完</span></a>
+        </div>
+        <p style="margin-top:12px">读法很简单：<b>第一大段是全经的结论，后面六段全是在解释、证明这一个结论。</b>每一段里，再按句子拆；每一句里，再按字、按词拆，一个不落。</p>
+        <p>本页用的是唐朝玄奘法师的译本。先把他的称呼也说清：「法师」是对精通佛法、能为众人讲法的出家人的尊称；「三藏」是佛典的三大类——经（佛说的话）、律（修行人要守的规矩）、论（后人解释佛法的书），玄奘三类全都通晓，所以尊称他为三藏法师。</p>
+      </div>
+
+      <!-- 先说清几个反复用的词 -->
+      <div class="panel">
+        <h2>二、先把几个反复出现的说法说清</h2>
+        <p>这几个说法全经到处用，先在这里用人话讲明白，后面再见到就不绕了。</p>
+        <div class="base">
+          <div class="item"><span class="w">梵语</span><span class="d">古印度的语言。佛经最早是用梵语传下来的，有些词只照着声音译成汉字，没有翻意思，比如「般若」「波罗蜜多」，见到这种词，要另外解释它的意思。</span></div>
+          <div class="item"><span class="w">空</span><span class="d">全经最要紧的一个字。<b>空不是没有，不是空空荡荡什么都不存在。</b>空是说：任何东西都没有一个自己就能存在、永远不变的「核」。它全靠许多条件凑在一起才出现，条件一变，它就变；条件散了，它就成了别的样子。比如一桌饭，是食材、火、水、厨师凑出来的，没有一个不变的「饭」藏在里面。</span></div>
+          <div class="item"><span class="w">条件（经里常说「因缘」）</span><span class="d">让一件东西出现、撑着它存在的各种因素。种子是因，土、水、阳光是缘，凑齐了才长出苗。后面讲「空」的时候反复说条件，就是这个意思。</span></div>
+          <div class="item"><span class="w">抓着不放（经里常说「执着」）</span><span class="d">认定一样东西是固定不变的、是我自己的，死死攥住不撒手。东西本来一直在变，人却要它不变，苦多半就是这么来的。</span></div>
+          <div class="item"><span class="w">修行</span><span class="d">不是躲到山里，是在日常日子里练习：让自己的心和行为一点点改对、改稳。行就是做，修就是把做错的、做偏的修正过来。</span></div>
+          <div class="item"><span class="w">此岸、彼岸</span><span class="d">打比方的说法：烦恼多、心里苦的这一边，叫此岸；心里安稳、不再受苦的那一边，叫彼岸。还是同一个人、同样的日子，只是心从这一边走到了那一边。</span></div>
+          <div class="item"><span class="w">佛、菩萨</span><span class="d">佛，是彻底觉悟了的人，什么都看明白了，心里再没有迷惑和苦。菩萨，是正在这条路上修行、觉悟自己、也帮助别人觉悟的人，还没有到佛的圆满程度。</span></div>
+        </div>
+      </div>
+
+      <!-- 经题 -->
+      <section class="big" id="d0">
+        <div class="big-head">
+          <div class="bno">经 题</div>
+          <h2>般若波罗蜜多心经</h2>
+          <p>这是这部经的名字，一共八个字。名字就是全经的缩影：<b>用看清真相的大智慧，渡过一切苦，到达安稳的彼岸——这是所有般若类经典里最核心的一部。</b></p>
+        </div>
+        <section class="card">
+          <div class="sent">
+            <div class="sent-no">经题 · 逐字逐词</div>
+            <p class="yuan">般若波罗蜜多心经</p>
+            <div class="plain"><span class="plab">说成人话就是</span>这部经讲的是：靠看清真相的大智慧过河，从苦的这边到安稳的那边；它是这一类经里最核心的一部。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">般若</span><span class="wd">读「波惹」。梵语只照声音译过来的词，意思是<b>看清事情真相的智慧</b>。它不是小聪明：聪明是脑子快、会算账；般若是看清一样东西是怎么来的、靠什么撑着、会往哪里变。</span></div>
+              <div class="wr"><span class="ww long">波罗蜜多</span><span class="wd">也是梵语音译，意思是<b>到彼岸</b>。就是从烦恼的这边，走到安稳的那边。</span></div>
+              <div class="wr"><span class="ww">心</span><span class="wd">这里不是心脏那个心，是<b>核心、精华</b>的意思，好比说一本书的「心」，就是它最要紧的那部分。讲般若的经有很多，合起来有六百卷，这一部是其中的核心。</span></div>
+              <div class="wr"><span class="ww">经</span><span class="wd"><b>记录佛所说的话的书</b>，叫经。</span></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 第一大段 -->
+      <section class="big" id="b1">
+        <div class="big-head">
+          <div class="bno">第一大段 · 总纲</div>
+          <h2>先把结论一句话说完</h2>
+          <p>这一段只有两句，是全经的结论：<b>谁，看清了什么，得到了什么结果。</b>后面二百多字，全是在解释这两句。</p>
+        </div>
+        <section class="card">
+          <div class="sent">
+            <div class="sent-no">第 1 句</div>
+            <p class="yuan">观自在菩萨，行深般若波罗蜜多时</p>
+            <div class="plain"><span class="plab">说成人话就是</span>观自在菩萨把看清真相的智慧，真修到了很深的时候——就在那个时候，他看清了下面这件事。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">观</span><span class="wd"><b>用心看、留心察看</b>，不只是眼睛扫一下，是把心放在上面仔细看。</span></div>
+              <div class="wr"><span class="ww">自在</span><span class="wd"><b>自由自在</b>：心不被外面的事牵着走，不被绑住，自己能做主。</span></div>
+              <div class="wr"><span class="ww">观自在</span><span class="wd">这位菩萨的名字。玄奘法师译作「观自在」，鸠摩罗什法师译作「观世音」，<b>是同一位菩萨</b>，就是大家熟悉的观音菩萨。名字的意思是：观照自己的心、也观照世间，得到自在。</span></div>
+              <div class="wr"><span class="ww">菩萨</span><span class="wd">修行觉悟自己、也帮助别人觉悟的人（前面已讲）。</span></div>
+              <div class="wr"><span class="ww">行</span><span class="wd"><b>真去做、真去修</b>。不是听过、读过、背得下来，是拿自己的身心一天一天去做。</span></div>
+              <div class="wr"><span class="ww">深</span><span class="wd"><b>做到了深处</b>，功夫沉下去了。像学游泳，在岸边看十年不如真下水练，练到深处才知道水底是什么样。</span></div>
+              <div class="wr"><span class="ww">般若</span><span class="wd">看清事情真相的智慧（经题里已讲）。</span></div>
+              <div class="wr"><span class="ww long">波罗蜜多</span><span class="wd">到彼岸（经题里已讲）。</span></div>
+              <div class="wr"><span class="ww">时</span><span class="wd"><b>那个时候、那个当下</b>。功夫到了深处的那一刻，看见了，不是想出来的。</span></div>
+            </div>
+            <div class="lizi"><span class="lab2">例 子</span><p>店里培训也一样：话术听十遍不算会，自己接待过一百个顾客，什么情况都接过，那才叫<b>行深</b>。老员工一看就知道顾客在想什么，说不清道理，可他就是知道——那是做深了长出来的本事。</p></div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 2 句 · 全经最要紧的一句</div>
+            <p class="yuan">照见五蕴皆空，度一切苦厄</p>
+            <div class="plain"><span class="plab">说成人话就是</span>他清清楚楚看见：组成一个人的五样东西，全都没有固定不变的核，全是靠条件凑成的。这样一看透，所有的苦和难关，就都过得去了。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">照</span><span class="wd"><b>像灯光照亮屋子一样</b>。灯一开，屋里有什么一眼就清楚，不用猜。</span></div>
+              <div class="wr"><span class="ww">见</span><span class="wd"><b>亲眼看见</b>。照见合起来：不是想明白的，是直接看见的。</span></div>
+              <div class="wr"><span class="ww">五蕴</span><span class="wd">「蕴」是<b>堆积、聚在一起</b>的意思。五蕴就是<b>组成一个人的五堆东西</b>：色、受、想、行、识。下面专门讲透，一个一个说。</span></div>
+              <div class="wr"><span class="ww">皆</span><span class="wd"><b>全都、每一个</b>，没有例外。</span></div>
+              <div class="wr"><span class="ww">空</span><span class="wd"><b>没有固定不变的核，全靠条件凑成，条件变它就变</b>（前面已讲）。不是没有。</span></div>
+              <div class="wr"><span class="ww">度</span><span class="wd">和「渡」相通，<b>渡过去、走过去</b>，像渡河一样从这边到那边。</span></div>
+              <div class="wr"><span class="ww">一切</span><span class="wd"><b>所有的</b>。</span></div>
+              <div class="wr"><span class="ww">苦</span><span class="wd"><b>痛苦、难受</b>：身体的难受，心里的难受，都算。</span></div>
+              <div class="wr"><span class="ww">厄</span><span class="wd"><b>难关、灾难</b>，卡住过不去的处境。</span></div>
+            </div>
+
+            <div class="deep">
+              <div class="dtitle">讲透：五蕴是什么——一个人就是这五样</div>
+              <p>经里说「人」不直接说人，说的是这五样东西。把这五样弄明白，就知道「我」到底是由什么凑成的。</p>
+              <div class="rowline"><b class="k">色</b><span><b>身体，和一切看得见、摸得着的东西。</b>胳膊腿是色，桌子椅子也是色。它的特点是占地方、有形状，而且一直在变：人会长大、会老，东西会旧、会坏。</span></div>
+              <div class="rowline"><b class="k">受</b><span><b>感受。</b>事情落到身上那一下的感觉：舒服、不舒服、不好不坏。感受不是事情本身，同一样东西，冷的人穿上觉得暖，热的人穿上觉得闷。感受来得快，去得也快。</span></div>
+              <div class="rowline"><b class="k">想</b><span><b>想法、念头。</b>有了感受，脑子就开始贴标签、编说法：这个好、那个坏、他是不是对我有意见。很多人睡不着，不是事情没解决，是念头停不下来。</span></div>
+              <div class="rowline"><b class="k">行</b><span><b>念头推着你动的那股劲，加上习惯。</b>想说的话、想做的事，都是行；日子久了就成习惯，像水在河道里流，河道朝哪边，水就朝哪边。</span></div>
+              <div class="rowline"><b class="k">识</b><span><b>认识和分别。</b>眼睛一看就分出好看难看，脑子一转就分出亲和远。没有识，人认不得这个世界；可只凭第一眼下的判断，常常是偏的。</span></div>
+              <div class="sum">五样合起来就是一个人身心的全部：<b>色是身体，受是感觉，想是念头，行是行动和习惯，识是认识和判断。</b>一个人高兴、难受、发火、做决定，从头到尾没跳出这五样。而这五样每一样都在变、都靠条件撑着，所以说「五蕴皆空」。</div>
+            </div>
+
+            <div class="note"><b>这里最容易理解错。</b>一听「空」，就以为是什么都不在乎、什么都不用干，拿「空」当不做事的借口——这是理解跑偏了。恰恰相反：<b>看清东西是靠条件凑的，才知道去改条件。</b>认定事情死定了的人只会跟墙较劲；看清条件的人，会去找门在哪。</div>
+
+            <div class="lizi"><span class="lab2">例 子</span><p>一家店也是这样凑成的：老板、员工、顾客、地段、生意环境，哪个条件变了，店就跟着变。老顾客半年没来，认定「人心变了」的人就放弃了；看条件的人会问：是搬家了、手头紧了，还是上次哪句话让她不舒服了？<b>条件找出来，事就有办法。</b></p></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 第二大段 -->
+      <section class="big" id="b2">
+        <div class="big-head">
+          <div class="bno">第二大段 · 解释「空」</div>
+          <h2>有形的东西和空，不是一回事吗——就是一回事</h2>
+          <p>从这里起，是观自在菩萨对<b>舍利子</b>说话。先说清舍利子是谁：他是佛的弟子，名字叫舍利弗，「子」是尊称，经里称他舍利子。他在佛的弟子里<b>智慧第一</b>，是最能听懂深道理的学生。没有好学生问、好学生听，就没有这部经讲给后人。</p>
+        </div>
+        <section class="card">
+          <div class="sent">
+            <div class="sent-no">第 3 句</div>
+            <p class="yuan">舍利子，色不异空，空不异色</p>
+            <div class="plain"><span class="plab">说成人话就是</span>舍利子啊，有形的东西和「空」没有两样，空和有形的东西也没有两样——它们不是两件东西。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">舍利子</span><span class="wd">佛的弟子舍利弗的尊称，智慧第一（本段开头已讲）。这里是菩萨在叫他、提醒他听好。</span></div>
+              <div class="wr"><span class="ww">色</span><span class="wd"><b>一切有形状、占地方、看得见摸得着的东西</b>（五蕴里已讲）。</span></div>
+              <div class="wr"><span class="ww">不</span><span class="wd"><b>没有、不</b>。</span></div>
+              <div class="wr"><span class="ww">异</span><span class="wd"><b>不同、两样</b>。「不异」就是没有不同、不是两回事。</span></div>
+              <div class="wr"><span class="ww">空</span><span class="wd">没有固定不变的核、全靠条件凑成（前面已讲）。</span></div>
+            </div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 4 句</div>
+            <p class="yuan">色即是空，空即是色</p>
+            <div class="plain"><span class="plab">说成人话就是</span>有形的东西，当下就是空的；空，当下就在有形的东西里面。不要到东西外面去找空，空不在别处。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">即</span><span class="wd"><b>就是、当下就是</b>，不是「将来会变成」，是现在就是。</span></div>
+              <div class="wr"><span class="ww">是</span><span class="wd"><b>是</b>，判断词，和「即」连用，就是「本身就是」。</span></div>
+              <div class="wr"><span class="ww">色／空</span><span class="wd">色是有形的东西，空是没有固定不变的核（都已讲）。这一句把上一句说得更死：不是「差不多」，是「就是」。</span></div>
+            </div>
+            <div class="lizi"><span class="lab2">例 子</span><p>水和波浪：波浪就是水，水就是波浪，找不到离开水的波浪。再比如杯子，正因为杯子中间是空的，才能装水；屋子是空的，才能住人。<b>空不是坏事，空才有用、才有变化的可能。</b>一样东西要真是铁板一块、永远不变，它才什么都做不成。</p></div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 5 句</div>
+            <p class="yuan">受想行识，亦复如是</p>
+            <div class="plain"><span class="plab">说成人话就是</span>不光「色」是这样，感受、想法、行动习惯、认识判断，也全都是这样：当下就是空的。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww long">受想行识</span><span class="wd">五蕴里剩下的四样：<b>受是感受，想是念头，行是行动和习惯，识是认识和分别</b>（第一大段已逐个讲透）。</span></div>
+              <div class="wr"><span class="ww">亦</span><span class="wd"><b>也</b>。</span></div>
+              <div class="wr"><span class="ww">复</span><span class="wd"><b>又、再</b>，和「亦」连用就是「也同样」。</span></div>
+              <div class="wr"><span class="ww">如是</span><span class="wd"><b>像这样、就是这样</b>。「亦复如是」合起来：也同样是这个道理。</span></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 第三大段 -->
+      <section class="big" id="b3">
+        <div class="big-head">
+          <div class="bno">第三大段 · 空的样子</div>
+          <h2>一切东西真实的样子：不生不灭、不垢不净、不增不减</h2>
+          <p>上一段说「东西就是空」，这一段接着说：<b>站在空这个层面看，东西到底是什么样子。</b>一共三组对照，每组都是把人平时贴的标签拿掉。</p>
+        </div>
+        <section class="card">
+          <div class="sent">
+            <div class="sent-no">第 6 句</div>
+            <p class="yuan">舍利子，是诸法空相</p>
+            <div class="plain"><span class="plab">说成人话就是</span>舍利子啊，这一切东西真实的样子，就是「空」这个样子。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">是</span><span class="wd"><b>这、这个</b>，指着前面说的道理讲。</span></div>
+              <div class="wr"><span class="ww">诸</span><span class="wd"><b>一切、所有的</b>，「诸法」就是一切东西。</span></div>
+              <div class="wr"><span class="ww">法</span><span class="wd">经里「法」这个字用得很宽，<b>就是一切事物、一切东西、一切现象</b>：一张桌子是法，一个念头也是法。后文再见「法」，都是这个意思。</span></div>
+              <div class="wr"><span class="ww">相</span><span class="wd"><b>样子、相貌</b>。「空相」就是：东西真实的样子，是空的样子。</span></div>
+            </div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 7 句</div>
+            <p class="yuan">不生不灭，不垢不净，不增不减</p>
+            <div class="plain"><span class="plab">说成人话就是</span>真实的样子里，没有绝对的生出来和死掉，没有绝对的脏和干净，没有绝对的多和少。这些都是人站在自己的角度上贴的标签。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">生</span><span class="wd"><b>生出来、出现</b>。</span></div>
+              <div class="wr"><span class="ww">灭</span><span class="wd"><b>灭掉、消失</b>。「不生不灭」：东西不是凭空生出来的，也不是彻底没了，只是条件凑齐了换个样子出现，条件散了换个样子离开。</span></div>
+              <div class="wr"><span class="ww">垢</span><span class="wd"><b>脏、污垢</b>。</span></div>
+              <div class="wr"><span class="ww">净</span><span class="wd"><b>干净、清净</b>。「不垢不净」：脏和净是人分的，同一样东西，换个人、换个时候，看法就变了，东西本身没有贴着「脏」或「净」的牌子。</span></div>
+              <div class="wr"><span class="ww">增</span><span class="wd"><b>增加、变多</b>。</span></div>
+              <div class="wr"><span class="ww">减</span><span class="wd"><b>减少、变少</b>。「不增不减」：站在全体的角度看，东西只是从这里挪到那里、从这个样子变成那个样子，总的来说没有凭空多、也没有凭空白少。</span></div>
+            </div>
+            <div class="lizi"><span class="lab2">例 子</span><p>一杯水倒进河里，水没有「灭」，只是换了地方。一朵花谢了，不是彻底没了，它成了泥、成了种子。家里老人走了，他教你的话、养成的习惯，还在你身上活着——这就是<b>不生不灭</b>在日子里的样子。</p></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 第四大段 -->
+      <section class="big" id="b4">
+        <div class="big-head">
+          <div class="bno">第四大段 · 一连串的「无」</div>
+          <h2>把人从里到外数一遍：没有一样有固定不变的实体</h2>
+          <p>这一段最长，一连说了很多个「无」。「无」在这里不是「不存在」，是<b>没有固定不变的实体</b>。它数了四组东西：<b>五蕴、十八界、十二因缘、苦集灭道</b>。这四组下面逐组讲透，一个名词都不跳过。</p>
+        </div>
+        <section class="card">
+          <div class="sent">
+            <div class="sent-no">第 8 句 · 先说五蕴和六根六尘</div>
+            <p class="yuan">是故空中无色，无受想行识，无眼耳鼻舌身意，无色声香味触法</p>
+            <div class="plain"><span class="plab">说成人话就是</span>所以，站在「空」这个真实的样子里看：没有固定不变的色，也没有固定不变的受、想、行、识；没有固定不变的眼、耳、鼻、舌、身、意，也没有固定不变的色、声、香、味、触、法。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">是故</span><span class="wd"><b>所以、因为这个缘故</b>。承接上文：正因为一切东西都是空，所以下面这样说。</span></div>
+              <div class="wr"><span class="ww">无</span><span class="wd">这一段反复出现的字。<b>不是「什么都没有」，是没有固定不变、独立存在的实体。</b>眼睛还是眼睛，能看东西；只是说眼睛靠很多条件才存在、一直在变，没有一个不变的「眼睛核」。</span></div>
+              <div class="wr"><span class="ww long">眼耳鼻舌身意</span><span class="wd">这六个合起来叫<b>六根</b>：「根」是根本、窗口的意思，就是<b>人接收外面信息的六个窗口</b>。眼看、耳听、鼻闻、舌尝、身碰、意想，逐个见下面讲透框。</span></div>
+              <div class="wr"><span class="ww long">色声香味触法</span><span class="wd">这六个合起来叫<b>六尘</b>：「尘」是灰尘的意思，比喻<b>从外面来、落到人身上的六种信息</b>，多了会把心染乱，像灰尘落镜子上。逐个见下面讲透框。注意：这里的「色」和五蕴的「色」范围不同——五蕴的色指一切有形的东西，这里的色单指<b>眼睛看见的形色</b>。</span></div>
+            </div>
+
+            <div class="deep">
+              <div class="dtitle">讲透：六根和六尘——人就是靠这六个窗口活着</div>
+              <p>人认识世界，一共只有六个入口。每个入口只接一种信息，弄清了，就知道自己的世界是怎么拼出来的。</p>
+              <div class="rowline"><b class="k">眼</b><span><b>眼睛，看的窗口。</b>接的是形色：颜色、形状、远近。</span></div>
+              <div class="rowline"><b class="k">耳</b><span><b>耳朵，听的窗口。</b>接的是声音：说话声、音乐声、吵闹声。</span></div>
+              <div class="rowline"><b class="k">鼻</b><span><b>鼻子，闻的窗口。</b>接的是气味：香、臭。</span></div>
+              <div class="rowline"><b class="k">舌</b><span><b>舌头，尝的窗口。</b>接的是味道：酸甜苦辣咸。</span></div>
+              <div class="rowline"><b class="k">身</b><span><b>身体，碰的窗口。</b>接的是触感：冷热、软硬、疼痒。</span></div>
+              <div class="rowline"><b class="k">意</b><span><b>心意，想的窗口。</b>接的是心里起的念头、想起的画面、琢磨的事——经里把这些叫「法」，就是第六种被心接住的东西。</span></div>
+              <div class="sum">对着六个窗口，外面就有六种信息：<b>眼对色（形色），耳对声（声音），鼻对香（气味），舌对味（味道），身对触（触感），意对法（念头和想法）。</b>窗口叫六根，信息叫六尘，一一对应，错不了位：耳朵听不见颜色，眼睛看不见声音。</div>
+            </div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 9 句 · 十八界</div>
+            <p class="yuan">无眼界，乃至无意识界</p>
+            <div class="plain"><span class="plab">说成人话就是</span>从眼界开始，一直到意识界，这十八个类别，也全都没有固定不变的实体。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">界</span><span class="wd"><b>类别、范围</b>，像把东西分门别类，一类就是一界。</span></div>
+              <div class="wr"><span class="ww">眼界</span><span class="wd">十八界里的第一界。十八界是哪十八个，下面讲透，一个不少。</span></div>
+              <div class="wr"><span class="ww">乃至</span><span class="wd"><b>一直到、中间省略、直到最后</b>。经太短，中间的没法一个一个全写出来，就用「乃至」表示：从第一个数到最后一个，全都包括。</span></div>
+              <div class="wr"><span class="ww">意识界</span><span class="wd">十八界里的最后一界。第一界到最后一界都说了，意思就是<b>十八界一个不落，全在里面</b>。</span></div>
+            </div>
+
+            <div class="deep">
+              <div class="dtitle">讲透：十八界是哪十八个</div>
+              <p>十八界 = <b>六根（6 个窗口）+ 六尘（6 种信息）+ 六识（6 种认识）</b>。前两组上一句刚讲完，还差第三组「六识」：窗口接住信息的那一刻，心里生起的认识，就叫识。</p>
+              <div class="rowline"><b class="k">眼识</b><span><b>眼睛看见东西时，心里认出「这是什么」的那一下。</b>比如看见红色，认出是红灯。</span></div>
+              <div class="rowline"><b class="k">耳识</b><span><b>耳朵听见声音时，认出是什么声。</b>比如听出是有人在叫自己的名字。</span></div>
+              <div class="rowline"><b class="k">鼻识</b><span><b>鼻子闻到气味时，认出是什么味。</b>比如闻出饭香、闻出糊味。</span></div>
+              <div class="rowline"><b class="k">舌识</b><span><b>舌头尝到味道时，认出是什么味。</b>比如尝出太咸了。</span></div>
+              <div class="rowline"><b class="k">身识</b><span><b>身体碰到东西时，认出是什么感觉。</b>比如摸出是烫的、是凉的。</span></div>
+              <div class="rowline"><b class="k">意识</b><span><b>心里想事、琢磨、回忆、做梦时，那个能想的心。</b>它接的是念头和想法，不用靠外面的窗口，所以人闭上眼也能想事。</span></div>
+              <div class="sum">拿「看见一朵花」走一遍：<b>眼（窗口）+ 花的形色（信息）+ 眼识（认出这是花）</b>，三样凑齐，才有一次完整的「看见」。少了哪一样都看不成：眼睛坏了看不见，没有光看不见，心不在焉、眼睛睁着也像没看见。<b>人的整个世界，就是这十八样凑出来的，没有一样能单独成立——这就是这一句要说的事。</b></div>
+            </div>
+
+            <div class="lizi"><span class="lab2">例 子</span><p>手机推送一响，耳朵听见（耳、声、耳识），眼睛去看（眼、色、眼识），心跟着琢磨（意、法、意识），一天下来，人被这十八样轮流牵着跑。经里把它们一条一条数出来，是提醒你：<b>信息是一阵一阵流动的，别把每一阵都当成天大的事。</b></p></div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 10 句 · 十二因缘（上）</div>
+            <p class="yuan">无无明，亦无无明尽</p>
+            <div class="plain"><span class="plab">说成人话就是</span>没有固定不变的「无明」，也没有一个固定不变的「无明被消灭干净」的状态——连消灭烦恼这件事，也不要抓着不放。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">无明</span><span class="wd">「明」是明白、看清；「无明」就是<b>不明白、看不清真相，糊涂</b>。具体是：把会变的东西当成不变的，把凑成的东西当成天生就有的，把苦当成乐——看错了，还以为自己看对了。它是十二因缘的第一环，下面讲透。</span></div>
+              <div class="wr"><span class="ww">亦</span><span class="wd"><b>也</b>。</span></div>
+              <div class="wr"><span class="ww">尽</span><span class="wd"><b>灭尽、到头、没有了</b>。「无明尽」就是无明被消灭干净。</span></div>
+            </div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 11 句 · 十二因缘（下）</div>
+            <p class="yuan">乃至无老死，亦无老死尽</p>
+            <div class="plain"><span class="plab">说成人话就是</span>一直到最后一环：没有固定不变的老和死，也没有一个固定不变的「老死被消灭干净」的状态。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">乃至</span><span class="wd"><b>一直到</b>（前面已讲）。从第一环「无明」到最后一环「老死」，中间十环用这两个字带过，下面全部补齐。</span></div>
+              <div class="wr"><span class="ww">老死</span><span class="wd"><b>变老和死亡</b>，是十二因缘的最后一环。人老了、死了，随之而来的忧伤、悲痛、烦恼，也都包括在这一环里。</span></div>
+              <div class="wr"><span class="ww">尽</span><span class="wd"><b>灭尽、没有了</b>（上一句已讲）。</span></div>
+            </div>
+
+            <div class="deep">
+              <div class="dtitle">讲透：十二因缘——苦是怎么一环扣一环来的</div>
+              <p>「因缘」就是条件：一环是下一环的条件，环环相扣，凑成一条链子。这条链子讲的是<b>一个人的苦和生死轮转，是怎么一步一步形成的</b>。一共十二环，从「糊涂」开始，到「老死」结束。顺着读，是苦怎么来的；倒着看，任何一环断了，链子就断了，苦就停了。</p>
+              <div class="chain">
+                <div class="cl"><b class="k">1 无明</b><span><b>糊涂，看不清真相。</b>不知道东西都是靠条件凑的、一直在变，把暂时当永远，把凑成的当实有的。一切苦的链子，从看错开始。</span></div>
+                <div class="arr">↓ 因为糊涂，就会乱动</div>
+                <div class="cl"><b class="k">2 行</b><span><b>糊涂推动下做出的行为和冲动。</b>身体做的、嘴上说的、心里想的，都算。看错了，就会做错、说错、想错，给后面留下推动力。</span></div>
+                <div class="arr">↓ 行为会推着心走</div>
+                <div class="cl"><b class="k">3 识</b><span><b>那个能认识、能分别的心。</b>它带着过去行为留下的推动力，去寻找、投奔一个新的生命起点，好比种子落进土里。</span></div>
+                <div class="arr">↓ 心落下来，身心开始成形</div>
+                <div class="cl"><b class="k">4 名色</b><span><b>「名」是心理的部分（感受、想法这些看不见的），「色」是身体的部分（看得见的形体）。</b>名色合起来，就是一个新生命刚开始时那一团身心，像刚结成的胎。</span></div>
+                <div class="arr">↓ 身心长全，窗口长成</div>
+                <div class="cl"><b class="k">5 六入</b><span><b>六个窗口长成了。</b>就是前面讲的眼、耳、鼻、舌、身、意，「入」是进入的意思：外面的信息从这六个口进入，人开始能接收世界。</span></div>
+                <div class="arr">↓ 窗口一开，就开始接触</div>
+                <div class="cl"><b class="k">6 触</b><span><b>接触。</b>窗口碰上外面的信息，心认出它——三样碰到一起，就是一次接触。比如眼睛碰上形色，认出是朵花。</span></div>
+                <div class="arr">↓ 一接触，就有感受</div>
+                <div class="cl"><b class="k">7 受</b><span><b>感受。</b>接触之后立刻生起：舒服、不舒服、不好不坏。跟五蕴里的「受」是同一个字、同一个意思。</span></div>
+                <div class="arr">↓ 舒服的就想要，不舒服的就想推开</div>
+                <div class="cl"><b class="k">8 爱</b><span><b>贪爱。</b>这里的爱不是对人的感情，是<b>喜欢上了就想要、舍不得放</b>的那股贪劲：好吃的想多吃，好听的想多听。</span></div>
+                <div class="arr">↓ 想要，就会去抓</div>
+                <div class="cl"><b class="k">9 取</b><span><b>抓取、占为己有。</b>「爱」还只是心里想要，「取」是真伸手去抓、去抢、去攥住不放。</span></div>
+                <div class="arr">↓ 抓了，就留下了后果</div>
+                <div class="cl"><b class="k">10 有</b><span><b>留下了推动下一次生命的力量。</b>做过的事不会白做，抓取的行为会积成一股力量，推着这个人将来还要再来、再生。这股力量，经里叫「业」——说成人话，就是<b>做过的事留下的、会推着事情往下走的劲</b>。</span></div>
+                <div class="arr">↓ 有这股劲，就会再生</div>
+                <div class="cl"><b class="k">11 生</b><span><b>出生。</b>新的生命又开始了，又有了身体和心。</span></div>
+                <div class="arr">↓ 一生出来，就注定要变老</div>
+                <div class="cl"><b class="k">12 老死</b><span><b>变老、死亡，加上随之而来的忧伤、悲痛、烦恼。</b>链子到这里走完一圈；只要第一环「无明」还在，这个人带着糊涂死去，链子又会从头再转——这就是苦停不下来的原因。</span></div>
+              </div>
+              <div class="sum"><b>整条链子说成人话：</b>因为糊涂（无明），所以乱做（行）；乱做推着心（识）去投生，身心成形（名色）、窗口长成（六入），开始接触世界（触），有了感受（受），舒服的就贪（爱）、就抓（取），抓了就留下再来的力量（有），于是又出生（生），又老又死（老死）。<b>反过来：哪一环的条件变了，链子就松了。最要紧的是第一环——不糊涂了，看清了，后面一串就跟不上了。</b>经里说「无无明，亦无无明尽，乃至无老死，亦无老死尽」，是说这十二环也都是靠条件凑的，没有一环是固定不变的实体；连「我要把它们灭干净」这个念头，也不要死死抓着。</div>
+            </div>
+
+            <div class="lizi"><span class="lab2">例 子</span><p>坏习惯就是一条小链子：心里烦（糊涂不清净）就刷手机，刷着就熬夜，熬夜第二天就没精神，没精神就更烦。想通了的人不在链子末端使劲，<b>从源头换一个条件</b>，整条链子就变了——十二因缘讲的就是这个道理，只是它讲的是一生的大链子。</p></div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 12 句 · 苦集灭道</div>
+            <p class="yuan">无苦集灭道，无智亦无得</p>
+            <div class="plain"><span class="plab">说成人话就是</span>连「苦、集、灭、道」这套最根本的道理，也没有固定不变的框框；连智慧、连「我得到了」这个想法，也都没有固定不变的实体。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww long">苦集灭道</span><span class="wd">四个字是四条道理，合起来叫<b>四圣谛</b>：「谛」就是<b>真实的道理、实情</b>，「圣」是觉悟了的人，四圣谛就是觉悟了的人看清的四条实情。下面逐个讲透。</span></div>
+              <div class="wr"><span class="ww">智</span><span class="wd"><b>智慧</b>，这里指修行得到的智慧。</span></div>
+              <div class="wr"><span class="ww">亦</span><span class="wd"><b>也</b>。</span></div>
+              <div class="wr"><span class="ww">得</span><span class="wd"><b>得到、收获</b>。「无得」不是什么都得不到，是说没有一个固定不变的「成果」可以攥在手里，连「我得到了」这个念头都不立。</span></div>
+            </div>
+
+            <div class="deep">
+              <div class="dtitle">讲透：苦集灭道——四条实情，像医生看病四步</div>
+              <p>这是佛讲的最根本的一套道理，顺序像医生看病：<b>先说病是什么，再说病因是什么，再说病能不能好，最后说药方是什么。</b></p>
+              <div class="rowline"><b class="k">苦</b><span><b>实情一：人生有苦。</b>生、老、病、死是苦；想要的得不到是苦；讨厌的躲不开是苦；喜欢的留不住也是苦。先承认有苦，不躲。</span></div>
+              <div class="rowline"><b class="k">集</b><span><b>实情二：苦是有原因凑起来的。</b>「集」就是聚集、凑齐。苦不是天上掉下来的，是糊涂、贪爱、抓着不放这些条件凑齐了，才有了苦——正好接上十二因缘那条链子。</span></div>
+              <div class="rowline"><b class="k">灭</b><span><b>实情三：苦可以灭掉。</b>原因能凑齐，就能拆开；条件拆了，苦就停了。这一条给人希望：苦不是命定的。</span></div>
+              <div class="rowline"><b class="k">道</b><span><b>实情四：灭苦有路可走。</b>「道」就是道路、方法。照着正确的路去修行——把看法改对、把话说对、把事做对、把心定下来——就能一步一步走到苦灭掉的地方。</span></div>
+              <div class="sum">经里说「无苦集灭道」，不是说这四条道理不存在、不用学，而是说<b>不要把它们抓成死框框</b>：道理是用来走出苦的，不是用来攥在手里当宝贝的。连「无智亦无得」也是这个意思——<b>修行到深处，连「我有智慧了、我修行有成果了」这个念头都不挂在心上，那才真干净。</b></div>
+            </div>
+
+            <div class="lizi"><span class="lab2">例 子</span><p>手里攥一把沙子，越使劲攥，漏得越快；手摊开了，沙子反而留得住。帮人也是这样：帮完了总惦记回报，帮一次累一次；帮完就放下，人轻松，事也长久。<b>这就是「无得」在日子里的样子。</b></p></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 第五大段 -->
+      <section class="big" id="b5">
+        <div class="big-head">
+          <div class="bno">第五大段 · 结果</div>
+          <h2>看懂了的人，会怎么样</h2>
+          <p>前面讲的都是道理，这一段讲<b>结果落到人身上</b>：心里不挂着东西，就不害怕，就能远离糊涂颠倒，最后得到彻底的安稳。</p>
+        </div>
+        <section class="card">
+          <div class="sent">
+            <div class="sent-no">第 13 句</div>
+            <p class="yuan">以无所得故，菩提萨埵，依般若波罗蜜多故，心无挂碍</p>
+            <div class="plain"><span class="plab">说成人话就是</span>正因为不抓着「我得到了什么」不放，菩萨靠着这个到彼岸的大智慧，心里没有任何挂着放不下的东西。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">以</span><span class="wd"><b>因为、凭着</b>。</span></div>
+              <div class="wr"><span class="ww">所</span><span class="wd">放在动词前面，表示「……的东西」。<b>「所得」就是得到的东西</b>。</span></div>
+              <div class="wr"><span class="ww">故</span><span class="wd"><b>缘故、原因</b>。「以无所得故」就是：因为不抓着所得这个缘故。</span></div>
+              <div class="wr"><span class="ww long">菩提萨埵</span><span class="wd">「菩提」是<b>觉悟</b>；「萨埵」是<b>有情众生，就是有感情、有生命的人</b>。合起来是「觉悟的有情」，<b>就是菩萨的全称</b>，平时简称为菩萨。</span></div>
+              <div class="wr"><span class="ww">依</span><span class="wd"><b>依靠、靠着</b>。</span></div>
+              <div class="wr"><span class="ww">挂碍</span><span class="wd">「挂」是挂住，「碍」是挡住。<b>心里挂着放不下的东西，像衣服被钉子挂住，走一步扯一下。</b>放不下的得失、面子、旧事，都是挂碍。</span></div>
+            </div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 14 句</div>
+            <p class="yuan">无挂碍故，无有恐怖，远离颠倒梦想，究竟涅槃</p>
+            <div class="plain"><span class="plab">说成人话就是</span>因为心里没有挂碍，所以没有害怕；不再把假的当真的、把暂时的当永远的；最后到达彻底安稳的境界。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">无有</span><span class="wd"><b>没有</b>，两个字合起来还是没有，语气更肯定。</span></div>
+              <div class="wr"><span class="ww">恐怖</span><span class="wd"><b>害怕、恐惧</b>。人害怕，多半是怕失去挂在心上的东西；没有挂碍，怕的根就没了。</span></div>
+              <div class="wr"><span class="ww">远离</span><span class="wd"><b>远远离开、不再沾</b>。</span></div>
+              <div class="wr"><span class="ww">颠倒</span><span class="wd"><b>把上下、正反弄反了</b>：把会变的当成不变的，把凑成的当成实有的，把苦的根源当成快乐去追。</span></div>
+              <div class="wr"><span class="ww">梦想</span><span class="wd">这里不是理想，是<b>像做梦一样不真实的胡思乱想</b>：明明是假的，却当真去追、去怕。</span></div>
+              <div class="wr"><span class="ww">究竟</span><span class="wd"><b>到底、最终、彻底</b>，到了再没有往后的那一步。</span></div>
+              <div class="wr"><span class="ww">涅槃</span><span class="wd">梵语音译，意思是<b>烦恼全部熄灭后的彻底安稳</b>。像一团火，柴烧完了，火自然熄了，清凉安稳。它<b>不是死亡</b>：说的是心里的烦恼火灭了，人还活着，日子还过着，只是心里再不被烧了。</span></div>
+            </div>
+            <div class="lizi"><span class="lab2">例 子</span><p>出门前反复回去看门锁、看燃气的人，不是记性差，是心被挂住了。谈客户也一样：越怕丢单越谈不好；把该做的做足，心里先稳住，结果反而好。<b>一件事做完就放下，下一件事才进得来——这就是「心无挂碍」在日子里的样子。</b></p></div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 第六大段 -->
+      <section class="big" id="b6">
+        <div class="big-head">
+          <div class="bno">第六大段 · 谁走过这条路</div>
+          <h2>过去、现在、未来的佛，都靠这个智慧</h2>
+          <p>这一段令人心安：<b>这条路不是没人走过的险路，是所有佛都走过、走通了的路。</b>后学的人照着走，有前人的脚印在。</p>
+        </div>
+        <section class="card">
+          <div class="sent">
+            <div class="sent-no">第 15 句</div>
+            <p class="yuan">三世诸佛，依般若波罗蜜多故，得阿耨多罗三藐三菩提</p>
+            <div class="plain"><span class="plab">说成人话就是</span>过去、现在、未来所有的佛，都是靠着这个到彼岸的大智慧，才修成了最高、最圆满的觉悟。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">三世</span><span class="wd"><b>三个时间：过去、现在、未来。</b>「三世诸佛」就是一切时间里所有的佛，一个不漏。</span></div>
+              <div class="wr"><span class="ww">诸佛</span><span class="wd"><b>所有的佛</b>（「诸」是一切，「佛」是彻底觉悟了的人，都已讲）。</span></div>
+              <div class="wr"><span class="ww">依……故</span><span class="wd"><b>因为依靠……的缘故</b>（「依」是依靠，「故」是缘故，已讲）。</span></div>
+              <div class="wr"><span class="ww">得</span><span class="wd"><b>得到、修成</b>。注意：上一段刚说「无智亦无得」，这里又说「得」——不矛盾。上一段说的是<b>不要抓着「我得到了」这个念头</b>；这一段说的是<b>事实上修成了</b>。事做成了，心不挂着，这正是菩萨的样子。</span></div>
+              <div class="wr"><span class="ww long">阿耨多罗</span><span class="wd">梵语音译，意思是<b>无上</b>：再没有比它更高的了。</span></div>
+              <div class="wr"><span class="ww">三藐</span><span class="wd">梵语音译，意思是<b>正等</b>：正确、平等——觉悟得对，而且对一切都平等看待，不偏。</span></div>
+              <div class="wr"><span class="ww">三菩提</span><span class="wd">「三」在这里也是梵语音译的<b>正</b>，「菩提」是<b>觉悟</b>，合起来是<b>正觉</b>：真正的、正确的觉悟。三个词连起来——「阿耨多罗三藐三菩提」——就是<b>无上正等正觉：最高、最正确、最圆满的觉悟</b>，也就是成佛。</span></div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <!-- 第七大段 -->
+      <section class="big" id="b7">
+        <div class="big-head">
+          <div class="bno">第七大段 · 总结与咒语</div>
+          <h2>这个智慧能除一切苦——最后一句咒，把全经收完</h2>
+          <p>讲到最后，先用四个「咒」字把这个智慧夸到顶，再把全经的意思<b>收成一句可以随身带着念的话</b>。先讲清「咒」是什么：<b>把最核心的意思凝缩成的短句，字少、好记、好用，心乱的时候念一念，心能收回来、定下来。</b></p>
+        </div>
+        <section class="card">
+          <div class="sent">
+            <div class="sent-no">第 16 句</div>
+            <p class="yuan">故知般若波罗蜜多，是大神咒，是大明咒，是无上咒，是无等等咒，能除一切苦，真实不虚</p>
+            <div class="plain"><span class="plab">说成人话就是</span>所以要知道，这个到彼岸的大智慧，是最有力量的咒，是最光明的咒，是最高的咒，是没有任何咒能跟它相比的咒，它能除掉一切苦。这话是真的，一点不假。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">故知</span><span class="wd"><b>所以知道、由此可知</b>。讲了一路道理，到这里下结论。</span></div>
+              <div class="wr"><span class="ww">咒</span><span class="wd"><b>把核心意思凝缩成的短句</b>（本段开头已讲）。下面的四个咒，夸的都是同一个东西：般若智慧本身就是咒。</span></div>
+              <div class="wr"><span class="ww">大神咒</span><span class="wd">「神」是<b>力量大得不可思议</b>。「大神咒」：力量最大的咒。</span></div>
+              <div class="wr"><span class="ww">大明咒</span><span class="wd">「明」是<b>光明、明白</b>。「大明咒」：最能让人心里亮堂、明白的咒。</span></div>
+              <div class="wr"><span class="ww">无上咒</span><span class="wd"><b>最高的咒</b>，上面再没有了。</span></div>
+              <div class="wr"><span class="ww long">无等等咒</span><span class="wd">「等」是<b>同等、相比</b>，「等等」就是和它同等的东西。「无等等」：<b>没有任何东西能跟它同等、跟它相比</b>。</span></div>
+              <div class="wr"><span class="ww">能除</span><span class="wd"><b>能够除掉、去掉</b>。</span></div>
+              <div class="wr"><span class="ww long">真实不虚</span><span class="wd">「虚」是<b>假、空话</b>。「真实不虚」：<b>是真的，不是假的，不是空话</b>，语气非常肯定。</span></div>
+            </div>
+            <div class="lizi"><span class="lab2">例 子</span><p>家里老人常说一句「没事，慢慢来」，话很平常，可一家人慌乱的时候，它真能让人心安。咒的道理与此相通：<b>话短，意思深，心乱时反复念，心就收回到一处，慢慢定下来。</b></p></div>
+          </div>
+
+          <div class="sent">
+            <div class="sent-no">第 17 句 · 引出咒语</div>
+            <p class="yuan">故说般若波罗蜜多咒，即说咒曰</p>
+            <div class="plain"><span class="plab">说成人话就是</span>所以现在就说这个到彼岸大智慧的咒，咒是这样说的——</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">故说</span><span class="wd"><b>所以说</b>。</span></div>
+              <div class="wr"><span class="ww">即说</span><span class="wd"><b>随即就说、这就说</b>。</span></div>
+              <div class="wr"><span class="ww">咒曰</span><span class="wd">「曰」就是<b>说</b>。「咒曰」：咒是这样说的。下面就是咒的原文。</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card zhou">
+          <div class="sent">
+            <div class="sent-no">咒 语 · 全经最后一句</div>
+            <p class="yuan">揭谛，揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃</p>
+            <div class="plain"><span class="plab">说成人话就是</span>去吧，去吧，往彼岸去吧，大家一起往彼岸去吧，愿觉悟成就、圆满。</div>
+            <span class="wlab">逐 字 逐 词</span>
+            <div class="words">
+              <div class="wr"><span class="ww">揭谛</span><span class="wd">梵语音译，读「羯谛」，意思是<b>去、走、往前走</b>。连说两遍，是催促、是鼓励：走吧，走吧。</span></div>
+              <div class="wr"><span class="ww">波罗</span><span class="wd">就是「波罗蜜多」里的波罗，<b>彼岸</b>。「波罗揭谛」：往彼岸去吧。</span></div>
+              <div class="wr"><span class="ww">僧</span><span class="wd">这里是梵语里<b>一起、共同</b>的意思。「波罗僧揭谛」：大家一起往彼岸去吧——不是自己一个人走，是带着大家一起走。</span></div>
+              <div class="wr"><span class="ww">菩提</span><span class="wd"><b>觉悟</b>（前面已讲）。</span></div>
+              <div class="wr"><span class="ww">萨婆诃</span><span class="wd">梵语音译，咒语结尾常用的话，意思是<b>成就、圆满、愿这件事成</b>。合起来收尾：愿觉悟成就。</span></div>
+            </div>
+            <div class="keyline">
+              <div class="lab">全 经 收 束</div>
+              <div class="txt">二百六十字，绕了一大圈，最后落在一句催人往前走的话上：<em>不要停在苦的这边，去吧，大家一起，到安稳的那边去。</em>道理讲完了，剩下的就是自己走。</div>
+            </div>
+            <div class="lizi"><span class="lab2">说 明</span><p>相传玄奘法师西行取经、穿越沙漠遇险时，反复念诵的就是《心经》。人在最难的时候，能收住心的，往往正是这样简短有力的话。<b>平时诚心念诵，临事之时，心自然容易安定下来。</b></p></div>
+          </div>
+        </section>
+      </section>
+
+      <footer class="end">
+        <div class="big">照见五蕴皆空，度一切苦厄</div>
+        依洛缇商学院 · 中华文化经典共读与精讲系列 · 第一讲《心经》<br />
+        本页按七大段分段，逐句、逐字、逐词译成人话；文中名词，凡提到的一律讲透
+      </footer>
+
+    </div>
+  </body>
+</html>
