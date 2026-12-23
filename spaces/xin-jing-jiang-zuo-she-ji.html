@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>心经讲座设计 · 中华优秀经典文化系列讲座</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f2e8; --paper2:#efe7d6; --card:#fffdf7; --ink:#2b2620; --ink2:#5c5344; --ink3:#8a7d68;
+  --line:#ddd2bc; --red:#9c2b1e; --red-soft:#f3e2da; --gold:#a07d2c; --gold-soft:#f1e8cf;
+  --teal:#2f5d50; --teal-soft:#e0ebe4; --shadow:0 2px 14px rgba(60,45,20,.08);
+  --serif:"Noto Serif SC","Songti SC","STSong",serif; --sans:"Noto Sans SC","PingFang SC",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#171512; --paper2:#1e1b17; --card:#23201b; --ink:#ece4d4; --ink2:#bdb19c; --ink3:#8d8172;
+  --line:#3a352c; --red:#e0785f; --red-soft:#3a241e; --gold:#d3ab55; --gold-soft:#332c1a;
+  --teal:#7fbfa8; --teal-soft:#1d2e28; --shadow:0 2px 14px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:var(--serif)}
+a{color:var(--red)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+button,[role="button"],summary,select,input:not([type=checkbox]){min-height:2.25rem}
+
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(180deg,var(--paper2),var(--paper));border-bottom:3px double var(--line);padding:52px 0 40px;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"般若波罗蜜多";position:absolute;top:14px;left:50%;transform:translateX(-50%);font-family:var(--serif);letter-spacing:.9em;text-indent:.9em;font-size:12px;color:var(--ink3);white-space:nowrap}
+.hero .seal{display:inline-block;border:2px solid var(--red);color:var(--red);font-family:var(--serif);font-weight:700;font-size:13px;letter-spacing:.35em;text-indent:.35em;padding:5px 12px;border-radius:4px;margin:26px 0 18px}
+.hero h1{font-size:clamp(30px,6vw,52px);font-weight:900;line-height:1.25;margin:0 0 10px;letter-spacing:.04em}
+.hero h1 .accent{color:var(--red)}
+.hero .sub{font-family:var(--serif);font-size:clamp(16px,2.6vw,21px);color:var(--ink2);margin:0 0 6px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.hero .meta span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13.5px;color:var(--ink2)}
+.hero .five{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:26px}
+.hero .five div{font-family:var(--serif);font-size:15px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:6px;padding:10px 16px;box-shadow:var(--shadow)}
+.hero .five b{color:var(--red);font-size:17px}
+
+/* ---------- nav ---------- */
+nav.toc{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}
+nav.toc::-webkit-scrollbar{display:none}
+nav.toc .wrap{display:flex;gap:4px;padding-top:8px;padding-bottom:8px;white-space:nowrap}
+nav.toc a{color:var(--ink2);text-decoration:none;font-size:14px;padding:8px 12px;border-radius:6px;min-height:36px;display:inline-flex;align-items:center}
+nav.toc a:hover{background:var(--paper2);color:var(--ink)}
+
+section{padding:44px 0 8px}
+.kicker{font-size:13px;letter-spacing:.3em;color:var(--gold);font-weight:700;margin:0 0 6px}
+h2{font-size:clamp(23px,4vw,31px);font-weight:900;margin:0 0 8px;line-height:1.35}
+.lede{color:var(--ink2);max-width:760px;margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);padding:22px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+@media(max-width:820px){.g2,.g3,.g4{grid-template-columns:1fr}}
+.small{font-size:13.5px;color:var(--ink2)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;padding:2px 9px;border-radius:999px;background:var(--red-soft);color:var(--red);margin-bottom:8px}
+.tag.g{background:var(--gold-soft);color:var(--gold)} .tag.t{background:var(--teal-soft);color:var(--teal)}
+
+/* logic steps */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+@media(max-width:820px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 16px;position:relative;box-shadow:var(--shadow)}
+.step .n{font-family:var(--serif);font-size:30px;font-weight:900;color:var(--red);line-height:1}
+.step h3{margin:8px 0 6px;font-size:17px}
+.step p{margin:0;font-size:14px;color:var(--ink2)}
+.step::after{content:"→";position:absolute;right:-14px;top:38%;color:var(--gold);font-weight:700;z-index:2}
+.step:last-child::after{content:""}
+@media(max-width:820px){.step::after{content:"↓";right:auto;left:26px;top:auto;bottom:-16px}}
+
+/* pain list */
+.pain{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:820px){.pain{grid-template-columns:1fr}}
+.pain .card h3{margin:0 0 6px;font-size:18px;color:var(--red)}
+.pain .card p{margin:0;font-size:14.5px;color:var(--ink2)}
+
+/* timeline */
+.tl{border-left:2px solid var(--line);margin-left:8px;padding-left:26px;display:grid;gap:20px}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-33px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.tl-item h3{margin:0 0 4px;font-size:18px}
+.tl-item h3 span{color:var(--gold);font-size:14px;margin-left:8px;font-family:var(--sans);font-weight:500}
+.tl-item p{margin:0;color:var(--ink2);font-size:15px;max-width:820px}
+.tl-item.red h3{color:var(--red)}
+
+/* sutra map */
+.map{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;text-align:center}
+@media(max-width:820px){.map{grid-template-columns:1fr 1fr}}
+.map div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 10px;box-shadow:var(--shadow)}
+.map b{font-family:var(--serif);font-size:19px;display:block}
+.map span{font-size:13px;color:var(--ink2)}
+.map .hl{border-color:var(--red);background:var(--red-soft)}
+.bigline{font-family:var(--serif);font-size:clamp(19px,3.4vw,26px);font-weight:700;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 16px;margin:18px 0;box-shadow:var(--shadow);line-height:1.9}
+.bigline .r{color:var(--red)}
+
+/* phrase cards */
+.phrase{border-left:5px solid var(--red)}
+.phrase h3{font-size:21px;margin:0 0 2px}
+.phrase .orig{font-family:var(--serif);font-size:17px;color:var(--red);font-weight:700}
+.phrase dl{margin:12px 0 0;display:grid;gap:8px}
+.phrase dt{font-weight:700;font-size:13px;letter-spacing:.1em;color:var(--gold)}
+.phrase dd{margin:0;font-size:15px}
+.phrase .ask{background:var(--gold-soft);border-radius:8px;padding:10px 14px;font-family:var(--serif);font-size:15.5px}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{font-family:var(--serif);background:var(--paper2)}
+td:first-child{font-family:var(--serif);font-weight:700;white-space:nowrap}
+
+/* flow tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{font-family:var(--sans);font-size:15px;font-weight:700;padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink2);cursor:pointer;min-height:44px}
+.tabs button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.flow td.t{font-family:var(--serif);font-weight:700;color:var(--red);white-space:nowrap}
+.flow tr.hl td{background:var(--red-soft)}
+
+/* script box */
+.script{background:var(--paper2);border:1px dashed var(--gold);border-radius:10px;padding:18px 20px;font-family:var(--serif);font-size:15.5px}
+.script p{margin:0 0 8px}.script p:last-child{margin:0}
+
+/* checklist */
+.check{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.check li{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px 12px 44px;position:relative;font-size:15px;box-shadow:var(--shadow)}
+.check li::before{content:"✓";position:absolute;left:14px;top:11px;width:20px;height:20px;border:1.5px solid var(--teal);color:var(--teal);border-radius:5px;text-align:center;line-height:19px;font-size:13px;font-weight:700}
+.check li b{font-family:var(--serif)}
+.avoid li::before{content:"✕";border-color:var(--red);color:var(--red)}
+
+/* sutra full text */
+details.sutra{background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}
+details.sutra summary{cursor:pointer;font-family:var(--serif);font-weight:700;font-size:17px;padding:18px 22px;min-height:48px}
+details.sutra .body{padding:0 22px 22px;font-family:var(--serif);font-size:16.5px;line-height:2.1;letter-spacing:.03em}
+details.sutra .py{font-size:13px;color:var(--ink3);font-family:var(--sans);letter-spacing:0}
+
+footer{margin-top:56px;border-top:3px double var(--line);padding:28px 0 48px;color:var(--ink2);font-size:13.5px}
+footer a{word-break:break-all}
+.src{margin:0 0 6px}
+.note{background:var(--gold-soft);border-radius:10px;padding:16px 20px;font-size:14.5px}
+.warn{background:var(--red-soft);border-radius:10px;padding:16px 20px;font-size:14.5px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="seal">中华优秀经典文化系列讲座</div>
+    <h1>在经典中，<span class="accent">找回心力</span></h1>
+    <p class="sub">本期主讲 · 《心经》—— 260 个字，照见自己</p>
+    <p class="sub" style="font-size:15px">系列总论 ＋ 文脉与历史 ＋ 《心经》精讲与抄经体验</p>
+    <div class="meta">
+      <span>📅 2026年12月1日（周二）</span><span>🕘 9:00–17:00 领导人会议</span><span>🎓 商学院院长主讲</span><span>👥 对象：领导者 / 企业家</span>
+    </div>
+    <div class="five">
+      <div>在经典中 <b>找到方向</b></div>
+      <div>在经典中 <b>汲取力量</b></div>
+      <div>在经典中 <b>回归自己</b></div>
+      <div>在经典中 <b>滋养自己</b></div>
+      <div>在经典中 <b>疗愈自己</b></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#logic">课程塑造</a><a href="#pain">当下之痛</a><a href="#history">时代之痛·文脉</a><a href="#series">系列全图</a><a href="#xinjing">本期·心经</a><a href="#phrases">四句精讲</a><a href="#flow">半天流程</a><a href="#chaojing">抄经环节</a><a href="#venue">现场布置</a><a href="#prep">三天备课</a><a href="#pitfalls">避坑</a>
+</div></nav>
+
+<!-- 1 课程塑造 -->
+<section id="logic"><div class="wrap">
+  <p class="kicker">第一件事 · 先塑造这堂课</p>
+  <h2>这堂课不是“讲完经典”，是“用经典治心”</h2>
+  <p class="lede">一天讲不完所有经典，也不该讲完。12月1日只做两件事：<strong>第一，把“中华优秀经典文化系列讲座”这个大体系立起来</strong>——让领导者知道这是一个系列、后面还有课；<strong>第二，本期只深讲一部：《心经》</strong>，其余经典走马观花、作系列简介。塑造顺序严格按五步走，缺一步，课就散。</p>
+  <div class="steps">
+    <div class="step"><div class="n">壹</div><h3>先讲当下之痛</h3><p>不从经名、不从作者讲起。先问：你上一次真正平静，是什么时候？把今天在座每个人的焦虑先摆到桌面上。</p></div>
+    <div class="step"><div class="n">贰</div><h3>再讲时代之痛</h3><p>这些痛不是你一个人的，也不是这一代独有的。每一代人都有每一代人要疗愈的地方——古人有，党史上也有。</p></div>
+    <div class="step"><div class="n">叁</div><h3>点出文明的答案</h3><p>中华文明为什么延续不断？因为中国人迷失、心力不足、没有方向时，知道去哪里找回力量——回经典中找。</p></div>
+    <div class="step"><div class="n">肆</div><h3>立起系列讲座</h3><p>把系列体系包装成型：这不是一堂国学课，是领导者的一套修心课单。本期只是第一讲。</p></div>
+    <div class="step"><div class="n">伍</div><h3>落到本期《心经》</h3><p>为什么第一讲选《心经》？最短（260字）、最直指人心、本身最能疗愈——讲、诵、抄，一堂课全占。</p></div>
+  </div>
+</div></section>
+
+<!-- 2 当下之痛 -->
+<section id="pain"><div class="wrap">
+  <p class="kicker">开场素材 · 可以直接念</p>
+  <h2>现代人要疗愈的六个地方</h2>
+  <p class="lede">开场先列痛点，听众对号入座，课才进得去。下面六条，是讲《心经》时全网疗愈类课程反复命中的痛点——信息焦虑、职场内耗、太在意别人看法、怕失去、怕老怕病怕死、关系里记账。</p>
+  <div class="pain">
+    <div class="card"><h3>心迷茫</h3><p>事多、选择多、诱惑多，不知道该坚守什么、放下什么。决策时没有定盘星。</p></div>
+    <div class="card"><h3>心力不足</h3><p>压力大、节奏快、责任重。一遇挫折就被耗空，扛不住第二回合。</p></div>
+    <div class="card"><h3>心不定</h3><p>焦虑、内耗、失眠、易怒。开会前手心出汗，躺下后脑子里全是没处理完的事。</p></div>
+    <div class="card"><h3>放不下</h3><p>好的放不下：上季度的成功、那个大客户、那个头衔；坏的也放不下：一次失败、一次批评、一个对手。</p></div>
+    <div class="card"><h3>怕失去</h3><p>怕业绩下滑、怕被替代、怕决策错、怕名声受损。拥有什么，就牵挂什么，终日处于恐怖中。</p></div>
+    <div class="card"><h3>为付出记账</h3><p>“我为这个家、这个团队付出这么多”——把付出记在“我”的账上，等一个特定的回报，回报不到就受伤。</p></div>
+  </div>
+  <div class="bigline">一句话收口：<span class="r">你以为你握住的“焦虑”，其实是身体的紧 ＋ 一个感受 ＋ 一个标签 ＋ 一个冲动，临时凑成的一团云。</span><br><span style="font-size:15px;color:var(--ink2)">看清楚它是凑出来的，不是铁板一块——这就是《心经》说的“照见”，也是“度一切苦厄”的具体路径。</span></div>
+</div></section>
+
+<!-- 3 文脉 -->
+<section id="history"><div class="wrap">
+  <p class="kicker">第二步 · 文脉与历史</p>
+  <h2>时代之痛：每一代人，都在经典里找回过力量</h2>
+  <p class="lede">这一段只讲一条线：<strong>焦虑不是现代病。</strong>每个朝代都有自己的乱、自己的怕；不同的是疗愈的方式——帝王靠修德定心，文人靠悟把逆境变修行场，家族靠家训传心，共产党人靠信仰与自我革命。根都一样：回到经典，回到修身。</p>
+  <div class="tl">
+    <div class="tl-item"><h3>帝王线<span>以经典定心、定朝局</span></h3><p>唐太宗以人为镜、以史为镜，读《论语》治心；康熙、雍正、乾隆皆重《大学》《中庸》《易经》。帝王的焦虑不比谁小，靠的不是权力，是读经典、修德行。</p></div>
+    <div class="tl-item"><h3>文人线<span>把逆境悟成修行</span></h3><p>苏轼被贬黄州，读《金刚经》《庄子》，写出前后《赤壁赋》，苦难变成旷达；王阳明被贬龙场，在绝境中悟道、创立心学。文人疗愈靠一个“悟”字。</p></div>
+    <div class="tl-item"><h3>家族线<span>传的不是钱，是家风</span></h3><p>《颜氏家训》《朱子家训》《曾国藩家书》——一代代传下来的不是财产，是做人的规矩。家族靠经典稳住人心，这是最长效的疗愈。</p></div>
+    <div class="tl-item"><h3>玄奘线<span>本期《心经》的故事入口</span></h3><p>索达吉堪布讲《心经》时用的开场公案：玄奘西行，路遇病僧，留下治病，病愈后得赠梵文《心经》；此后每遇危难，读诵此经即转危为安；恒河边被绑去祭河神，求念完经再行刑，念至三遍，电闪雷鸣，众人惧而放人。一部经，陪一个人走过生死——这就是“在经典中找回力量”最有画面感的例子。</p></div>
+    <div class="tl-item red"><h3>共产党人线<span>党史一章 · 靠信仰与自我革命治心、治组织</span></h3><p>长征与遵义会议：组织在绝境中自我纠错、自我疗愈；延安整风、批评与自我批评：靠自我革命治心、治组织；毛泽东在延安窑洞读书、写《论持久战》，在最难的时候靠理论和信念稳住心；红色家书——赵一曼、方志敏《可爱的中国》，在生死面前靠信仰安顿心；邓小平三起三落，靠读书、靠信念扛过来。</p></div>
+  </div>
+  <div class="note" style="margin-top:20px"><strong>过渡句（照着念）：</strong>“你看，帝王、文人、家族、共产党人，处境完全不同，痛是一样的，药也是一味——回经典里，把心找回来。今天这一讲，我们就走进其中最短、也最直指人心的一部：《心经》。”</div>
+</div></section>
+
+<!-- 4 系列全图 -->
+<section id="series"><div class="wrap">
+  <p class="kicker">大体系 · 系列讲座全图</p>
+  <h2>中华优秀经典文化系列讲座 · 课程全图</h2>
+  <p class="lede">这一页是“塑造系列”的落点：12月1日把全图亮出来，让听众看到这是一个体系、自己在其中的位置，然后宣布——本期只讲《心经》，其余各部后续逐讲展开。</p>
+  <div class="grid g2">
+    <div class="card"><span class="tag">第一层 · 修身立命</span><h3 style="margin:0 0 8px">做人、做领导的根</h3><p class="small" style="margin:0">《大学》修身纲领 · 《论语》为政以德 · 《了凡四训》立命改命 · 《素书》德行与谋略</p></div>
+    <div class="card" style="border-color:var(--red)"><span class="tag">第二层 · 治心安神 ★ 本期</span><h3 style="margin:0 0 8px">焦虑、执着、欲望的解药</h3><p class="small" style="margin:0">《道德经》无为 · 《清静经》常清静 · <strong>《心经》破执（本期主讲）</strong> · 《金刚经》无所住 · 《太乙金华宗旨》回光内观</p></div>
+    <div class="card"><span class="tag g">第三层 · 决策战略</span><h3 style="margin:0 0 8px">看势、做局、定时位</h3><p class="small" style="margin:0">《易经》变与不变、时与位 · 《孙子兵法》不战而屈人之兵、谋定而后动</p></div>
+    <div class="card"><span class="tag t">第四层 · 身心一体</span><h3 style="margin:0 0 8px">身体是心的底盘</h3><p class="small" style="margin:0">《黄帝内经》怒伤肝、思伤脾，情绪先伤身；治未病，养生就是养心</p></div>
+  </div>
+  <p class="small" style="margin-top:14px">后续可续讲：《庄子》逍遥解缚 · 《中庸》情绪中和 · 《孟子》浩然之气 · 王阳明《传习录》事上磨练 · 《菜根谭》与《曾国藩家书》处世家风 · 毛泽东诗词与《论持久战》《实践论》（党史线）。</p>
+</div></section>
+
+<!-- 5 本期心经 -->
+<section id="xinjing"><div class="wrap">
+  <p class="kicker">本期主讲 · 《心经》</p>
+  <h2>260 个字，只讲一条主线、四个句子</h2>
+  <p class="lede">全网讲《心经》的方法高度一致：<strong>不要逐句讲完全经。</strong>中间“无色无受想行识……”那一大段（五蕴、十二处、十八界、十二因缘、四谛一路“无”下去），初学者一听就晕，索达吉堪布明确提醒：讲太深太快，初学的人反而会生误解。一堂课只讲结构地图 ＋ 四个句子，足够。</p>
+  <div class="map">
+    <div class="hl"><b>总纲</b><span>照见五蕴皆空<br>★ 本期重点</span></div>
+    <div><b>破执</b><span>中间“无……”一大段<br>一句话带过，不逐句讲</span></div>
+    <div class="hl"><b>得益</b><span>心无挂碍 · 无有恐怖<br>★ 本期重点</span></div>
+    <div><b>出发</b><span>揭谛揭谛<br>“去吧，到彼岸去吧”</span></div>
+  </div>
+  <div class="bigline">开讲先把这句话说两遍：<span class="r">“空”不是“什么都没有”，而是“没有独立不变的本质”。</span><br><span style="font-size:15px;color:var(--ink2)">水可以是冰、是蒸气、是云，没有固定不变的样子——但你不能说水不存在。花要种子、土壤、水、阳光才能开——条件变了，花就变了。现象还在，而且正因为“空”，一切才可以转化。</span></div>
+  <details class="sutra">
+    <summary>📜 《心经》全文（玄奘译 · 260字 · 通行本）— 点开，齐诵时用</summary>
+    <div class="body">
+      <p>观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄。舍利子，色不异空，空不异色；色即是空，空即是色。受想行识，亦复如是。舍利子，是诸法空相，不生不灭，不垢不净，不增不减。是故空中无色，无受想行识，无眼耳鼻舌身意，无色声香味触法，无眼界，乃至无意识界。无无明，亦无无明尽，乃至无老死，亦无老死尽。无苦集灭道，无智亦无得。以无所得故，菩提萨埵，依般若波罗蜜多故，心无挂碍；无挂碍故，无有恐怖，远离颠倒梦想，究竟涅槃。三世诸佛，依般若波罗蜜多故，得阿耨多罗三藐三菩提。故知般若波罗蜜多，是大神咒，是大明咒，是无上咒，是无等等咒，能除一切苦，真实不虚。故说般若波罗蜜多咒，即说咒曰：揭谛，揭谛，波罗揭谛，波罗僧揭谛，菩提萨婆诃。</p>
+      <p class="py">难字注音：般若 bō rě · 波罗蜜多 bō luó mì duō · 萨埵 sà duǒ · 挂碍（罣碍）guà ài · 揭谛 jiē dì · 菩提萨婆诃 pú tí sà pó hē。一遍慢读约 3–4 分钟，跟读不必纠正发音。</p>
+    </div>
+  </details>
+</div></section>
+
+<!-- 6 四句精讲 -->
+<section id="phrases"><div class="wrap">
+  <p class="kicker">讲稿核心 · 四句精讲</p>
+  <h2>四句话，每句一个白话、一个领导者自问</h2>
+  <p class="lede">这是全课的肉。每句按“原文 → 一句话白话 → 生活/工作例子 → 让听众问自己”讲，术语第一次出现必须给白话，不给白话不讲。</p>
+
+  <div class="grid" style="gap:18px">
+    <div class="card phrase">
+      <p class="orig">第一句 · 总纲</p><h3>照见五蕴皆空</h3>
+      <dl>
+        <dt>一句话白话</dt><dd>构成身心的五样东西——身体、感受、想法、冲动、觉知——都是临时凑成的，没有一样是固定不变的。看见这一点，苦就松了。</dd>
+        <dt>五蕴审计表（现场带着拆一个焦虑）</dt>
+        <dd><table>
+          <tr><th>蕴</th><th>说人话</th><th>焦虑时的样子</th></tr>
+          <tr><td>色</td><td>身体</td><td>肩膀紧、胃痉挛、呼吸浅；开会前手心出汗、睡不着</td></tr>
+          <tr><td>受</td><td>感受</td><td>苦、乐、不苦不乐——“这件事让我难受”</td></tr>
+          <tr><td>想</td><td>贴标签</td><td>“我没准备好”“我不行”“他针对我”</td></tr>
+          <tr><td>行</td><td>冲动反应</td><td>翻身拿手机、立刻回消息、抢话、拖延、发火</td></tr>
+          <tr><td>识</td><td>知道者</td><td>那个能看见上面四样的觉知——“我知道自己在焦虑”</td></tr>
+        </table></dd>
+        <dt>关键区分</dt><dd>“照见”不是“认知”。认知是贴标签、下结论；照见是先看清“这是身体紧＋一个想法＋一个冲动凑成的”，再决定怎么做。</dd>
+      </dl>
+      <p class="ask">问自己：我现在紧的，到底是身体、是想法，还是事实？</p>
+    </div>
+
+    <div class="card phrase">
+      <p class="orig">第二句 · 破执</p><h3>色即是空，空即是色</h3>
+      <dl>
+        <dt>一句话白话</dt><dd>看得见的现象和“空”不是两回事，就像硬币的两面，分不开。现象会变，但不是没有；空就在现象里。</dd>
+        <dt>领导者例子</dt><dd>业绩、股价、头衔是“色”——看得见的数字和位置；它们由市场、团队、时机、政策凑成，没有一个固定不变的“我的价值”。色即是空＝别把数字当成你本人；空即是色＝不是叫你放弃业绩，而是数字变了，你这个人还在，还可以重新做。（说明：这是把经义放进工作场景，不是经文原话，讲时要交代。）</dd>
+        <dt>千万别说</dt><dd>“所以一切都是假的、都无所谓、不用努力了”——这是把“空”讲成虚无，是全网公认的第一大误区。正解：正因为没有固定不变的本质，烦恼可以转，一切可以转。</dd>
+      </dl>
+      <p class="ask">问自己：这个数字、这个头衔变了，我这个人还在吗？</p>
+    </div>
+
+    <div class="card phrase">
+      <p class="orig">第三句 · 得益</p><h3>心无挂碍，无挂碍故，无有恐怖</h3>
+      <dl>
+        <dt>一句话白话</dt><dd>挂碍就是“放不下”：好的放不下，坏的也放不下。放不下，就怕失去；怕失去，就终日恐怖。心松了，恐惧自然没有落脚处。</dd>
+        <dt>济群法师的例子（最适合讲给领导者）</dt><dd>拥有财富，就怕别人惦记；拥有地位，就怕别人嫉妒；拥有美满家庭，就怕被窥视；哪怕只是穿一件贵重新衣，也怕弄脏，小心翼翼不敢乱动。总之，只要执著于自己拥有的，就会因执著而害怕失去。</dd>
+        <dt>现场小练习</dt><dd>写下一个你现在最放不下的决定，问三句：我怕失去什么？如果真失去，最坏的结果是什么？它会一直在吗？</dd>
+      </dl>
+      <p class="ask">问自己：我最放不下什么？我到底怕失去什么？</p>
+    </div>
+
+    <div class="card phrase">
+      <p class="orig">第四句 · 得益</p><h3>远离颠倒梦想 ＋ 菩提萨埵</h3>
+      <dl>
+        <dt>一句话白话</dt><dd>颠倒梦想就是戴着变色眼镜看世界：把无常当永恒、把剧本当命运。一次季度下滑→“公司完了、我完了”，是颠倒；把一次成功当成永恒的“我很厉害”，同样是颠倒。</dd>
+        <dt>菩提萨埵，别只译成“菩萨”</dt><dd>菩提＝觉悟，萨埵＝勇猛的心识，合起来是“觉悟了的勇猛心识”，汉译“觉有情”。讲给领导者：它不是神仙，是一个方向——一个觉醒的、勇猛的、愿意为他人承担的人。曹育恺在企业课里译作：菩萨畏因，凡夫畏果——在因上用心，不在果上恐惧。</dd>
+      </dl>
+      <p class="ask">问自己：这是我看到的事实，还是我编的故事？我这个决定，是为“我”，还是为更大的事？</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 7 流程 -->
+<section id="flow"><div class="wrap">
+  <p class="kicker">半天排课 · 照着走就行</p>
+  <h2>12月1日流程：90 分钟版（推荐）／ 120 分钟版</h2>
+  <p class="lede">半天里先用总论＋文脉把系列立起来（见上方第一至三部分，约 40–50 分钟），然后进入本期《心经》。下面是《心经》部分的分钟级流程，两个版本一键切换。<strong>90 分钟版抄经只抄总纲节选；120 分钟版才抄全经描红</strong>——全经纸笔实测要 30–40 分钟，硬塞进 90 分钟必然翻车。</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" id="tabA" onclick="showFlow('A')">90 分钟版 · 讲 ＋ 抄经节选（推荐）</button>
+    <button role="tab" aria-selected="false" id="tabB" onclick="showFlow('B')">120 分钟版 · 讲 ＋ 抄全经</button>
+  </div>
+
+  <div class="card" id="flowA" style="padding:8px 22px">
+    <table class="flow">
+      <tr><th style="width:110px">时间</th><th style="width:130px">环节</th><th>怎么做</th></tr>
+      <tr><td class="t">0:00–0:05</td><td>开场</td><td>低音乐。问：“你上一次真正平静是什么时候？”讲玄奘故事 2 分钟。立规则：今天不讲宗教、不需要信佛；跟读、默读、只听都可以；手机静音。</td></tr>
+      <tr><td class="t">0:05–0:10</td><td>齐诵聆听</td><td>放慢速诵读音频 1 遍（3–4 分钟），发经文单（原文＋注音＋一句话白话）。再齐读总纲一遍：“观自在菩萨，行深般若波罗蜜多时，照见五蕴皆空，度一切苦厄。”</td></tr>
+      <tr><td class="t">0:10–0:15</td><td>结构地图</td><td>一张图讲清：总纲 → 破执（一句话带过）→ 得益 → 出发。把“空≠没有”说两遍，配水喻、花喻。</td></tr>
+      <tr><td class="t">0:15–0:30</td><td>第一句精讲</td><td>照见五蕴皆空：五蕴审计表＋“早晨被内心戏绑架”例子。现场练习 2 分钟：每人写下一个最近的焦虑，拆成色/受/想/行/识，不分享。</td></tr>
+      <tr><td class="t">0:30–0:45</td><td>第二句精讲</td><td>色即是空：硬币两面＋业绩/头衔例子。两人讨论 3 分钟：“你反应的是事本身，还是你贴的相？”</td></tr>
+      <tr><td class="t">0:45–0:55</td><td>第三、四句</td><td>心无挂碍：济群法师的财富/地位/新衣例子。远离颠倒梦想：变色眼镜＋灾难化剧本。菩提萨埵一句话带过。</td></tr>
+      <tr><td class="t">0:55–1:00</td><td>3 分钟呼吸</td><td>照下方脚本带。核心：给注意力一个明确的观察对象，不要让大家“什么都不想”枯坐。</td></tr>
+      <tr class="hl"><td class="t">1:00–1:18</td><td>抄经（描红节选）</td><td>只抄总纲 23 字＋“色即是空，空即是色”，或描红纸前两行。低音乐，讲师不讲话，第 8 分钟轻声提醒“不用赶”。详见抄经环节。</td></tr>
+      <tr><td class="t">1:18–1:25</td><td>分享</td><td>两人一组 3 分钟：“抄的时候，你的心去哪了？”再请 2–3 人自愿全场分享，每人 ≤2 分钟。规则：不评判，只倾听。不强制任何人分享。</td></tr>
+      <tr><td class="t">1:25–1:30</td><td>收束</td><td>齐读总纲一遍。一句白话回向：“愿我们把今天这份清明带回工作和家庭——对自己少一点苛责，对他人多一点空间。”留一句带回家（见下）。抄经装信封带走。</td></tr>
+    </table>
+  </div>
+
+  <div class="card" id="flowB" style="padding:8px 22px;display:none">
+    <table class="flow">
+      <tr><th style="width:110px">时间</th><th style="width:130px">环节</th><th>与 90 分钟版的差别</th></tr>
+      <tr><td class="t">0:00–0:10</td><td>开场＋齐诵</td><td>同 90 分钟版。</td></tr>
+      <tr><td class="t">0:10–0:50</td><td>四句精讲</td><td>讲授压缩：每句只留一个例子，不留两个；小组讨论只保留一次。</td></tr>
+      <tr><td class="t">0:50–0:55</td><td>3 分钟呼吸</td><td>同 90 分钟版脚本。</td></tr>
+      <tr class="hl"><td class="t">0:55–1:30</td><td>抄全经描红（35 分钟）</td><td>纸笔抄全经实测 30–40 分钟（手机抄经应用 14,390 条记录中位数 18 分钟，纸笔更慢）。开场就宣布：“抄不完没关系，带回家，净手静心后再接着抄。”</td></tr>
+      <tr><td class="t">1:30–1:50</td><td>分享＋答疑</td><td>两人分享＋3 位自愿分享＋答疑。预备好三个托底问题（见避坑部分），冷场时自己抛。</td></tr>
+      <tr><td class="t">1:50–2:00</td><td>收束</td><td>齐诵总纲＋白话回向＋带回家的一句话＋预告系列下一讲。</td></tr>
+    </table>
+    <p class="small" style="padding:6px 0 12px">若会场是剧场式排椅、没有桌子：两个版本都把抄经换成 15 分钟两人分享＋答疑，课照样成立。</p>
+  </div>
+
+  <h3 style="margin:26px 0 10px">3 分钟呼吸脚本（照着念）</h3>
+  <div class="script">
+    <p>“请双脚平放地面，背挺直，肩膀放下。闭眼或半闭眼都可以。先做三次深呼吸……”</p>
+    <p>“现在注意肩膀——紧吗？注意胃——紧吗？注意呼吸——浅吗？这就是‘色’。现在注意心里冒出来的第一个想法，给它贴个标签——‘担心’‘着急’‘不服’，都可以。这就是‘想’。”</p>
+    <p>“不用赶走它。看见它，它就会松一点。这就是‘照见’的第一步。走神是正常的，发现了，回来就好。……慢慢睁开眼睛，回到房间。”</p>
+  </div>
+  <div class="bigline" style="margin-top:18px">带回家的一句话：<span class="r">每天 3 分钟——呼吸三次，问自己：身体哪里紧？想法贴了什么标签？我怕失去什么？</span></div>
+</div></section>
+
+<!-- 8 抄经 -->
+<section id="chaojing"><div class="wrap">
+  <p class="kicker">体验环节 · 抄经</p>
+  <h2>抄经怎么做：学寺院的“静”，不搬寺院的“仪”</h2>
+  <p class="lede">灵隐寺、大佛寺的抄经流程都有净手、开经偈、静坐、诵读回向的骨架——会议室里只取“静下来、一笔一划、收尾有个交代”这三点，跪拜、点香、三皈依一概不搬。</p>
+  <div class="grid g3">
+    <div class="card"><span class="tag">时间 · 先说清</span><h3 style="margin:0 0 6px">全经要半小时以上</h3><p class="small" style="margin:0">纸笔抄全经约 30–40 分钟；灵隐寺现场约半小时到一小时；毛笔描摹慢手可达 2.5 小时。所以 90 分钟版只抄总纲节选（23 字），约 15–18 分钟含收尾。</p></div>
+    <div class="card"><span class="tag g">纸笔 · 三天能备齐</span><h3 style="margin:0 0 6px">描红纸 ＋ 中性笔</h3><p class="small" style="margin:0">A4 描红心经纸（网上有免费 PDF，描红版＋空白版，打印即可）；0.5mm 黑色中性笔，字迹清晰、出墨稳。不要铅笔（字迹淡、易糊），不要毛笔墨汁（洒、染、慢）。每人配一个信封。</p></div>
+    <div class="card"><span class="tag t">写错字 · 提前宣布</span><h3 style="margin:0 0 6px">圈起来，就好</h3><p class="small" style="margin:0">开抄前先说：“写错了不用涂改液，在旁边轻轻圈起来，补上对的字就行。字丑、没基础，完全没问题。”这一句话，拆掉现场最大的焦虑。</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h3 style="margin-top:0">18 分钟节选版流程</h3>
+      <table>
+        <tr><td>0:00</td><td>讲师：“手机静音，纸放平。不用写得好看，不用一次写完。”</td></tr>
+        <tr><td>0:01</td><td>30 秒静默：闭眼，三次呼吸。</td></tr>
+        <tr><td>0:02</td><td>可选：齐读开经偈一遍（印在抄经纸上）：“无上甚深微妙法，百千万劫难遭遇；我今见闻得受持，愿解如来真实义。”</td></tr>
+        <tr><td>0:03–0:16</td><td>描红抄写。放低音乐，讲师不讲话；第 8 分钟轻声提醒：“手酸了就停一下，不用赶。”</td></tr>
+        <tr><td>0:16</td><td>停笔：“不管写到哪里，都停。默读一遍你刚写的两句。”</td></tr>
+        <tr><td>0:18</td><td>齐读白话回向，抄经装进信封。</td></tr>
+      </table>
+    </div>
+    <div class="card"><h3 style="margin-top:0">抄完的纸，怎么处理？</h3>
+      <p style="margin:0 0 10px">这是现场被问最多的问题，<strong>必须在开抄之前就宣布</strong>，不要等抄完再说：</p>
+      <div class="script"><p>“抄完的这张纸，是你的。请带回家，放在书桌或床头，不用供起来，不用烧掉。如果你不想带走，可以留在桌上，我们会统一妥善收好，不会当废纸扔掉。”</p></div>
+      <p class="small" style="margin-top:12px">依据：禅泉等场所明确提供“请回家中收藏”；寺院“供于佛前不带回”是寺院规矩，会议室里照搬会让学员觉得作品被没收，不要用。</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- 9 布置 -->
+<section id="venue"><div class="wrap">
+  <p class="kicker">现场布置 · 极简版</p>
+  <h2>一块背景、一张桌、一瓶花、好声音——足够了</h2>
+  <p class="lede">讲座型布置的原则就是简单明了、突出主题。提前 60 分钟进场，30 分钟可全部摆完。凡是需要明火、宗教法器、专人操作的，一律砍掉。</p>
+  <div class="grid g2">
+    <div>
+      <h3 style="margin:0 0 12px">✅ 备这些</h3>
+      <ul class="check">
+        <li><b>背景：</b>一条横幅或投影首页——“中华优秀经典文化系列讲座 · 本期《心经》”＋日期。不需要佛像图。</li>
+        <li><b>讲台与声音：</b>可移动讲台＋无线麦＋备用麦＋翻页笔。前一天试投影、试音箱，后排能听清。</li>
+        <li><b>座位：</b>课桌式或 U 形（要抄经必须有桌面）；剧场式就取消抄经。椅子要有靠背，不要让领导者坐垫子、坐地板。</li>
+        <li><b>灯光：</b>暖白光，能调暗更好；关掉听众头顶刺眼的白光，讲台留一束柔和面光。不要蜡烛。</li>
+        <li><b>前桌：</b>一小瓶白色或浅色花，或一盆绿植。仅此而已。</li>
+        <li><b>每席资料（开场前摆好）：</b>经文单（原文＋注音＋白话）＋描红纸＋0.5mm 黑笔＋信封。不要等抄经环节才发纸，发纸的响声会打断讲座。</li>
+        <li><b>音频：</b>慢速诵读 1 首＋纯音乐 1 首，提前下载到本地、离线试播。入场时低音量播放。</li>
+        <li><b>茶水：</b>后侧放水和纸杯即可，90–120 分钟不需要茶歇餐食。</li>
+      </ul>
+    </div>
+    <div>
+      <h3 style="margin:0 0 12px">✕ 不要这些</h3>
+      <ul class="check avoid">
+        <li><b>佛像、唐卡、佛塔、五供、香炉、点香：</b>那是佛堂陈设；酒店会议室有消防、烟味、过敏三重风险，也会让讲座看起来像宗教仪式。</li>
+        <li><b>跪拜、礼佛三拜、三皈依：</b>寺院仪轨。领导者是来听课疗心的，不是来皈依的。</li>
+        <li><b>全员毛笔＋墨汁＋砚台：</b>洒墨、染衣、耗时 1–2.5 小时，多数人没有毛笔基础。</li>
+        <li><b>108 遍诵经、持咒 21 遍、25–30 分钟长坐：</b>那是禅修营的量，商务听众坐不住、膝盖腰背也受不了。</li>
+        <li><b>大型花艺拱门、LED 特效、舞台烟雾：</b>那是年会型布置，费钱费时，与讲座调性不符。</li>
+        <li><b>强制跟诵、强制分享、强制抄完：</b>一律改成自愿——跟读/默读/只听，抄/不抄，分享/不分享，都可以。</li>
+        <li><b>现场卖字帖、功德付费：</b>寺院抄经是免费或仅收座位费；把静心做成销售漏斗，最招人反感。</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- 10 备课 -->
+<section id="prep"><div class="wrap">
+  <p class="kicker">倒计时 · 三天备课</p>
+  <h2>11月28日—30日：每天只干一件事</h2>
+  <div class="grid g3">
+    <div class="card"><span class="tag">11月28日 · 周六</span><h3 style="margin:0 0 8px">定稿日</h3><p class="small" style="margin:0">锁定 90 或 120 分钟版。做完 ≤12 页幻灯：首页／玄奘故事／结构地图／空≠没有／五蕴表／色空／挂碍／颠倒／菩提萨埵／呼吸／抄经说明／带回家。打印经文单与描红纸（多备 10%），买笔和信封，下载两首音频并离线试播。</p></div>
+    <div class="card"><span class="tag g">11月29日 · 周日</span><h3 style="margin:0 0 8px">彩排日</h3><p class="small" style="margin:0">出声完整讲一遍并计时，重点练三处：5 分钟开场、3 分钟呼吸脚本、收尾一句话。能进现场最好：试投影、双麦、翻页笔、后排音量、灯光、课桌布局。备好三个托底答疑（见下）。</p></div>
+    <div class="card"><span class="tag t">11月30日 · 周一</span><h3 style="margin:0 0 8px">只做减法</h3><p class="small" style="margin:0">不再加新内容。过一遍物料清单，早休息。12月1日提前 60 分钟到场布置：摆桌椅、挂背景、前桌放花、每席摆资料、入场音乐起、灯光调暖、讲师试麦。</p></div>
+  </div>
+  <div class="note" style="margin-top:16px"><strong>备课取舍（全网老师的共识）：</strong>通俗看星云大师《心经》五讲，例子看济群法师《心经的人生智慧》，结构看圣严法师的时空分析。索达吉堪布十讲不要全看——只看第 1 讲的玄奘故事和第 5 讲的“挂碍与恐怖”。企业课的讲法看曹育恺《心经与沟通智慧》：把经句映射成沟通与决策问题，配视频、案例、小组练习，收在“学员总结＋老师点评”。</div>
+</div></section>
+
+<!-- 11 避坑 -->
+<section id="pitfalls"><div class="wrap">
+  <p class="kicker">最后 · 避坑清单</p>
+  <h2>七个坑，踩中一个，疗愈就变说教</h2>
+  <div class="grid g2">
+    <div class="card"><h3 style="margin-top:0">七个坑与改法</h3>
+      <table>
+        <tr><td>空＝什么都没有</td><td>说两遍：“空是没有固定不变的本质，所以一切可以转化。”正解空的人反而更积极。</td></tr>
+        <tr><td>讲太深太快</td><td>十八界、十二因缘、四谛只报名字、一句带过，不逐句讲。</td></tr>
+        <tr><td>宣称治病改命</td><td>只讲修心、安定心绪。身心不适持续影响生活，请找合格的医疗或心理专业——这句要说出口。</td></tr>
+        <tr><td>传教口吻</td><td>不说“你们要信、要皈依”。开场就交代：不讲宗教，不需要信佛，把它当 260 字的领导力文本读。</td></tr>
+        <tr><td>放下＝放弃</td><td>“放下不是放弃目标，是放下‘非这样不可’。目标还在，手松了，反而做得更好。”</td></tr>
+        <tr><td>术语轰炸</td><td>般若、涅槃、空相……每个术语第一次出现，幻灯上必须有一句白话。</td></tr>
+        <tr><td>只讲不体验</td><td>每个体验都要给明确观察对象（呼吸、身体的紧、五蕴标签、描红的字），体验后留 1 分钟回味或提问。</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="card" style="margin-bottom:16px"><h3 style="margin-top:0">用词替换表</h3>
+        <table>
+          <tr><th>不要说</th><th>改说</th></tr>
+          <tr><td>你们凡夫 / 众生 / 业障</td><td>我们 / 现代人 / 领导者</td></tr>
+          <tr><td>念了就能消灾、转运</td><td>念与抄能帮你慢下来、看清执著</td></tr>
+          <tr><td>必须一次抄完、必须背下来</td><td>抄不完没关系，下次净手静心再续</td></tr>
+          <tr><td>揭谛是神秘咒语、有大能量</td><td>揭谛＝“去吧，到彼岸去吧”，是一个出发的邀请</td></tr>
+          <tr><td>半夜不能抄、在家不能抄等禁忌</td><td>佛典里找不到这些规定，在家就能抄，不需要皈依</td></tr>
+        </table>
+      </div>
+      <div class="warn"><strong>三个托底答疑（冷场时自己抛）：</strong>① 空是不是什么都没有？→ 见第二句改法。② 放下是不是放弃努力？→ 见上表。③ 不信佛可以学吗？→ 可以，今天全程不讲宗教，只讲怎么看清自己的心。若有人现场情绪明显低落：先肯定、“难受是正常的”，课后私下聊，并建议专业支持，不要在全场做个人咨询。</div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p style="font-family:var(--serif);font-size:16px;color:var(--ink)">在经典中找回力量，在《心经》中照见自己。</p>
+  <p>本页内容整理自 2026-11-27 的公开资料调研：讲法结构、时间数据与例子均有出处，平台热度与粉丝量未做实时核验，不引用具体数字；抄经小院价格为报道时价格，仅作“抄经通常免费或低价”的参照。慧律、净空、延参等法师的《心经》讲座未找到可核验的课纲，本页不引用。</p>
+  <p class="src">主要来源：曹育恺《心经与沟通智慧》 <a href="https://www.mingketang.com/nxk/02494.html">mingketang.com/nxk/02494</a> · 赵少宾《领导力蜕变》 <a href="https://www.consulting-china.cn/traning/76699.html">consulting-china.cn/traning/76699</a></p>
+  <p class="src">经义与白话：SutraMoments《心经》指南 <a href="https://sutramoments.com/zh-CN/blog/heart-sutra-guide">sutramoments.com</a> · 济群法师《心经的人生智慧》 <a href="https://www.zatong.cn/Note/word/22317.doc">zatong.cn</a> · 圣严法师/法鼓山 <a href="https://mantra.ddm.org.tw/about.php?id=32">mantra.ddm.org.tw</a> · 索达吉堪布《心经讲解》 <a href="https://www.riyuebianzhao.com/初级/学经/心经/上师课堂-心经讲解01">riyuebianzhao.com</a></p>
+  <p class="src">抄经与布置：灵隐寺抄经指南 <a href="https://www.greentourasia.com/article/lingyinsizaoke">greentourasia.com</a> · 抄经笔纸与用时 <a href="https://uptogo.com.tw/%e6%96%87%e5%8c%96/%e5%ae%97%e6%95%99/%e5%bf%83%e7%b6%93%e8%a6%81%e7%94%a8%e4%bb%80%e9%ba%bc%e7%ad%86%e5%af%ab%ef%bc%9f/">uptogo.com.tw</a> · 讲座简约布置 <a href="https://www.huiyijun.com/pxjzhy/a203111.html">huiyijun.com</a></p>
+</div></footer>
+
+<script>
+function showFlow(v){
+  document.getElementById('flowA').style.display = v==='A' ? '' : 'none';
+  document.getElementById('flowB').style.display = v==='B' ? '' : 'none';
+  document.getElementById('tabA').setAttribute('aria-selected', v==='A');
+  document.getElementById('tabB').setAttribute('aria-selected', v==='B');
+}
+</script>
+</body>
+</html>
